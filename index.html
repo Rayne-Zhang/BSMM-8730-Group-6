@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Wait | Kidney Transplant Accessibility Dashboard</title>
+<meta name="description" content="Interactive web dashboard for BSMM 8730 Group 6: kidney transplant accessibility in Canada and the United States, built from the final MySQL analytical views.">
+<script src="assets/chart.umd.js"></script>
+<script src="data/views.js"></script>
+<style>
+:root{--navy:#122C40;--teal:#0D9488;--gold:#D6A442;--slate:#64748B;--blue:#477EAA;--rose:#A85568;--mint:#79B9B1;--grey:#A3AAB5;--bg:#F4F7FA;--card:#fff;--line:#E2E8F0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--navy);font-size:14px;line-height:1.45}
+header{background:var(--navy);color:#fff;padding:18px 24px 0}
+header .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;max-width:1280px;margin:0 auto}
+header h1{margin:0;font-size:26px;letter-spacing:.06em;font-weight:700}
+header p{margin:4px 0 0;color:#C9D6E2;font-size:13px}
+.badge{font-size:12px;color:#C9D6E2;text-align:right}
+nav{max-width:1280px;margin:14px auto 0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav button{background:transparent;border:0;color:#C9D6E2;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+nav button.active{color:#fff;border-bottom-color:var(--teal)}
+nav button:hover{color:#fff}
+main{max-width:1280px;margin:0 auto;padding:18px 24px 40px}
+.page{display:none}.page.active{display:block}
+.yearbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:14px}
+.yearbar span{font-size:12px;color:var(--slate);margin-right:6px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.yearbar button{border:1px solid var(--line);background:#fff;padding:6px 14px;border-radius:6px;font:inherit;cursor:pointer;color:var(--navy)}
+.yearbar button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi .l{font-size:12.5px;color:var(--slate)}
+.kpi .v{font-size:30px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:12px;color:var(--slate)}
+.kpi.can .l{color:var(--teal)}.kpi.us .l{color:#A97C22}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(12,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card h3{margin:0;font-size:15px;font-weight:600}
+.card .sub{font-size:12px;color:var(--slate);margin:2px 0 10px}
+.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+@media(max-width:980px){.c4,.c5,.c6,.c7,.c8{grid-column:span 12}}
+.chart{position:relative;height:290px}
+.chart.tall{height:360px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12px;color:var(--slate);font-weight:600;background:#F8FAFC;position:sticky;top:0}
+.tablewrap{overflow:auto;max-height:440px}
+.findings{margin:0;padding-left:18px}.findings li{margin:4px 0}
+.note{font-size:12px;color:var(--slate);margin-top:10px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.pillar h3{display:flex;gap:8px;align-items:center}
+.pillar .tag{font-size:11px;background:var(--teal);color:#fff;border-radius:4px;padding:1px 6px}
+.pillar .opp{background:#F0FDFA;border-left:3px solid var(--teal);padding:8px 10px;margin:10px 0;font-size:13px}
+.pillar dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:0;font-size:13px}
+.pillar dt{color:var(--slate)}.pillar dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.pillar .lim{font-size:12px;color:var(--slate);margin-top:10px}
+select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;max-width:100%}
+.btn{border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.pill{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;background:#EEF2F6;color:var(--slate)}
+footer{max-width:1280px;margin:0 auto;padding:0 24px 30px;font-size:12px;color:var(--slate)}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div>
+      <h1>BEYOND THE WAIT</h1>
+      <p>Kidney Transplant Accessibility in Canada and the United States, 2021–2025</p>
+    </div>
+    <div class="badge">BSMM 8730 · Group 6 · University of Windsor<br>Web edition of the final Power BI solution</div>
+  </div>
+  <nav id="nav">
+    <button data-p="overview" class="active">Executive Overview</button>
+    <button data-p="supply">Donor Supply</button>
+    <button data-p="geo">Geography &amp; Capacity</button>
+    <button data-p="outcomes">Patient Outcomes</button>
+    <button data-p="strategy">Strategic Opportunities</button>
+    <button data-p="data">SQL View Explorer</button>
+  </nav>
+</header>
+
+<main>
+<!-- EXECUTIVE OVERVIEW -->
+<section class="page active" id="overview">
+  <div class="yearbar" id="yb-overview"></div>
+  <div class="kpis">
+    <div class="kpi can"><div class="l">Canada transplants per million</div><div class="v" id="k-can">–</div><div class="s" id="k-can-s"></div></div>
+    <div class="kpi us"><div class="l">US transplants per million</div><div class="v" id="k-us">–</div><div class="s" id="k-us-s"></div></div>
+    <div class="kpi"><div class="l">International transplant gap</div><div class="v" id="k-gap">–</div><div class="s">transplants per million population</div></div>
+    <div class="kpi"><div class="l">Additional transplants at US benchmark</div><div class="v" id="k-bench">–</div><div class="s">illustrative; not a forecast</div></div>
+  </div>
+  <div class="grid">
+    <div class="card c4"><h3>Kidney transplantation rates</h3><div class="sub">Transplants per million population, Canada vs United States</div><div class="chart"><canvas id="ch-rates"></canvas></div></div>
+    <div class="card c4"><h3>Contribution to the international gap</h3><div class="sub" id="gap-sub">By donor pathway</div><div class="chart"><canvas id="ch-gap"></canvas></div></div>
+    <div class="card c4"><h3>Demand–supply growth gap</h3><div class="sub">Population-adjusted, percentage points vs 2021</div><div class="chart"><canvas id="ch-ds"></canvas></div></div>
+    <div class="card c12"><h3>Key analytical findings</h3>
+      <ul class="findings" id="findings"></ul>
+      <div class="note">Findings are descriptive. Benchmark estimates are not forecasts, and observed relationships do not establish causation.</div>
+    </div>
+  </div>
+</section>
+
+<!-- DONOR SUPPLY -->
+<section class="page" id="supply">
+  <div class="yearbar" id="yb-supply"></div>
+  <div class="grid">
+    <div class="card c6"><h3>Transplants per million by donor pathway</h3><div class="sub" id="sup-sub"></div><div class="chart"><canvas id="ch-path"></canvas></div></div>
+    <div class="card c6"><h3>Pathway rate gap over time</h3><div class="sub">Canada vs US gap, transplants per million</div><div class="chart"><canvas id="ch-pathgap"></canvas></div></div>
+    <div class="card c6"><h3>Canadian deceased donors</h3><div class="sub">Donors per million population, DNC vs DCC</div><div class="chart"><canvas id="ch-donors"></canvas></div></div>
+    <div class="card c6"><h3>Benchmark opportunity by pathway</h3><div class="sub" id="bench-sub"></div><div class="tablewrap"><table id="t-bench"></table></div>
+      <div class="note">DNC = donation after neurological determination of death. DCC = donation after circulatory determination of death.</div></div>
+  </div>
+</section>
+
+<!-- GEOGRAPHY & CAPACITY -->
+<section class="page" id="geo">
+  <div class="yearbar" id="yb-geo"></div>
+  <div class="grid">
+    <div class="card c6"><h3>Provincial transplantation rates</h3><div class="sub" id="geo-sub"></div><div class="chart tall"><canvas id="ch-prov"></canvas></div></div>
+    <div class="card c6"><h3>Dialysis start to kidney transplant (2024)</h3><div class="sub">Median days, deceased vs living donor recipients</div><div class="chart tall"><canvas id="ch-dur"></canvas></div></div>
+    <div class="card c12"><h3>Integrated provincial capacity indicators (2024)</h3><div class="sub">Demand, activity, workforce and program availability</div><div class="tablewrap"><table id="t-cap"></table></div>
+      <div class="note">Capacity year is 2024, the latest year with complete workforce, program and dialysis infrastructure data. Provinces shown are those with kidney transplant programs.</div></div>
+  </div>
+</section>
+
+<!-- PATIENT OUTCOMES -->
+<section class="page" id="outcomes">
+  <div class="kpis">
+    <div class="kpi"><div class="l">Canadian waitlist deaths, 2021–2025</div><div class="v" id="k-deaths">–</div><div class="s">reported deaths while waiting</div></div>
+    <div class="kpi"><div class="l">Canadian waitlist withdrawals, 2021–2025</div><div class="v" id="k-wd">–</div><div class="s">reported removals from the list</div></div>
+    <div class="kpi"><div class="l">Median wait, deceased donor (2024)</div><div class="v" id="k-dd">–</div><div class="s">days from dialysis start, excl. Quebec</div></div>
+    <div class="kpi"><div class="l">Median wait, living donor (2024)</div><div class="v" id="k-ld">–</div><div class="s">days from dialysis start, excl. Quebec</div></div>
+  </div>
+  <div class="grid">
+    <div class="card c6"><h3>Canadian waitlist deaths and withdrawals</h3><div class="sub">Reported counts by year</div><div class="chart"><canvas id="ch-out"></canvas></div></div>
+    <div class="card c6"><h3>Waitlist mortality per million</h3><div class="sub">Canada (reported deaths) vs US (death-related removals)</div><div class="chart"><canvas id="ch-mort"></canvas></div></div>
+    <div class="card c6"><h3>Dialysis-to-transplant duration trend</h3><div class="sub">Canada, median days (excludes Quebec)</div><div class="chart"><canvas id="ch-durtrend"></canvas></div></div>
+    <div class="card c6"><h3>Provincial outcomes per million (2024)</h3><div class="sub">Reported deaths and withdrawals per million population</div><div class="chart"><canvas id="ch-provout"></canvas></div></div>
+  </div>
+  <div class="note">US and Canadian mortality measures use different reporting bases and are not directly comparable as rates.</div>
+</section>
+
+<!-- STRATEGY -->
+<section class="page" id="strategy">
+  <div class="pillars" id="pillars"></div>
+</section>
+
+<!-- DATA -->
+<section class="page" id="data">
+  <div class="card">
+    <h3>SQL View Explorer</h3>
+    <div class="sub" id="data-sub"></div>
+    <div class="row"><select id="viewsel"></select><button class="btn" id="dl">Download CSV</button><span class="pill" id="rowcount"></span></div>
+    <div class="tablewrap" style="max-height:560px"><table id="t-view"></table></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  Data sources: Canadian Institute for Health Information (CIHI), Organ Procurement and Transplantation Network (OPTN), US Census Bureau, Statistics Canada.
+  All figures come from the 42 analytical SQL views in the final <code>kidney_transplant_analytics</code> MySQL database (<span id="meta"></span>).
+  Repository: <a href="https://github.com/Rayne-Zhang/BSMM-8730-Group-6">github.com/Rayne-Zhang/BSMM-8730-Group-6</a>.
+</footer>
+
+<script>
+(function(){
+const D = window.BTW_DATA, V = D.views;
+const C = {navy:'#122C40',teal:'#0D9488',gold:'#D6A442',slate:'#64748B',blue:'#477EAA',rose:'#A85568',mint:'#79B9B1',grey:'#A3AAB5'};
+Chart.defaults.font.family = '"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif';
+Chart.defaults.color = '#475569';
+Chart.defaults.plugins.legend.labels.boxWidth = 12;
+Chart.defaults.maintainAspectRatio = false;
+
+// helpers
+const rows = name => { const v = V[name]; return v.rows.map(r => Object.fromEntries(v.columns.map((c,i)=>[c,r[i]]))); };
+const fmt = (x,d=2) => x==null ? '–' : Number(x).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const $ = id => document.getElementById(id);
+const charts = {};
+function draw(id, cfg){ if(charts[id]) charts[id].destroy(); charts[id] = new Chart($(id), cfg); }
+const YEARS = [2021,2022,2023,2024,2025];
+const state = {overview:2025, supply:2025, geo:2025};
+function yearbar(key, render){
+  const el = $('yb-'+key); el.innerHTML = '<span>Reporting year</span>';
+  YEARS.forEach(y => { const b = document.createElement('button'); b.textContent = y; if(y===state[key]) b.className='active';
+    b.onclick = () => { state[key]=y; el.querySelectorAll('button').forEach(x=>x.classList.toggle('active', +x.textContent===y)); render(); }; el.appendChild(b); });
+}
+const gridY = {grid:{color:'#EEF2F6'}}, noGridX = {grid:{display:false}};
+
+// data
+const trends = rows('vw_comparative_transplant_trends');
+const gap = rows('vw_transplantation_gap_decomposition');
+const demand = rows('vw_national_transplantation_demand_pressures');
+const supplyOpp = rows('vw_donor_supply_opportunities');
+const donors = rows('vw_canadian_deceased_donors');
+const geoPerf = rows('vw_geographic_transplant_performance');
+const cap = rows('vw_integrated_provincial_capacity_indicators');
+const dur = rows('vw_canadian_dialysis_to_transplant_duration');
+const provDur = rows('vw_provincial_waiting_time_disparities');
+const wd = rows('vw_canadian_waitlist_withdrawal_trends');
+const mort = rows('vw_comparative_waitlist_mortality');
+const provOut = rows('vw_provincial_waitlist_outcomes');
+const strat = rows('vw_strategic_opportunity_assessment');
+const tr = (cc,y) => trends.find(r=>r.country_code===cc && r.reporting_year===y);
+
+// ---------- OVERVIEW ----------
+function renderOverview(){
+  const y = state.overview, c = tr('CAN',y), u = tr('USA',y), g = gap.find(r=>r.reporting_year===y);
+  $('k-can').textContent = fmt(c.transplants_per_million); $('k-can-s').textContent = fmt(c.total_transplants,0)+' kidney transplants';
+  $('k-us').textContent = fmt(u.transplants_per_million); $('k-us-s').textContent = fmt(u.total_transplants,0)+' kidney transplants';
+  $('k-gap').textContent = fmt(g.total_rate_gap); $('k-bench').textContent = fmt(g.benchmark_additional_transplants,0);
+  $('gap-sub').textContent = 'By donor pathway, '+y;
+  draw('ch-gap',{type:'doughnut',data:{labels:['DCC gap','DNC gap','Living donor gap'],datasets:[{data:[g.dcc_gap_contribution_pct,g.dnc_gap_contribution_pct,g.living_gap_contribution_pct],backgroundColor:[C.teal,C.gold,C.navy],borderWidth:2}]},
+    options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:t=>' '+t.label+': '+fmt(t.raw)+'%'}}}}});
+}
+function initOverview(){
+  yearbar('overview', renderOverview);
+  draw('ch-rates',{type:'line',data:{labels:YEARS,datasets:[
+    {label:'Canada',data:YEARS.map(y=>tr('CAN',y).transplants_per_million),borderColor:C.teal,backgroundColor:C.teal,tension:.35,pointRadius:4},
+    {label:'United States',data:YEARS.map(y=>tr('USA',y).transplants_per_million),borderColor:C.gold,backgroundColor:C.gold,tension:.35,pointRadius:4}]},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'per million'}},x:noGridX}}});
+  const ds = cc => YEARS.map(y=>demand.find(r=>r.country_code===cc&&r.reporting_year===y).adjusted_demand_supply_gap_pp);
+  draw('ch-ds',{type:'bar',data:{labels:YEARS,datasets:[{label:'United States',data:ds('USA'),backgroundColor:C.gold},{label:'Canada',data:ds('CAN'),backgroundColor:C.teal}]},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'pp'}},x:noGridX}}});
+  const c25=tr('CAN',2025),u25=tr('USA',2025),g25=gap.find(r=>r.reporting_year===2025);
+  const ns=geoPerf.find(r=>r.country_code==='CAN'&&r.reporting_year===2025&&r.geography_name==='Nova Scotia');
+  const sk=geoPerf.find(r=>r.country_code==='CAN'&&r.reporting_year===2025&&r.geography_name==='Saskatchewan');
+  const d24=dur.find(r=>r.reporting_year===2024);
+  const liv=strat.find(r=>r.indicator==='Population-adjusted activity growth');
+  const deaths=wd.reduce((s,r)=>s+r.waitlist_deaths,0), wds=wd.reduce((s,r)=>s+r.waitlist_withdrawals,0);
+  $('findings').innerHTML = [
+    `<b>Transplant accessibility:</b> in 2025, Canada recorded ${fmt(c25.transplants_per_million,1)} kidney transplants per million population compared with ${fmt(u25.transplants_per_million,1)} in the United States.`,
+    `<b>Benchmark opportunity:</b> about ${fmt(g25.benchmark_additional_transplants,0)} additional Canadian transplants would have been needed to match the 2025 US population-adjusted rate.`,
+    `<b>Deceased donor pathways:</b> donation after circulatory determination of death (DCC) accounted for ${fmt(g25.dcc_gap_contribution_pct,1)}% of the 2025 rate gap.`,
+    `<b>Living donation:</b> Canadian living donor activity changed by ${fmt(liv.indicator_value,1)}% on a population-adjusted basis between 2021 and 2025.`,
+    `<b>Geographic disparities:</b> Nova Scotia's 2025 transplantation rate (${fmt(ns.transplants_per_million,1)} per million) was ${fmt(ns.transplants_per_million/sk.transplants_per_million,2)} times Saskatchewan's (${fmt(sk.transplants_per_million,1)}).`,
+    `<b>Patient outcomes:</b> Canada reported ${fmt(deaths,0)} waitlist deaths and ${fmt(wds,0)} withdrawals between 2021 and 2025.`,
+    `<b>Dialysis-to-transplant duration:</b> in 2024 the median was ${fmt(d24.deceased_donor_median_days,0)} days for deceased donor recipients and ${fmt(d24.living_donor_median_days,0)} days for living donor recipients (excluding Quebec).`
+  ].map(s=>'<li>'+s+'</li>').join('');
+  renderOverview();
+}
+
+// ---------- SUPPLY ----------
+const PATHS = ['Living donor','DNC','DCC'];
+function renderSupply(){
+  const y = state.supply, r = PATHS.map(p=>supplyOpp.find(x=>x.reporting_year===y&&x.donor_pathway===p));
+  $('sup-sub').textContent = 'Canada vs United States, '+y;
+  draw('ch-path',{type:'bar',data:{labels:PATHS,datasets:[{label:'Canada',data:r.map(x=>x.canadian_transplants_per_million),backgroundColor:C.teal},{label:'United States',data:r.map(x=>x.us_transplants_per_million),backgroundColor:C.gold}]},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'per million'}},x:noGridX}}});
+  $('bench-sub').textContent = 'Illustrative additional Canadian transplants at the US rate, '+y;
+  const sorted = [...r].sort((a,b)=>a.benchmark_gap_rank-b.benchmark_gap_rank);
+  $('t-bench').innerHTML = '<tr><th>Pathway</th><th>Canada /M</th><th>US /M</th><th>Gap /M</th><th>Share of gap</th><th>Add. transplants</th></tr>' +
+    sorted.map(x=>`<tr><td>${x.donor_pathway}</td><td>${fmt(x.canadian_transplants_per_million)}</td><td>${fmt(x.us_transplants_per_million)}</td><td>${fmt(x.transplantation_rate_gap)}</td><td>${fmt(x.contribution_to_total_gap_pct,1)}%</td><td>${fmt(x.benchmark_additional_transplants,0)}</td></tr>`).join('') +
+    `<tr><td><b>Total</b></td><td></td><td></td><td><b>${fmt(gap.find(g=>g.reporting_year===y).total_rate_gap)}</b></td><td><b>100%</b></td><td><b>${fmt(gap.find(g=>g.reporting_year===y).benchmark_additional_transplants,0)}</b></td></tr>`;
+}
+function initSupply(){
+  yearbar('supply', renderSupply);
+  const col = {'Living donor':C.navy,DNC:C.gold,DCC:C.teal};
+  draw('ch-pathgap',{type:'line',data:{labels:YEARS,datasets:PATHS.map(p=>({label:p,data:YEARS.map(y=>supplyOpp.find(x=>x.reporting_year===y&&x.donor_pathway===p).transplantation_rate_gap),borderColor:col[p],backgroundColor:col[p],tension:.3,pointRadius:4}))},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'gap per million'}},x:noGridX}}});
+  draw('ch-donors',{type:'bar',data:{labels:YEARS,datasets:['DNC','DCC'].map(s=>({label:s,data:YEARS.map(y=>donors.find(d=>d.reporting_year===y&&d.donor_subtype===s).donors_per_million),backgroundColor:s==='DNC'?C.gold:C.teal}))},
+    options:{plugins:{legend:{position:'bottom'}},scales:{x:{...noGridX,stacked:true},y:{...gridY,stacked:true,title:{display:true,text:'donors per million'}}}}});
+  renderSupply();
+}
+
+// ---------- GEO ----------
+function renderGeo(){
+  const y = state.geo, p = geoPerf.filter(r=>r.country_code==='CAN'&&r.reporting_year===y).sort((a,b)=>b.transplants_per_million-a.transplants_per_million);
+  const nat = tr('CAN',y).transplants_per_million;
+  $('geo-sub').textContent = `Transplants per million by donor type, ${y} (Canada overall: ${fmt(nat)})`;
+  draw('ch-prov',{type:'bar',data:{labels:p.map(r=>r.geography_name),datasets:[
+    {label:'Living donor',data:p.map(r=>r.living_transplants_per_million),backgroundColor:C.navy},
+    {label:'Deceased donor',data:p.map(r=>r.deceased_transplants_per_million),backgroundColor:C.teal}]},
+    options:{indexAxis:'y',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{footer:items=>'Total: '+fmt(p[items[0].dataIndex].transplants_per_million)+' per million'}}},scales:{x:{...gridY,stacked:true,title:{display:true,text:'per million'}},y:{...noGridX,stacked:true}}}});
+}
+function initGeo(){
+  yearbar('geo', renderGeo);
+  const pd = provDur.filter(r=>r.reporting_year===2024).sort((a,b)=>(b.deceased_donor_median_days||0)-(a.deceased_donor_median_days||0));
+  draw('ch-dur',{type:'bar',data:{labels:pd.map(r=>r.geography_name+(r.geography_name==='Canada'?' (excl. QC)':'')),datasets:[
+    {label:'Deceased donor',data:pd.map(r=>r.deceased_donor_median_days),backgroundColor:C.teal},
+    {label:'Living donor',data:pd.map(r=>r.living_donor_median_days),backgroundColor:C.gold}]},
+    options:{indexAxis:'y',plugins:{legend:{position:'bottom'}},scales:{x:{...gridY,title:{display:true,text:'median days'}},y:noGridX}}});
+  const cr = cap.filter(r=>r.reporting_year===2024).sort((a,b)=>(a.geography_name==='Canada')-(b.geography_name==='Canada')||b.transplants_per_million-a.transplants_per_million);
+  $('t-cap').innerHTML = '<tr><th>Province</th><th>Active waitlist /M</th><th>Transplants /M</th><th>Nephrologists /M</th><th>Programs</th><th>Transplants per program</th><th>Active waitlist per nephrologist</th><th>Active waitlist per program</th><th>Profile</th></tr>' +
+    cr.map(r=>`<tr${r.geography_name==='Canada'?' style="font-weight:600;background:#F8FAFC"':''}><td>${r.geography_name}</td><td>${fmt(r.active_waitlist_per_million)}</td><td>${fmt(r.transplants_per_million)}</td><td>${fmt(r.nephrologists_per_million)}</td><td>${fmt(r.transplant_programs,0)}</td><td>${fmt(r.transplants_per_program,1)}</td><td>${fmt(r.active_waitlist_per_nephrologist)}</td><td>${fmt(r.active_waitlist_per_program,1)}</td><td style="text-align:left;white-space:normal;min-width:150px">${r.demand_supply_profile}</td></tr>`).join('');
+  renderGeo();
+}
+
+// ---------- OUTCOMES ----------
+function initOutcomes(){
+  $('k-deaths').textContent = fmt(wd.reduce((s,r)=>s+r.waitlist_deaths,0),0);
+  $('k-wd').textContent = fmt(wd.reduce((s,r)=>s+r.waitlist_withdrawals,0),0);
+  const d24 = dur.find(r=>r.reporting_year===2024);
+  $('k-dd').textContent = fmt(d24.deceased_donor_median_days,0); $('k-ld').textContent = fmt(d24.living_donor_median_days,0);
+  draw('ch-out',{type:'bar',data:{labels:YEARS,datasets:[{label:'Waitlist deaths',data:YEARS.map(y=>wd.find(r=>r.reporting_year===y).waitlist_deaths),backgroundColor:C.rose},{label:'Withdrawals',data:YEARS.map(y=>wd.find(r=>r.reporting_year===y).waitlist_withdrawals),backgroundColor:C.slate}]},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:gridY,x:noGridX}}});
+  draw('ch-mort',{type:'line',data:{labels:YEARS,datasets:[['CAN','Canada',C.teal],['USA','United States',C.gold]].map(([cc,l,col])=>({label:l,data:YEARS.map(y=>mort.find(r=>r.country_code===cc&&r.reporting_year===y).reported_deaths_per_million),borderColor:col,backgroundColor:col,tension:.3,pointRadius:4}))},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'per million'}},x:noGridX}}});
+  const DY=[2021,2022,2023,2024];
+  draw('ch-durtrend',{type:'line',data:{labels:DY,datasets:[
+    {label:'Deceased donor',data:DY.map(y=>dur.find(r=>r.reporting_year===y).deceased_donor_median_days),borderColor:C.teal,backgroundColor:C.teal,tension:.3,pointRadius:4},
+    {label:'Living donor',data:DY.map(y=>dur.find(r=>r.reporting_year===y).living_donor_median_days),borderColor:C.gold,backgroundColor:C.gold,tension:.3,pointRadius:4}]},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'median days'}},x:noGridX}}});
+  const po = provOut.filter(r=>r.reporting_year===2024).sort((a,b)=>(a.geography_name==='Canada')-(b.geography_name==='Canada')||b.combined_outcomes_per_million-a.combined_outcomes_per_million);
+  draw('ch-provout',{type:'bar',data:{labels:po.map(r=>r.geography_name),datasets:[{label:'Deaths /M',data:po.map(r=>r.deaths_per_million),backgroundColor:C.rose},{label:'Withdrawals /M',data:po.map(r=>r.withdrawals_per_million),backgroundColor:C.slate}]},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:gridY,x:noGridX}}});
+}
+
+// ---------- STRATEGY ----------
+function initStrategy(){
+  const by = {}; strat.forEach(r=>{(by[r.pillar_id]=by[r.pillar_id]||[]).push(r);});
+  const unit = (v,u) => u==='Transplants per million'?fmt(v)+' per million':u==='Percent'?fmt(v)+'%':u==='Percentage points'?fmt(v)+' pp':u==='Days'?fmt(v,0)+' days':u==='Transplants'?fmt(v,0):u==='Ratio'?fmt(v)+'×':fmt(v)+(u==='Index'?'':' '+u.toLowerCase());
+  $('pillars').innerHTML = Object.keys(by).sort().map(k=>{ const g=by[k], f=g[0];
+    return `<div class="card pillar"><h3><span class="tag">${k}</span>${f.strategic_pillar}</h3>
+      <div class="opp">${f.proposed_opportunity}</div>
+      <dl>${g.map(r=>`<dt>${r.indicator} <span class="pill">${r.reporting_period}</span></dt><dd>${unit(r.indicator_value,r.measurement_unit)}</dd>`).join('')}</dl>
+      <div class="lim"><b>Limitation:</b> ${f.interpretation_limitation}</div></div>`; }).join('');
+}
+
+// ---------- DATA ----------
+function initData(){
+  const names = Object.keys(V).sort(), sel = $('viewsel');
+  $('data-sub').textContent = `All ${names.length} analytical SQL views exported from the final MySQL database. Select a view to inspect or download its output.`;
+  sel.innerHTML = names.map(n=>`<option>${n}</option>`).join('');
+  sel.value = 'vw_transplantation_gap_decomposition';
+  const show = () => { const v = V[sel.value]; $('rowcount').textContent = v.rows.length+' rows · '+v.columns.length+' columns';
+    $('t-view').innerHTML = '<tr>'+v.columns.map(c=>`<th>${c}</th>`).join('')+'</tr>'+v.rows.map(r=>'<tr>'+r.map(x=>`<td>${x==null?'':typeof x==='number'?x.toLocaleString('en-US',{maximumFractionDigits:2}):x}</td>`).join('')+'</tr>').join(''); };
+  sel.onchange = show; show();
+  $('dl').onclick = () => { const v = V[sel.value], esc = x => x==null?'':/[",\n]/.test(String(x))?'"'+String(x).replace(/"/g,'""')+'"':x;
+    const csv = [v.columns.join(',')].concat(v.rows.map(r=>r.map(esc).join(','))).join('\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download = sel.value+'.csv'; a.click(); };
+  $('meta').textContent = `${D.meta.view_count} views exported ${D.meta.exported_at} from ${D.meta.source_backup}`;
+}
+
+// ---------- NAV ----------
+const inited = {};
+const init = {overview:initOverview,supply:initSupply,geo:initGeo,outcomes:initOutcomes,strategy:initStrategy,data:initData};
+function go(p){
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.p===p));
+  document.querySelectorAll('.page').forEach(s=>s.classList.toggle('active',s.id===p));
+  if(!inited[p]){ init[p](); inited[p]=true; }
+  if(location.hash!=='#'+p) history.replaceState(null,'','#'+p);
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.p));
+initData(); inited.data = true;
+const fromHash = () => { const h = location.hash.slice(1); return h in init ? h : 'overview'; };
+window.addEventListener('hashchange', () => go(fromHash()));
+go(fromHash());
+})();
+</script>
+</body>
+</html>
