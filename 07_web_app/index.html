@@ -127,13 +127,13 @@ footer{max-width:1280px;margin:0 auto;padding:0 24px 30px;font-size:12px;color:v
 <!-- PATIENT OUTCOMES -->
 <section class="page" id="outcomes">
   <div class="kpis">
-    <div class="kpi"><div class="l">Canadian waitlist deaths, 2021–2025</div><div class="v" id="k-deaths">–</div><div class="s">reported deaths while waiting</div></div>
-    <div class="kpi"><div class="l">Canadian waitlist withdrawals, 2021–2025</div><div class="v" id="k-wd">–</div><div class="s">reported removals from the list</div></div>
+    <div class="kpi can"><div class="l">Canadian waitlist deaths, 2021–2025</div><div class="v" id="k-deaths">–</div><div class="s">reported deaths while waiting</div></div>
+    <div class="kpi us"><div class="l">Canadian waitlist withdrawals, 2021–2025</div><div class="v" id="k-wd">–</div><div class="s">reported removals from the list</div></div>
     <div class="kpi"><div class="l">Median wait, deceased donor (2024)</div><div class="v" id="k-dd">–</div><div class="s">days from dialysis start, excl. Quebec</div></div>
     <div class="kpi"><div class="l">Median wait, living donor (2024)</div><div class="v" id="k-ld">–</div><div class="s">days from dialysis start, excl. Quebec</div></div>
   </div>
   <div class="grid">
-    <div class="card c6"><h3>Canadian waitlist deaths and withdrawals</h3><div class="sub">Reported counts by year</div><div class="chart"><canvas id="ch-out"></canvas></div></div>
+    <div class="card c6"><h3>Canadian waitlist outcomes</h3><div class="sub">Reported deaths and withdrawals by year</div><div class="chart"><canvas id="ch-out"></canvas></div></div>
     <div class="card c6"><h3>Waitlist mortality per million</h3><div class="sub">Canada (reported deaths) vs US (death-related removals)</div><div class="chart"><canvas id="ch-mort"></canvas></div></div>
     <div class="card c6"><h3>Dialysis-to-transplant duration trend</h3><div class="sub">Canada, median days (excludes Quebec)</div><div class="chart"><canvas id="ch-durtrend"></canvas></div></div>
     <div class="card c6"><h3>Provincial outcomes per million (2024)</h3><div class="sub">Reported deaths and withdrawals per million population</div><div class="chart"><canvas id="ch-provout"></canvas></div></div>
@@ -269,7 +269,7 @@ function renderGeo(){
   const nat = tr('CAN',y).transplants_per_million;
   $('geo-sub').textContent = `Transplants per million by donor type, ${y} (Canada overall: ${fmt(nat)})`;
   draw('ch-prov',{type:'bar',data:{labels:p.map(r=>r.geography_name),datasets:[
-    {label:'Living donor',data:p.map(r=>r.living_transplants_per_million),backgroundColor:C.navy},
+    {label:'Living donor',data:p.map(r=>r.living_transplants_per_million),backgroundColor:C.gold},
     {label:'Deceased donor',data:p.map(r=>r.deceased_transplants_per_million),backgroundColor:C.teal}]},
     options:{indexAxis:'y',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{footer:items=>'Total: '+fmt(p[items[0].dataIndex].transplants_per_million)+' per million'}}},scales:{x:{...gridY,stacked:true,title:{display:true,text:'per million'}},y:{...noGridX,stacked:true}}}});
 }
@@ -292,8 +292,8 @@ function initOutcomes(){
   $('k-wd').textContent = fmt(wd.reduce((s,r)=>s+r.waitlist_withdrawals,0),0);
   const d24 = dur.find(r=>r.reporting_year===2024);
   $('k-dd').textContent = fmt(d24.deceased_donor_median_days,0); $('k-ld').textContent = fmt(d24.living_donor_median_days,0);
-  draw('ch-out',{type:'bar',data:{labels:YEARS,datasets:[{label:'Waitlist deaths',data:YEARS.map(y=>wd.find(r=>r.reporting_year===y).waitlist_deaths),backgroundColor:C.rose},{label:'Withdrawals',data:YEARS.map(y=>wd.find(r=>r.reporting_year===y).waitlist_withdrawals),backgroundColor:C.slate}]},
-    options:{plugins:{legend:{position:'bottom'}},scales:{y:gridY,x:noGridX}}});
+  draw('ch-out',{type:'bar',data:{labels:YEARS,datasets:[{label:'Reported deaths',data:YEARS.map(y=>wd.find(r=>r.reporting_year===y).waitlist_deaths),backgroundColor:C.teal},{label:'Withdrawals',data:YEARS.map(y=>wd.find(r=>r.reporting_year===y).waitlist_withdrawals),backgroundColor:C.gold}]},
+    options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,stacked:true},x:{...noGridX,stacked:true}}}});
   draw('ch-mort',{type:'line',data:{labels:YEARS,datasets:[['CAN','Canada',C.teal],['USA','United States',C.gold]].map(([cc,l,col])=>({label:l,data:YEARS.map(y=>mort.find(r=>r.country_code===cc&&r.reporting_year===y).reported_deaths_per_million),borderColor:col,backgroundColor:col,tension:.3,pointRadius:4}))},
     options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'per million'}},x:noGridX}}});
   const DY=[2021,2022,2023,2024];
@@ -302,7 +302,7 @@ function initOutcomes(){
     {label:'Living donor',data:DY.map(y=>dur.find(r=>r.reporting_year===y).living_donor_median_days),borderColor:C.gold,backgroundColor:C.gold,tension:.3,pointRadius:4}]},
     options:{plugins:{legend:{position:'bottom'}},scales:{y:{...gridY,title:{display:true,text:'median days'}},x:noGridX}}});
   const po = provOut.filter(r=>r.reporting_year===2024).sort((a,b)=>(a.geography_name==='Canada')-(b.geography_name==='Canada')||b.combined_outcomes_per_million-a.combined_outcomes_per_million);
-  draw('ch-provout',{type:'bar',data:{labels:po.map(r=>r.geography_name),datasets:[{label:'Deaths /M',data:po.map(r=>r.deaths_per_million),backgroundColor:C.rose},{label:'Withdrawals /M',data:po.map(r=>r.withdrawals_per_million),backgroundColor:C.slate}]},
+  draw('ch-provout',{type:'bar',data:{labels:po.map(r=>r.geography_name),datasets:[{label:'Deaths /M',data:po.map(r=>r.deaths_per_million),backgroundColor:C.teal},{label:'Withdrawals /M',data:po.map(r=>r.withdrawals_per_million),backgroundColor:C.gold}]},
     options:{plugins:{legend:{position:'bottom'}},scales:{y:gridY,x:noGridX}}});
 }
 
