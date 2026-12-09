@@ -1,0 +1,275 @@
+reporting_year,geography_code,specialty,check,expected,actual,passed
+2021,CAN,__Nephrology,rate_matches_count_population,1.8227052271943227,1.822705227194323,True
+2021,CAN,__Nephrology,sex_counts_reconcile,697,697,True
+2021,CAN,__Nephrology — Pediatrics,rate_matches_count_population,0.1490591075323908,0.1490591075323908,True
+2021,CAN,__Nephrology — Pediatrics,sex_counts_reconcile,57,57,True
+2021,PE,__Nephrology,rate_matches_count_population,1.8503327515064794,1.850332751506479,True
+2021,PE,__Nephrology,sex_counts_reconcile,3,3,True
+2021,NS,__Nephrology,rate_matches_count_population,1.5001380126971682,1.500138012697168,True
+2021,NS,__Nephrology,sex_counts_reconcile,15,15,True
+2021,NS,__Nephrology — Pediatrics,rate_matches_count_population,0.3000276025394336,0.3000276025394336,True
+2021,NS,__Nephrology — Pediatrics,sex_counts_reconcile,3,3,True
+2021,NB,__Nephrology,rate_matches_count_population,1.5174468451015553,1.517446845101555,True
+2021,NB,__Nephrology,sex_counts_reconcile,12,12,True
+2021,QC,__Nephrology,rate_matches_count_population,2.2165137272194886,2.216513727219489,True
+2021,QC,__Nephrology,sex_counts_reconcile,190,190,True
+2021,QC,__Nephrology — Pediatrics,rate_matches_count_population,0.10499275549987051,0.1049927554998705,True
+2021,QC,__Nephrology — Pediatrics,sex_counts_reconcile,9,9,True
+2021,ON,__Nephrology,rate_matches_count_population,1.7854149519945712,1.785414951994571,True
+2021,ON,__Nephrology,sex_counts_reconcile,265,265,True
+2021,ON,__Nephrology — Pediatrics,rate_matches_count_population,0.1414857131769283,0.1414857131769283,True
+2021,ON,__Nephrology — Pediatrics,sex_counts_reconcile,21,21,True
+2021,MB,__Nephrology,rate_matches_count_population,1.7960750730643338,1.796075073064334,True
+2021,MB,__Nephrology,sex_counts_reconcile,25,25,True
+2021,MB,__Nephrology — Pediatrics,rate_matches_count_population,0.3592150146128668,0.3592150146128668,True
+2021,MB,__Nephrology — Pediatrics,sex_counts_reconcile,5,5,True
+2021,SK,__Nephrology,rate_matches_count_population,1.3702020448552767,1.370202044855277,True
+2021,SK,__Nephrology,sex_counts_reconcile,16,16,True
+2021,SK,__Nephrology — Pediatrics,rate_matches_count_population,0.1712752556069096,0.1712752556069096,True
+2021,SK,__Nephrology — Pediatrics,sex_counts_reconcile,2,2,True
+2021,AB,__Nephrology,rate_matches_count_population,1.9406385738924086,1.940638573892409,True
+2021,AB,__Nephrology,sex_counts_reconcile,86,86,True
+2021,AB,__Nephrology — Pediatrics,rate_matches_count_population,0.24822121293972668,0.2482212129397267,True
+2021,AB,__Nephrology — Pediatrics,sex_counts_reconcile,11,11,True
+2021,BC,__Nephrology,rate_matches_count_population,1.6262760287869988,1.626276028786999,True
+2021,BC,__Nephrology,sex_counts_reconcile,85,85,True
+2021,BC,__Nephrology — Pediatrics,rate_matches_count_population,0.11479595497319993,0.1147959549731999,True
+2021,BC,__Nephrology — Pediatrics,sex_counts_reconcile,6,6,True
+2022,CAN,__Nephrology,rate_matches_count_population,1.8716239523912268,1.871623952391227,True
+2022,CAN,__Nephrology,sex_counts_reconcile,729,729,True
+2022,CAN,__Nephrology — Pediatrics,rate_matches_count_population,0.15661050904782559,0.1566105090478256,True
+2022,CAN,__Nephrology — Pediatrics,sex_counts_reconcile,61,61,True
+2022,NL,__Nephrology,rate_matches_count_population,0.564698441620534,0.564698441620534,True
+2022,NL,__Nephrology,sex_counts_reconcile,3,3,True
+2022,PE,__Nephrology,rate_matches_count_population,1.7942583732057418,1.794258373205742,True
+2022,PE,__Nephrology,sex_counts_reconcile,3,3,True
+2022,NS,__Nephrology,rate_matches_count_population,1.7577541370696677,1.757754137069668,True
+2022,NS,__Nephrology,sex_counts_reconcile,18,18,True
+2022,NS,__Nephrology — Pediatrics,rate_matches_count_population,0.29295902284494457,0.2929590228449446,True
+2022,NS,__Nephrology — Pediatrics,sex_counts_reconcile,3,3,True
+2022,NB,__Nephrology,rate_matches_count_population,1.7308117878173106,1.73081178781731,True
+2022,NB,__Nephrology,sex_counts_reconcile,14,14,True
+2022,QC,__Nephrology,rate_matches_count_population,2.2722126957173865,2.272212695717386,True
+2022,QC,__Nephrology,sex_counts_reconcile,197,197,True
+2022,QC,__Nephrology — Pediatrics,rate_matches_count_population,0.12687482057305205,0.126874820573052,True
+2022,QC,__Nephrology — Pediatrics,sex_counts_reconcile,11,11,True
+2022,ON,__Nephrology,rate_matches_count_population,1.7748938428734646,1.774893842873465,True
+2022,ON,__Nephrology,sex_counts_reconcile,269,269,True
+2022,ON,__Nephrology — Pediatrics,rate_matches_count_population,0.13196236749988585,0.1319623674998859,True
+2022,ON,__Nephrology — Pediatrics,sex_counts_reconcile,20,20,True
+2022,MB,__Nephrology,rate_matches_count_population,1.8394083330857205,1.839408333085721,True
+2022,MB,__Nephrology,sex_counts_reconcile,26,26,True
+2022,MB,__Nephrology — Pediatrics,rate_matches_count_population,0.35373237174725397,0.353732371747254,True
+2022,MB,__Nephrology — Pediatrics,sex_counts_reconcile,5,5,True
+2022,SK,__Nephrology,rate_matches_count_population,1.4421494474022647,1.442149447402265,True
+2022,SK,__Nephrology,sex_counts_reconcile,17,17,True
+2022,SK,__Nephrology — Pediatrics,rate_matches_count_population,0.16966464087085467,0.1696646408708547,True
+2022,SK,__Nephrology — Pediatrics,sex_counts_reconcile,2,2,True
+2022,AB,__Nephrology,rate_matches_count_population,2.038676801254052,2.038676801254052,True
+2022,AB,__Nephrology,sex_counts_reconcile,92,92,True
+2022,AB,__Nephrology — Pediatrics,rate_matches_count_population,0.2215953044841361,0.2215953044841361,True
+2022,AB,__Nephrology — Pediatrics,sex_counts_reconcile,10,10,True
+2022,BC,__Nephrology,rate_matches_count_population,1.67946637754964,1.67946637754964,True
+2022,BC,__Nephrology,sex_counts_reconcile,90,90,True
+2022,BC,__Nephrology — Pediatrics,rate_matches_count_population,0.18660737528329333,0.1866073752832933,True
+2022,BC,__Nephrology — Pediatrics,sex_counts_reconcile,10,10,True
+2023,CAN,__Nephrology,rate_matches_count_population,1.8776956918469652,1.877695691846965,True
+2023,CAN,__Nephrology,sex_counts_reconcile,752,752,True
+2023,CAN,__Nephrology — Pediatrics,rate_matches_count_population,0.15231308138652247,0.1523130813865225,True
+2023,CAN,__Nephrology — Pediatrics,sex_counts_reconcile,61,61,True
+2023,NL,__Nephrology,rate_matches_count_population,1.4848113083229242,1.484811308322924,True
+2023,NL,__Nephrology,sex_counts_reconcile,8,8,True
+2023,PE,__Nephrology,rate_matches_count_population,1.7267777176603314,1.726777717660331,True
+2023,PE,__Nephrology,sex_counts_reconcile,3,3,True
+2023,NS,__Nephrology,rate_matches_count_population,1.8043599033242959,1.804359903324296,True
+2023,NS,__Nephrology,sex_counts_reconcile,19,19,True
+2023,NS,__Nephrology — Pediatrics,rate_matches_count_population,0.28489893210383616,0.2848989321038362,True
+2023,NS,__Nephrology — Pediatrics,sex_counts_reconcile,3,3,True
+2023,NB,__Nephrology,rate_matches_count_population,1.6845084183308205,1.684508418330821,True
+2023,NB,__Nephrology,sex_counts_reconcile,14,14,True
+2023,QC,__Nephrology,rate_matches_count_population,2.210459303970574,2.210459303970574,True
+2023,QC,__Nephrology,sex_counts_reconcile,195,195,True
+2023,QC,__Nephrology — Pediatrics,rate_matches_count_population,0.12469257612141701,0.124692576121417,True
+2023,QC,__Nephrology — Pediatrics,sex_counts_reconcile,11,11,True
+2023,ON,__Nephrology,rate_matches_count_population,1.739966931672586,1.739966931672586,True
+2023,ON,__Nephrology,sex_counts_reconcile,272,272,True
+2023,ON,__Nephrology — Pediatrics,rate_matches_count_population,0.13433568222472173,0.1343356822247217,True
+2023,ON,__Nephrology — Pediatrics,sex_counts_reconcile,21,21,True
+2023,MB,__Nephrology,rate_matches_count_population,2.2020338535179556,2.202033853517956,True
+2023,MB,__Nephrology,sex_counts_reconcile,32,32,True
+2023,MB,__Nephrology — Pediatrics,rate_matches_count_population,0.34406778961218054,0.3440677896121805,True
+2023,MB,__Nephrology — Pediatrics,sex_counts_reconcile,5,5,True
+2023,SK,__Nephrology,rate_matches_count_population,1.817795724379202,1.817795724379202,True
+2023,SK,__Nephrology,sex_counts_reconcile,22,22,True
+2023,SK,__Nephrology — Pediatrics,rate_matches_count_population,0.16525415676174565,0.1652541567617457,True
+2023,SK,__Nephrology — Pediatrics,sex_counts_reconcile,2,2,True
+2023,AB,__Nephrology,rate_matches_count_population,1.9408878090064021,1.940887809006402,True
+2023,AB,__Nephrology,sex_counts_reconcile,91,91,True
+2023,AB,__Nephrology — Pediatrics,rate_matches_count_population,0.19195593715447934,0.1919559371544793,True
+2023,AB,__Nephrology — Pediatrics,sex_counts_reconcile,9,9,True
+2023,BC,__Nephrology,rate_matches_count_population,1.740613740404867,1.740613740404867,True
+2023,BC,__Nephrology,sex_counts_reconcile,96,96,True
+2023,BC,__Nephrology — Pediatrics,rate_matches_count_population,0.1813139312921736,0.1813139312921736,True
+2023,BC,__Nephrology — Pediatrics,sex_counts_reconcile,10,10,True
+2024,CAN,__Nephrology,rate_matches_count_population,1.8564148427007112,1.856414842700711,True
+2024,CAN,__Nephrology,sex_counts_reconcile,766,766,True
+2024,CAN,__Nephrology — Pediatrics,rate_matches_count_population,0.15510515657029442,0.1551051565702944,True
+2024,CAN,__Nephrology — Pediatrics,sex_counts_reconcile,64,64,True
+2024,NL,__Nephrology,rate_matches_count_population,1.6457323417491208,1.645732341749121,True
+2024,NL,__Nephrology,sex_counts_reconcile,9,9,True
+2024,PE,__Nephrology,rate_matches_count_population,1.669365474183263,1.669365474183263,True
+2024,PE,__Nephrology,sex_counts_reconcile,3,3,True
+2024,NS,__Nephrology,rate_matches_count_population,1.8471160515308436,1.847116051530844,True
+2024,NS,__Nephrology,sex_counts_reconcile,20,20,True
+2024,NS,__Nephrology — Pediatrics,rate_matches_count_population,0.2770674077296265,0.2770674077296265,True
+2024,NS,__Nephrology — Pediatrics,sex_counts_reconcile,3,3,True
+2024,NB,__Nephrology,rate_matches_count_population,1.631144609125322,1.631144609125322,True
+2024,NB,__Nephrology,sex_counts_reconcile,14,14,True
+2024,QC,__Nephrology,rate_matches_count_population,2.1899902106325912,2.189990210632591,True
+2024,QC,__Nephrology,sex_counts_reconcile,197,197,True
+2024,QC,__Nephrology — Pediatrics,rate_matches_count_population,0.13340041892178223,0.1334004189217822,True
+2024,QC,__Nephrology — Pediatrics,sex_counts_reconcile,12,12,True
+2024,ON,__Nephrology,rate_matches_count_population,1.7281109201930505,1.72811092019305,True
+2024,ON,__Nephrology,sex_counts_reconcile,279,279,True
+2024,ON,__Nephrology — Pediatrics,rate_matches_count_population,0.13007286496076723,0.1300728649607672,True
+2024,ON,__Nephrology — Pediatrics,sex_counts_reconcile,21,21,True
+2024,MB,__Nephrology,rate_matches_count_population,2.144565135804587,2.144565135804587,True
+2024,MB,__Nephrology,sex_counts_reconcile,32,32,True
+2024,MB,__Nephrology — Pediatrics,rate_matches_count_population,0.33508830246946675,0.3350883024694667,True
+2024,MB,__Nephrology — Pediatrics,sex_counts_reconcile,5,5,True
+2024,SK,__Nephrology,rate_matches_count_population,1.602733622466479,1.602733622466479,True
+2024,SK,__Nephrology,sex_counts_reconcile,20,20,True
+2024,SK,__Nephrology — Pediatrics,rate_matches_count_population,0.16027336224664787,0.1602733622466479,True
+2024,SK,__Nephrology — Pediatrics,sex_counts_reconcile,2,2,True
+2024,AB,__Nephrology,rate_matches_count_population,1.853726703646138,1.853726703646138,True
+2024,AB,__Nephrology,sex_counts_reconcile,91,91,True
+2024,AB,__Nephrology — Pediatrics,rate_matches_count_population,0.22407685428689578,0.2240768542868958,True
+2024,AB,__Nephrology — Pediatrics,sex_counts_reconcile,11,11,True
+2024,BC,__Nephrology,rate_matches_count_population,1.7809552056262667,1.780955205626267,True
+2024,BC,__Nephrology,sex_counts_reconcile,101,101,True
+2024,BC,__Nephrology — Pediatrics,rate_matches_count_population,0.17633219857685808,0.1763321985768581,True
+2024,BC,__Nephrology — Pediatrics,sex_counts_reconcile,10,10,True
+2025,NL,__Nephrology,rate_matches_count_population,1.8184760806748728,1.818476080674873,True
+2025,NL,__Nephrology,sex_counts_reconcile,10,10,True
+2025,PE,__Nephrology,rate_matches_count_population,2.1898969106029336,2.189896910602934,True
+2025,PE,__Nephrology,sex_counts_reconcile,4,4,True
+2025,NS,__Nephrology,rate_matches_count_population,1.9208869009233978,1.920886900923398,True
+2025,NS,__Nephrology,sex_counts_reconcile,21,21,True
+2025,NS,__Nephrology — Pediatrics,rate_matches_count_population,0.27441241441762826,0.2744124144176283,True
+2025,NS,__Nephrology — Pediatrics,sex_counts_reconcile,3,3,True
+2025,NB,__Nephrology,rate_matches_count_population,1.839752921182685,1.839752921182685,True
+2025,NB,__Nephrology,sex_counts_reconcile,16,16,True
+2025,QC,__Nephrology,rate_matches_count_population,2.2741581557769632,2.274158155776963,True
+2025,QC,__Nephrology,sex_counts_reconcile,206,206,True
+2025,QC,__Nephrology — Pediatrics,rate_matches_count_population,0.15455443777124994,0.1545544377712499,True
+2025,QC,__Nephrology — Pediatrics,sex_counts_reconcile,14,14,True
+2025,MB,__Nephrology,rate_matches_count_population,2.384576558817568,2.384576558817568,True
+2025,MB,__Nephrology,sex_counts_reconcile,36,36,True
+2025,MB,__Nephrology — Pediatrics,rate_matches_count_population,0.39742942646959467,0.3974294264695947,True
+2025,MB,__Nephrology — Pediatrics,sex_counts_reconcile,6,6,True
+2025,SK,__Nephrology,rate_matches_count_population,2.2100162672983106,2.210016267298311,True
+2025,SK,__Nephrology,sex_counts_reconcile,28,28,True
+2025,SK,__Nephrology — Pediatrics,rate_matches_count_population,0.31571660961404435,0.3157166096140444,True
+2025,SK,__Nephrology — Pediatrics,sex_counts_reconcile,4,4,True
+2025,AB,__Nephrology,rate_matches_count_population,2.0280966948784194,2.028096694878419,True
+2025,AB,__Nephrology,sex_counts_reconcile,102,102,True
+2025,AB,__Nephrology — Pediatrics,rate_matches_count_population,0.19883300930180586,0.1988330093018058,True
+2025,AB,__Nephrology — Pediatrics,sex_counts_reconcile,10,10,True
+2025,BC,__Nephrology,rate_matches_count_population,1.9482105948957584,1.948210594895758,True
+2025,BC,__Nephrology,sex_counts_reconcile,111,111,True
+2025,BC,__Nephrology — Pediatrics,rate_matches_count_population,0.22816880841121492,0.228168808411215,True
+2025,BC,__Nephrology — Pediatrics,sex_counts_reconcile,13,13,True
+2021,CAN,__Nephrology,population_matches_all_physicians,38239864,38239864,True
+2021,CAN,__Nephrology — Pediatrics,population_matches_all_physicians,38239864,38239864,True
+2021,PE,__Nephrology,population_matches_all_physicians,162133,162133,True
+2021,NS,__Nephrology,population_matches_all_physicians,999908,999908,True
+2021,NS,__Nephrology — Pediatrics,population_matches_all_physicians,999908,999908,True
+2021,NB,__Nephrology,population_matches_all_physicians,790802,790802,True
+2021,QC,__Nephrology,population_matches_all_physicians,8572020,8572020,True
+2021,QC,__Nephrology — Pediatrics,population_matches_all_physicians,8572020,8572020,True
+2021,ON,__Nephrology,population_matches_all_physicians,14842488,14842488,True
+2021,ON,__Nephrology — Pediatrics,population_matches_all_physicians,14842488,14842488,True
+2021,MB,__Nephrology,population_matches_all_physicians,1391924,1391924,True
+2021,MB,__Nephrology — Pediatrics,population_matches_all_physicians,1391924,1391924,True
+2021,SK,__Nephrology,population_matches_all_physicians,1167711,1167711,True
+2021,SK,__Nephrology — Pediatrics,population_matches_all_physicians,1167711,1167711,True
+2021,AB,__Nephrology,population_matches_all_physicians,4431531,4431531,True
+2021,AB,__Nephrology — Pediatrics,population_matches_all_physicians,4431531,4431531,True
+2021,BC,__Nephrology,population_matches_all_physicians,5226665,5226665,True
+2021,BC,__Nephrology — Pediatrics,population_matches_all_physicians,5226665,5226665,True
+2022,CAN,__Nephrology,population_matches_all_physicians,38950132,38950132,True
+2022,CAN,__Nephrology — Pediatrics,population_matches_all_physicians,38950132,38950132,True
+2022,NL,__Nephrology,population_matches_all_physicians,531257,531257,True
+2022,PE,__Nephrology,population_matches_all_physicians,167200,167200,True
+2022,NS,__Nephrology,population_matches_all_physicians,1024034,1024034,True
+2022,NS,__Nephrology — Pediatrics,population_matches_all_physicians,1024034,1024034,True
+2022,NB,__Nephrology,population_matches_all_physicians,808869,808869,True
+2022,QC,__Nephrology,population_matches_all_physicians,8669963,8669963,True
+2022,QC,__Nephrology — Pediatrics,population_matches_all_physicians,8669963,8669963,True
+2022,ON,__Nephrology,population_matches_all_physicians,15155836,15155836,True
+2022,ON,__Nephrology — Pediatrics,population_matches_all_physicians,15155836,15155836,True
+2022,MB,__Nephrology,population_matches_all_physicians,1413498,1413498,True
+2022,MB,__Nephrology — Pediatrics,population_matches_all_physicians,1413498,1413498,True
+2022,SK,__Nephrology,population_matches_all_physicians,1178796,1178796,True
+2022,SK,__Nephrology — Pediatrics,population_matches_all_physicians,1178796,1178796,True
+2022,AB,__Nephrology,population_matches_all_physicians,4512731,4512731,True
+2022,AB,__Nephrology — Pediatrics,population_matches_all_physicians,4512731,4512731,True
+2022,BC,__Nephrology,population_matches_all_physicians,5358845,5358845,True
+2022,BC,__Nephrology — Pediatrics,population_matches_all_physicians,5358845,5358845,True
+2023,CAN,__Nephrology,population_matches_all_physicians,40049088,40049088,True
+2023,CAN,__Nephrology — Pediatrics,population_matches_all_physicians,40049088,40049088,True
+2023,NL,__Nephrology,population_matches_all_physicians,538789,538789,True
+2023,PE,__Nephrology,population_matches_all_physicians,173734,173734,True
+2023,NS,__Nephrology,population_matches_all_physicians,1053005,1053005,True
+2023,NS,__Nephrology — Pediatrics,population_matches_all_physicians,1053005,1053005,True
+2023,NB,__Nephrology,population_matches_all_physicians,831103,831103,True
+2023,QC,__Nephrology,population_matches_all_physicians,8821696,8821696,True
+2023,QC,__Nephrology — Pediatrics,population_matches_all_physicians,8821696,8821696,True
+2023,ON,__Nephrology,population_matches_all_physicians,15632481,15632481,True
+2023,ON,__Nephrology — Pediatrics,population_matches_all_physicians,15632481,15632481,True
+2023,MB,__Nephrology,population_matches_all_physicians,1453202,1453202,True
+2023,MB,__Nephrology — Pediatrics,population_matches_all_physicians,1453202,1453202,True
+2023,SK,__Nephrology,population_matches_all_physicians,1210257,1210257,True
+2023,SK,__Nephrology — Pediatrics,population_matches_all_physicians,1210257,1210257,True
+2023,AB,__Nephrology,population_matches_all_physicians,4688576,4688576,True
+2023,AB,__Nephrology — Pediatrics,population_matches_all_physicians,4688576,4688576,True
+2023,BC,__Nephrology,population_matches_all_physicians,5515296,5515296,True
+2023,BC,__Nephrology — Pediatrics,population_matches_all_physicians,5515296,5515296,True
+2024,CAN,__Nephrology,population_matches_all_physicians,41262329,41262329,True
+2024,CAN,__Nephrology — Pediatrics,population_matches_all_physicians,41262329,41262329,True
+2024,NL,__Nephrology,population_matches_all_physicians,546869,546869,True
+2024,PE,__Nephrology,population_matches_all_physicians,179709,179709,True
+2024,NS,__Nephrology,population_matches_all_physicians,1082769,1082769,True
+2024,NS,__Nephrology — Pediatrics,population_matches_all_physicians,1082769,1082769,True
+2024,NB,__Nephrology,population_matches_all_physicians,858293,858293,True
+2024,QC,__Nephrology,population_matches_all_physicians,8995474,8995474,True
+2024,QC,__Nephrology — Pediatrics,population_matches_all_physicians,8995474,8995474,True
+2024,ON,__Nephrology,population_matches_all_physicians,16144797,16144797,True
+2024,ON,__Nephrology — Pediatrics,population_matches_all_physicians,16144797,16144797,True
+2024,MB,__Nephrology,population_matches_all_physicians,1492144,1492144,True
+2024,MB,__Nephrology — Pediatrics,population_matches_all_physicians,1492144,1492144,True
+2024,SK,__Nephrology,population_matches_all_physicians,1247868,1247868,True
+2024,SK,__Nephrology — Pediatrics,population_matches_all_physicians,1247868,1247868,True
+2024,AB,__Nephrology,population_matches_all_physicians,4909030,4909030,True
+2024,AB,__Nephrology — Pediatrics,population_matches_all_physicians,4909030,4909030,True
+2024,BC,__Nephrology,population_matches_all_physicians,5671114,5671114,True
+2024,BC,__Nephrology — Pediatrics,population_matches_all_physicians,5671114,5671114,True
+2025,CAN,__Nephrology,population_matches_all_physicians,41651653,41651653,True
+2025,CAN,__Nephrology — Pediatrics,population_matches_all_physicians,41651653,41651653,True
+2025,NL,__Nephrology,population_matches_all_physicians,549911,549911,True
+2025,PE,__Nephrology,population_matches_all_physicians,182657,182657,True
+2025,NS,__Nephrology,population_matches_all_physicians,1093245,1093245,True
+2025,NS,__Nephrology — Pediatrics,population_matches_all_physicians,1093245,1093245,True
+2025,NB,__Nephrology,population_matches_all_physicians,869682,869682,True
+2025,QC,__Nephrology,population_matches_all_physicians,9058297,9058297,True
+2025,QC,__Nephrology — Pediatrics,population_matches_all_physicians,9058297,9058297,True
+2025,ON,__Nephrology,population_matches_all_physicians,16258260,16258260,True
+2025,ON,__Nephrology — Pediatrics,population_matches_all_physicians,16258260,16258260,True
+2025,MB,__Nephrology,population_matches_all_physicians,1509702,1509702,True
+2025,MB,__Nephrology — Pediatrics,population_matches_all_physicians,1509702,1509702,True
+2025,SK,__Nephrology,population_matches_all_physicians,1266959,1266959,True
+2025,SK,__Nephrology — Pediatrics,population_matches_all_physicians,1266959,1266959,True
+2025,AB,__Nephrology,population_matches_all_physicians,5029346,5029346,True
+2025,AB,__Nephrology — Pediatrics,population_matches_all_physicians,5029346,5029346,True
+2025,BC,__Nephrology,population_matches_all_physicians,5697536,5697536,True
+2025,BC,__Nephrology — Pediatrics,population_matches_all_physicians,5697536,5697536,True

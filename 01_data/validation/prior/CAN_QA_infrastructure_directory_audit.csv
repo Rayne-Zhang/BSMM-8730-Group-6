@@ -1,0 +1,303 @@
+dataset,check,cleaned,source,result
+CAN13,BC,3,3,pass
+CAN13,AB,3,3,pass
+CAN13,SK,1,1,pass
+CAN13,MB,2,2,pass
+CAN13,ON,7,7,pass
+CAN13,QC,8,8,pass
+CAN13,NS,2,2,pass
+CAN13,CAN,26,26,pass
+CAN14,BC:full_care_dialysis_program,13,13,pass
+CAN14,AB:full_care_dialysis_program,9,9,pass
+CAN14,SK:full_care_dialysis_program,3,3,pass
+CAN14,MB:full_care_dialysis_program,5,5,pass
+CAN14,ON:full_care_dialysis_program,34,34,pass
+CAN14,QC:full_care_dialysis_program,26,26,pass
+CAN14,NB:full_care_dialysis_program,4,4,pass
+CAN14,NS:full_care_dialysis_program,5,5,pass
+CAN14,PE:full_care_dialysis_program,2,2,pass
+CAN14,NL:full_care_dialysis_program,4,4,pass
+CAN14,NT:full_care_dialysis_program,0,0,pass
+CAN14,CAN:full_care_dialysis_program,105,105,pass
+CAN14,BC:affiliated_community_centre,29,29,pass
+CAN14,AB:affiliated_community_centre,29,29,pass
+CAN14,SK:affiliated_community_centre,11,11,pass
+CAN14,MB:affiliated_community_centre,17,17,pass
+CAN14,ON:affiliated_community_centre,70,70,pass
+CAN14,QC:affiliated_community_centre,36,36,pass
+CAN14,NB:affiliated_community_centre,7,7,pass
+CAN14,NS:affiliated_community_centre,13,13,pass
+CAN14,PE:affiliated_community_centre,2,2,pass
+CAN14,NL:affiliated_community_centre,11,11,pass
+CAN14,NT:affiliated_community_centre,0,0,pass
+CAN14,CAN:affiliated_community_centre,225,225,pass
+CAN14,BC:independent_hemodialysis_facility,0,0,pass
+CAN14,AB:independent_hemodialysis_facility,0,0,pass
+CAN14,SK:independent_hemodialysis_facility,0,0,pass
+CAN14,MB:independent_hemodialysis_facility,0,0,pass
+CAN14,ON:independent_hemodialysis_facility,3,3,pass
+CAN14,QC:independent_hemodialysis_facility,5,5,pass
+CAN14,NB:independent_hemodialysis_facility,0,0,pass
+CAN14,NS:independent_hemodialysis_facility,0,0,pass
+CAN14,PE:independent_hemodialysis_facility,0,0,pass
+CAN14,NL:independent_hemodialysis_facility,0,0,pass
+CAN14,NT:independent_hemodialysis_facility,2,2,pass
+CAN14,CAN:independent_hemodialysis_facility,10,10,pass
+CAN15,CAN15-1-3:source_province,Alberta,Alberta,pass
+CAN15,CAN15-1-3:city,Calgary,Calgary,pass
+CAN15,CAN15-1-3:facility_code,80015,80015,pass
+CAN15,CAN15-1-3:program_name,Southern Alberta Transplant Program,Southern Alberta Transplant Program,pass
+CAN15,CAN15-1-3:facility_name,Alberta Children's Hospital,Alberta Children's Hospital,pass
+CAN15,CAN15-1-3:phone,403-955-7211,403-955-7211,pass
+CAN15,CAN15-1-3:address,"2888 Shaganappi Trail, North West","2888 Shaganappi Trail, North West",pass
+CAN15,CAN15-1-3:postal_code,T3B 6A8,T3B 6A8,pass
+CAN15,CAN15-1-4:source_province,Alberta,Alberta,pass
+CAN15,CAN15-1-4:city,Calgary,Calgary,pass
+CAN15,CAN15-1-4:facility_code,80016,80016,pass
+CAN15,CAN15-1-4:program_name,Southern Alberta Transplant Program,Southern Alberta Transplant Program,pass
+CAN15,CAN15-1-4:facility_name,Foothills Medical Centre,Foothills Medical Centre,pass
+CAN15,CAN15-1-4:phone,403-944-1110,403-944-1110,pass
+CAN15,CAN15-1-4:address,"1403 - 29th Street, North West","1403 - 29th Street, North West",pass
+CAN15,CAN15-1-4:postal_code,T2N 2T9,T2N 2T9,pass
+CAN15,CAN15-1-5:source_province,Alberta,Alberta,pass
+CAN15,CAN15-1-5:city,Edmonton,Edmonton,pass
+CAN15,CAN15-1-5:facility_code,80044,80044,pass
+CAN15,CAN15-1-5:program_name,University of Alberta Hospital Transplant Services,University of Alberta Hospital Transplant Services,pass
+CAN15,CAN15-1-5:facility_name,University of Alberta Hospital,University of Alberta Hospital,pass
+CAN15,CAN15-1-5:phone,780-407-8822,780-407-8822,pass
+CAN15,CAN15-1-5:address,"8440 - 112th Street, Walter C. Mackenzie Centre","8440 - 112th Street, Walter C. Mackenzie Centre",pass
+CAN15,CAN15-1-5:postal_code,T6G 2B7,T6G 2B7,pass
+CAN15,CAN15-2-3:source_province,British Columbia,British Columbia,pass
+CAN15,CAN15-2-3:city,Vancouver,Vancouver,pass
+CAN15,CAN15-2-3:facility_code,,,pass
+CAN15,CAN15-2-3:program_name,BC Transplant,BC Transplant,pass
+CAN15,CAN15-2-3:facility_name,,,pass
+CAN15,CAN15-2-3:phone,604-877-2240,604-877-2240,pass
+CAN15,CAN15-2-3:address,"555 West 12th Avenue, West Tower","555 West 12th Avenue, West Tower",pass
+CAN15,CAN15-2-3:postal_code,V5Z 3X7,V5Z 3X7,pass
+CAN15,CAN15-2-4:source_province,British Columbia,British Columbia,pass
+CAN15,CAN15-2-4:city,Vancouver,Vancouver,pass
+CAN15,CAN15-2-4:facility_code,90105,90105,pass
+CAN15,CAN15-2-4:program_name,BC Transplant,BC Transplant,pass
+CAN15,CAN15-2-4:facility_name,BC Children's Hospital,BC Children's Hospital,pass
+CAN15,CAN15-2-4:phone,604-875-2345,604-875-2345,pass
+CAN15,CAN15-2-4:address,4480 Oak Street,4480 Oak Street,pass
+CAN15,CAN15-2-4:postal_code,V6H 3V4,V6H 3V4,pass
+CAN15,CAN15-2-5:source_province,British Columbia,British Columbia,pass
+CAN15,CAN15-2-5:city,Vancouver,Vancouver,pass
+CAN15,CAN15-2-5:facility_code,90102,90102,pass
+CAN15,CAN15-2-5:program_name,BC Transplant,BC Transplant,pass
+CAN15,CAN15-2-5:facility_name,Providence Health Care — St. Paul's Hospital,Providence Health Care — St. Paul's Hospital,pass
+CAN15,CAN15-2-5:phone,604-682-2344,604-682-2344,pass
+CAN15,CAN15-2-5:address,1081 Burrard Street,1081 Burrard Street,pass
+CAN15,CAN15-2-5:postal_code,V6Z 1Y6,V6Z 1Y6,pass
+CAN15,CAN15-2-6:source_province,British Columbia,British Columbia,pass
+CAN15,CAN15-2-6:city,Vancouver,Vancouver,pass
+CAN15,CAN15-2-6:facility_code,90101,90101,pass
+CAN15,CAN15-2-6:program_name,BC Transplant,BC Transplant,pass
+CAN15,CAN15-2-6:facility_name,Vancouver General Hospital,Vancouver General Hospital,pass
+CAN15,CAN15-2-6:phone,604-875-4111,604-875-4111,pass
+CAN15,CAN15-2-6:address,855 West 12th Avenue,855 West 12th Avenue,pass
+CAN15,CAN15-2-6:postal_code,V5Z 1M9,V5Z 1M9,pass
+CAN15,CAN15-3-3:source_province,Manitoba,Manitoba,pass
+CAN15,CAN15-3-3:city,Winnipeg,Winnipeg,pass
+CAN15,CAN15-3-3:facility_code,62016,62016,pass
+CAN15,CAN15-3-3:program_name,Transplant Manitoba — Gift of Life Program,Transplant Manitoba — Gift of Life Program,pass
+CAN15,CAN15-3-3:facility_name,Children's Hospital of Winnipeg,Children's Hospital of Winnipeg,pass
+CAN15,CAN15-3-3:phone,204-787-4947,204-787-4947,pass
+CAN15,CAN15-3-3:address,840 Sherbrook Street,840 Sherbrook Street,pass
+CAN15,CAN15-3-3:postal_code,R3A 1S1,R3A 1S1,pass
+CAN15,CAN15-3-4:source_province,Manitoba,Manitoba,pass
+CAN15,CAN15-3-4:city,Winnipeg,Winnipeg,pass
+CAN15,CAN15-3-4:facility_code,60016,60016,pass
+CAN15,CAN15-3-4:program_name,Transplant Manitoba — Gift of Life Program,Transplant Manitoba — Gift of Life Program,pass
+CAN15,CAN15-3-4:facility_name,Health Sciences Centre,Health Sciences Centre,pass
+CAN15,CAN15-3-4:phone,204-774-6511,204-774-6511,pass
+CAN15,CAN15-3-4:address,820 Sherbrook Street,820 Sherbrook Street,pass
+CAN15,CAN15-3-4:postal_code,R3A 1R9,R3A 1R9,pass
+CAN15,CAN15-4-3:source_province,Nova Scotia,Nova Scotia,pass
+CAN15,CAN15-4-3:city,Halifax,Halifax,pass
+CAN15,CAN15-4-3:facility_code,20086,20086,pass
+CAN15,CAN15-4-3:program_name,Multi-Organ Transplant Program of Atlantic Canada (MOTP),Multi-Organ Transplant Program of Atlantic Canada (MOTP),pass
+CAN15,CAN15-4-3:facility_name,IWK Health Centre,IWK Health Centre,pass
+CAN15,CAN15-4-3:phone,902-428-8888,902-428-8888,pass
+CAN15,CAN15-4-3:address,"5850 - 5980 University Avenue, P.O. Box 9700","5850 - 5980 University Avenue, P.O. Box 9700",pass
+CAN15,CAN15-4-3:postal_code,B3K 6R8,B3K 6R8,pass
+CAN15,CAN15-4-4:source_province,Nova Scotia,Nova Scotia,pass
+CAN15,CAN15-4-4:city,Halifax,Halifax,pass
+CAN15,CAN15-4-4:facility_code,20085,20085,pass
+CAN15,CAN15-4-4:program_name,Multi-Organ Transplant Program of Atlantic Canada (MOTP),Multi-Organ Transplant Program of Atlantic Canada (MOTP),pass
+CAN15,CAN15-4-4:facility_name,Queen Elizabeth II Health Sciences Centre,Queen Elizabeth II Health Sciences Centre,pass
+CAN15,CAN15-4-4:phone,902-473-2700,902-473-2700,pass
+CAN15,CAN15-4-4:address,"1276 South Park Street, P.O. Box 9000","1276 South Park Street, P.O. Box 9000",pass
+CAN15,CAN15-4-4:postal_code,B3H 2Y9,B3H 2Y9,pass
+CAN15,CAN15-5-3:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-3:city,Toronto,Toronto,pass
+CAN15,CAN15-5-3:facility_code,51406,51406,pass
+CAN15,CAN15-5-3:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-3:facility_name,Hospital for Sick Children,Hospital for Sick Children,pass
+CAN15,CAN15-5-3:phone,416-813-1500,416-813-1500,pass
+CAN15,CAN15-5-3:address,555 University Avenue,555 University Avenue,pass
+CAN15,CAN15-5-3:postal_code,M5G 1X8,M5G 1X8,pass
+CAN15,CAN15-5-4:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-4:city,Kingston,Kingston,pass
+CAN15,CAN15-5-4:facility_code,54831,54831,pass
+CAN15,CAN15-5-4:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-4:facility_name,Kingston General Hospital,Kingston General Hospital,pass
+CAN15,CAN15-5-4:phone,613-549-6666,613-549-6666,pass
+CAN15,CAN15-5-4:address,76 Stuart Street,76 Stuart Street,pass
+CAN15,CAN15-5-4:postal_code,K7L 2V7,K7L 2V7,pass
+CAN15,CAN15-5-5:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-5:city,London,London,pass
+CAN15,CAN15-5-5:facility_code,53850,53850,pass
+CAN15,CAN15-5-5:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-5:facility_name,London Health Sciences Centre — University Hospital,London Health Sciences Centre — University Hospital,pass
+CAN15,CAN15-5-5:phone,519-685-8500,519-685-8500,pass
+CAN15,CAN15-5-5:address,339 Windermere Road,339 Windermere Road,pass
+CAN15,CAN15-5-5:postal_code,N6A 5A5,N6A 5A5,pass
+CAN15,CAN15-5-6:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-6:city,Ottawa,Ottawa,pass
+CAN15,CAN15-5-6:facility_code,54048,54048,pass
+CAN15,CAN15-5-6:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-6:facility_name,The Ottawa Hospital,The Ottawa Hospital,pass
+CAN15,CAN15-5-6:phone,613-722-7000,613-722-7000,pass
+CAN15,CAN15-5-6:address,501 Smyth Road,501 Smyth Road,pass
+CAN15,CAN15-5-6:postal_code,K1H 8L6,K1H 8L6,pass
+CAN15,CAN15-5-7:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-7:city,Hamilton,Hamilton,pass
+CAN15,CAN15-5-7:facility_code,52003,52003,pass
+CAN15,CAN15-5-7:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-7:facility_name,St. Joseph's Healthcare System,St. Joseph's Healthcare System,pass
+CAN15,CAN15-5-7:phone,905-522-1155,905-522-1155,pass
+CAN15,CAN15-5-7:address,50 Charlton Avenue East,50 Charlton Avenue East,pass
+CAN15,CAN15-5-7:postal_code,L8N 4A6,L8N 4A6,pass
+CAN15,CAN15-5-8:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-8:city,Toronto,Toronto,pass
+CAN15,CAN15-5-8:facility_code,54865,54865,pass
+CAN15,CAN15-5-8:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-8:facility_name,St. Michael's Hospital,St. Michael's Hospital,pass
+CAN15,CAN15-5-8:phone,416-360-4000,416-360-4000,pass
+CAN15,CAN15-5-8:address,30 Bond Street,30 Bond Street,pass
+CAN15,CAN15-5-8:postal_code,M5B 1W8,M5B 1W8,pass
+CAN15,CAN15-5-9:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-9:city,Toronto,Toronto,pass
+CAN15,CAN15-5-9:facility_code,53910,53910,pass
+CAN15,CAN15-5-9:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-9:facility_name,University Health Network — Toronto General Hospital,University Health Network — Toronto General Hospital,pass
+CAN15,CAN15-5-9:phone,416-340-4800,416-340-4800,pass
+CAN15,CAN15-5-9:address,200 Elizabeth Street,200 Elizabeth Street,pass
+CAN15,CAN15-5-9:postal_code,M5G 2C4,M5G 2C4,pass
+CAN15,CAN15-5-10:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-10:city,Ottawa,Ottawa,pass
+CAN15,CAN15-5-10:facility_code,54164,54164,pass
+CAN15,CAN15-5-10:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-10:facility_name,University of Ottawa Heart Institute,University of Ottawa Heart Institute,pass
+CAN15,CAN15-5-10:phone,613-761-5000,613-761-5000,pass
+CAN15,CAN15-5-10:address,40 Ruskin Street,40 Ruskin Street,pass
+CAN15,CAN15-5-10:postal_code,K1Y 4W7,K1Y 4W7,pass
+CAN15,CAN15-5-11:source_province,Ontario,Ontario,pass
+CAN15,CAN15-5-11:city,Toronto,Toronto,pass
+CAN15,CAN15-5-11:facility_code,,,pass
+CAN15,CAN15-5-11:program_name,Trillium Gift of Life Network,Trillium Gift of Life Network,pass
+CAN15,CAN15-5-11:facility_name,,,pass
+CAN15,CAN15-5-11:phone,1-800-263-2833,1-800-263-2833,pass
+CAN15,CAN15-5-11:address,"483 Bay Street, South Tower, 4th floor","483 Bay Street, South Tower, 4th floor",pass
+CAN15,CAN15-5-11:postal_code,M5G 2C9,M5G 2C9,pass
+CAN15,CAN15-6-3:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-3:city,Québec,Québec,pass
+CAN15,CAN15-6-3:facility_code,40142,40142,pass
+CAN15,CAN15-6-3:program_name,Centre hospitalier universitaire de Québec,Centre hospitalier universitaire de Québec,pass
+CAN15,CAN15-6-3:facility_name,Hôtel-Dieu de Québec,Hôtel-Dieu de Québec,pass
+CAN15,CAN15-6-3:phone,418-691-5257,418-691-5257,pass
+CAN15,CAN15-6-3:address,"11, côte du Palais","11, côte du Palais",pass
+CAN15,CAN15-6-3:postal_code,G1R 2J6,G1R 2J6,pass
+CAN15,CAN15-6-4:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-4:city,Fleurimont,Fleurimont,pass
+CAN15,CAN15-6-4:facility_code,40070,40070,pass
+CAN15,CAN15-6-4:program_name,Centre hospitalier universitaire de Sherbrooke,Centre hospitalier universitaire de Sherbrooke,pass
+CAN15,CAN15-6-4:facility_name,Hôpital Fleurimont,Hôpital Fleurimont,pass
+CAN15,CAN15-6-4:phone,819-346-1110,819-346-1110,pass
+CAN15,CAN15-6-4:address,3001 - 12e avenue Nord,3001 - 12e avenue Nord,pass
+CAN15,CAN15-6-4:postal_code,J1H 5N4,J1H 5N4,pass
+CAN15,CAN15-6-5:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-5:city,Montréal,Montréal,pass
+CAN15,CAN15-6-5:facility_code,40135,40135,pass
+CAN15,CAN15-6-5:program_name,Centre hospitalier universitaire Sainte-Justine,Centre hospitalier universitaire Sainte-Justine,pass
+CAN15,CAN15-6-5:facility_name,Hôpital Ste-Justine,Hôpital Ste-Justine,pass
+CAN15,CAN15-6-5:phone,514-345-4931,514-345-4931,pass
+CAN15,CAN15-6-5:address,"3175, chemin de la Côte Ste-Catherine","3175, chemin de la Côte Ste-Catherine",pass
+CAN15,CAN15-6-5:postal_code,H3T 1C5,H3T 1C5,pass
+CAN15,CAN15-6-6:source_province,Québec,Québec,pass
+CAN15,CAN15-6-6:city,Montréal,Montréal,pass
+CAN15,CAN15-6-6:facility_code,40120,40120,pass
+CAN15,CAN15-6-6:program_name,Centre hospitalier de l’Université de Montréal,Centre hospitalier de l’Université de Montréal,pass
+CAN15,CAN15-6-6:facility_name,Hôpital Notre-Dame du CHUM,Hôpital Notre-Dame du CHUM,pass
+CAN15,CAN15-6-6:phone,514-890-8000,514-890-8000,pass
+CAN15,CAN15-6-6:address,"1560, rue Sherbrooke Est","1560, rue Sherbrooke Est",pass
+CAN15,CAN15-6-6:postal_code,H2L 4M1,H2L 4M1,pass
+CAN15,CAN15-6-7:source_province,Québec,Québec,pass
+CAN15,CAN15-6-7:city,Montréal,Montréal,pass
+CAN15,CAN15-6-7:facility_code,40130,40130,pass
+CAN15,CAN15-6-7:program_name,Centre hospitalier de l’Université de Montréal,Centre hospitalier de l’Université de Montréal,pass
+CAN15,CAN15-6-7:facility_name,Hôpital Saint-Luc du CHUM,Hôpital Saint-Luc du CHUM,pass
+CAN15,CAN15-6-7:phone,514-890-8000,514-890-8000,pass
+CAN15,CAN15-6-7:address,"1058, rue Saint-Denis","1058, rue Saint-Denis",pass
+CAN15,CAN15-6-7:postal_code,H2X 3J4,H2X 3J4,pass
+CAN15,CAN15-6-8:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-8:city,Montréal,Montréal,pass
+CAN15,CAN15-6-8:facility_code,40003,40003,pass
+CAN15,CAN15-6-8:program_name,Centre universitaire de santé McGill,Centre universitaire de santé McGill,pass
+CAN15,CAN15-6-8:facility_name,CUSM — Site Glen,CUSM — Site Glen,pass
+CAN15,CAN15-6-8:phone,514-934-1934,514-934-1934,pass
+CAN15,CAN15-6-8:address,"1001, boulevard Décarie","1001, boulevard Décarie",pass
+CAN15,CAN15-6-8:postal_code,H4A 3J1,H4A 3J1,pass
+CAN15,CAN15-6-9:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-9:city,Montréal,Montréal,pass
+CAN15,CAN15-6-9:facility_code,40006,40006,pass
+CAN15,CAN15-6-9:program_name,Centre universitaire de santé McGill,Centre universitaire de santé McGill,pass
+CAN15,CAN15-6-9:facility_name,Hôpital de Montréal pour enfants,Hôpital de Montréal pour enfants,pass
+CAN15,CAN15-6-9:phone,514-412-4400,514-412-4400,pass
+CAN15,CAN15-6-9:address,"1001, boulevard Décarie","1001, boulevard Décarie",pass
+CAN15,CAN15-6-9:postal_code,H4A 3J1,H4A 3J1,pass
+CAN15,CAN15-6-10:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-10:city,Montréal,Montréal,pass
+CAN15,CAN15-6-10:facility_code,40118,40118,pass
+CAN15,CAN15-6-10:program_name,Hôpital Maisonneuve-Rosemont,Hôpital Maisonneuve-Rosemont,pass
+CAN15,CAN15-6-10:facility_name,Hôpital Maisonneuve-Rosemont,Hôpital Maisonneuve-Rosemont,pass
+CAN15,CAN15-6-10:phone,514-252-3400,514-252-3400,pass
+CAN15,CAN15-6-10:address,"5415, boulevard de l'Assomption","5415, boulevard de l'Assomption",pass
+CAN15,CAN15-6-10:postal_code,H1T 2M4,H1T 2M4,pass
+CAN15,CAN15-6-11:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-11:city,Montréal,Montréal,pass
+CAN15,CAN15-6-11:facility_code,40149,40149,pass
+CAN15,CAN15-6-11:program_name,Institut de Cardiologie de Montréal,Institut de Cardiologie de Montréal,pass
+CAN15,CAN15-6-11:facility_name,Institut de Cardiologie de Montréal,Institut de Cardiologie de Montréal,pass
+CAN15,CAN15-6-11:phone,514-376-3330,514-376-3330,pass
+CAN15,CAN15-6-11:address,"5000, rue Bélanger Est","5000, rue Bélanger Est",pass
+CAN15,CAN15-6-11:postal_code,H1T 1C8,H1T 1C8,pass
+CAN15,CAN15-6-12:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-12:city,Québec,Québec,pass
+CAN15,CAN15-6-12:facility_code,40115,40115,pass
+CAN15,CAN15-6-12:program_name,IU cardiologie et pneumologie de Qc,IU cardiologie et pneumologie de Qc,pass
+CAN15,CAN15-6-12:facility_name,IUCPQ — Hôpital Univ. Laval,IUCPQ — Hôpital Univ. Laval,pass
+CAN15,CAN15-6-12:phone,418-656-8711,418-656-8711,pass
+CAN15,CAN15-6-12:address,"2725, chemin Sainte-Foy","2725, chemin Sainte-Foy",pass
+CAN15,CAN15-6-12:postal_code,G1V 4G5,G1V 4G5,pass
+CAN15,CAN15-6-13:source_province,Quebec,Quebec,pass
+CAN15,CAN15-6-13:city,Montréal,Montréal,pass
+CAN15,CAN15-6-13:facility_code,48122,48122,pass
+CAN15,CAN15-6-13:program_name,Centre hospitalier de l'Université de Montréal,Centre hospitalier de l'Université de Montréal,pass
+CAN15,CAN15-6-13:facility_name,Centre hospitalier de l'Université de Montréal,Centre hospitalier de l'Université de Montréal,pass
+CAN15,CAN15-6-13:phone,514-890-8000,514-890-8000,pass
+CAN15,CAN15-6-13:address,"1000, rue Saint-Denis","1000, rue Saint-Denis",pass
+CAN15,CAN15-6-13:postal_code,H2X 3J4,H2X 3J4,pass
+CAN15,CAN15-7-3:source_province,Saskatchewan,Saskatchewan,pass
+CAN15,CAN15-7-3:city,Saskatoon,Saskatoon,pass
+CAN15,CAN15-7-3:facility_code,70141,70141,pass
+CAN15,CAN15-7-3:program_name,Saskatchewan Transplant Program,Saskatchewan Transplant Program,pass
+CAN15,CAN15-7-3:facility_name,St. Paul's Hospital,St. Paul's Hospital,pass
+CAN15,CAN15-7-3:phone,306-655-5000,306-655-5000,pass
+CAN15,CAN15-7-3:address,1702 - 20th Street West,1702 - 20th Street West,pass
+CAN15,CAN15-7-3:postal_code,S7M 0Z9,S7M 0Z9,pass
+CAN15,source row coverage,"[('Table 1', 3), ('Table 1', 4), ('Table 1', 5), ('Table 2', 3), ('Table 2', 4), ('Table 2', 5), ('Table 2', 6), ('Table 3', 3), ('Table 3', 4), ('Table 4', 3), ('Table 4', 4), ('Table 5', 3), ('Table 5', 4), ('Table 5', 5), ('Table 5', 6), ('Table 5', 7), ('Table 5', 8), ('Table 5', 9), ('Table 5', 10), ('Table 5', 11), ('Table 6', 3), ('Table 6', 4), ('Table 6', 5), ('Table 6', 6), ('Table 6', 7), ('Table 6', 8), ('Table 6', 9), ('Table 6', 10), ('Table 6', 11), ('Table 6', 12), ('Table 6', 13), ('Table 7', 3)]","[('Table 1', 3), ('Table 1', 4), ('Table 1', 5), ('Table 2', 3), ('Table 2', 4), ('Table 2', 5), ('Table 2', 6), ('Table 3', 3), ('Table 3', 4), ('Table 4', 3), ('Table 4', 4), ('Table 5', 3), ('Table 5', 4), ('Table 5', 5), ('Table 5', 6), ('Table 5', 7), ('Table 5', 8), ('Table 5', 9), ('Table 5', 10), ('Table 5', 11), ('Table 6', 3), ('Table 6', 4), ('Table 6', 5), ('Table 6', 6), ('Table 6', 7), ('Table 6', 8), ('Table 6', 9), ('Table 6', 10), ('Table 6', 11), ('Table 6', 12), ('Table 6', 13), ('Table 7', 3)]",pass
+CAN15,unique entry keys,32,32,pass

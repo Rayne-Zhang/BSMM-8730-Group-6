@@ -1,0 +1,80 @@
+dataset,check,actual,expected,passed
+USA_01_reconciliation.csv,recorded reconciliation failures,0,0,True
+USA_01_transplants_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_01_transplants_2021_2025.csv,invalid counts,0,0,True
+USA_01_transplants_2021_2025.csv,wrong country,0,0,True
+USA_01_transplants_2021_2025.csv,out of period rows,0,0,True
+USA_01_transplants_2021_2025.csv,national vs subnational mismatched groups,0,0,True
+USA_01_transplants_age_band_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_01_transplants_age_band_2021_2025.csv,invalid counts,0,0,True
+USA_01_transplants_age_band_2021_2025.csv,wrong country,0,0,True
+USA_01_transplants_age_band_2021_2025.csv,out of period rows,0,0,True
+USA_01_transplants_age_band_2021_2025.csv,national vs subnational mismatched groups,0,0,True
+USA_02_reconciliation.csv,recorded reconciliation failures,0,0,True
+USA_02_waitlist_age_band_snapshot.csv,duplicate dimensional keys,0,0,True
+USA_02_waitlist_age_band_snapshot.csv,invalid counts,0,0,True
+USA_02_waitlist_age_band_snapshot.csv,wrong country,0,0,True
+USA_02_waitlist_age_band_snapshot.csv,national vs subnational mismatched groups,0,0,True
+USA_02_waitlist_snapshot.csv,duplicate dimensional keys,0,0,True
+USA_02_waitlist_snapshot.csv,invalid counts,0,0,True
+USA_02_waitlist_snapshot.csv,wrong country,0,0,True
+USA_02_waitlist_snapshot.csv,national vs subnational mismatched groups,0,0,True
+USA_03_reconciliation.csv,recorded reconciliation failures,0,0,True
+USA_03_removals_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_03_removals_2021_2025.csv,invalid counts,0,0,True
+USA_03_removals_2021_2025.csv,wrong country,0,0,True
+USA_03_removals_2021_2025.csv,out of period rows,0,0,True
+USA_03_removals_2021_2025.csv,national vs subnational mismatched groups,0,0,True
+USA_03_removals_2026_partial.csv,duplicate dimensional keys,0,0,True
+USA_03_removals_2026_partial.csv,invalid counts,0,0,True
+USA_03_removals_2026_partial.csv,wrong country,0,0,True
+USA_03_removals_2026_partial.csv,out of period rows,0,0,True
+USA_03_removals_2026_partial.csv,national vs subnational mismatched groups,0,0,True
+USA_03_removals_age_band_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_03_removals_age_band_2021_2025.csv,invalid counts,0,0,True
+USA_03_removals_age_band_2021_2025.csv,wrong country,0,0,True
+USA_03_removals_age_band_2021_2025.csv,out of period rows,0,0,True
+USA_03_removals_age_band_2021_2025.csv,national vs subnational mismatched groups,0,0,True
+USA_03_removals_age_band_2026_partial.csv,duplicate dimensional keys,0,0,True
+USA_03_removals_age_band_2026_partial.csv,invalid counts,0,0,True
+USA_03_removals_age_band_2026_partial.csv,wrong country,0,0,True
+USA_03_removals_age_band_2026_partial.csv,out of period rows,0,0,True
+USA_03_removals_age_band_2026_partial.csv,national vs subnational mismatched groups,0,0,True
+USA_04_reconciliation.csv,recorded reconciliation failures,0,0,True
+USA_04_status_at_transplant_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_04_status_at_transplant_2021_2025.csv,invalid counts,0,0,True
+USA_04_status_at_transplant_2021_2025.csv,wrong country,0,0,True
+USA_04_status_at_transplant_2021_2025.csv,out of period rows,0,0,True
+USA_04_status_at_transplant_age_band_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_04_status_at_transplant_age_band_2021_2025.csv,invalid counts,0,0,True
+USA_04_status_at_transplant_age_band_2021_2025.csv,wrong country,0,0,True
+USA_04_status_at_transplant_age_band_2021_2025.csv,out of period rows,0,0,True
+USA_05_additions_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_05_additions_2021_2025.csv,invalid counts,0,0,True
+USA_05_additions_2021_2025.csv,wrong country,0,0,True
+USA_05_additions_2021_2025.csv,out of period rows,0,0,True
+USA_05_additions_2021_2025.csv,national vs subnational mismatched groups,0,0,True
+USA_05_additions_2026_partial.csv,duplicate dimensional keys,0,0,True
+USA_05_additions_2026_partial.csv,invalid counts,0,0,True
+USA_05_additions_2026_partial.csv,wrong country,0,0,True
+USA_05_additions_2026_partial.csv,out of period rows,0,0,True
+USA_05_additions_2026_partial.csv,national vs subnational mismatched groups,0,0,True
+USA_05_additions_age_band_2021_2025.csv,duplicate dimensional keys,0,0,True
+USA_05_additions_age_band_2021_2025.csv,invalid counts,0,0,True
+USA_05_additions_age_band_2021_2025.csv,wrong country,0,0,True
+USA_05_additions_age_band_2021_2025.csv,out of period rows,0,0,True
+USA_05_additions_age_band_2021_2025.csv,national vs subnational mismatched groups,0,0,True
+USA_05_additions_age_band_2026_partial.csv,duplicate dimensional keys,0,0,True
+USA_05_additions_age_band_2026_partial.csv,invalid counts,0,0,True
+USA_05_additions_age_band_2026_partial.csv,wrong country,0,0,True
+USA_05_additions_age_band_2026_partial.csv,out of period rows,0,0,True
+USA_05_additions_age_band_2026_partial.csv,national vs subnational mismatched groups,0,0,True
+USA_05_reconciliation.csv,recorded reconciliation failures,0,0,True
+USA_01_transplants_age_band_2021_2025.csv,detailed vs standardized mismatched groups,0,0,True
+USA_02_waitlist_age_band_snapshot.csv,detailed vs standardized mismatched groups,0,0,True
+USA_03_removals_age_band_2021_2025.csv,detailed vs standardized mismatched groups,0,0,True
+USA_03_removals_age_band_2026_partial.csv,detailed vs standardized mismatched groups,0,0,True
+USA_04_status_at_transplant_age_band_2021_2025.csv,detailed vs standardized mismatched groups,0,0,True
+USA_05_additions_age_band_2021_2025.csv,detailed vs standardized mismatched groups,0,0,True
+USA_05_additions_age_band_2026_partial.csv,detailed vs standardized mismatched groups,0,0,True
+USA-01 vs USA-04,national year-age mismatch,0,0,True

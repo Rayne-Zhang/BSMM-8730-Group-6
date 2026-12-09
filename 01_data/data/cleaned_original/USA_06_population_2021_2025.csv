@@ -1,0 +1,266 @@
+country_code,reporting_year,geography_code,geography_level,source_geography,population_count,measurement_unit,value_status,source_file,source_row,source_column,source_fips,dataset_id,period_type,reference_date
+USA,2021,USA,national,United States,332100166,persons,reported,NST-EST2025-ALLDATA.csv,2,POPESTIMATE2021,00,USA_06,annual_reference,2021-07-01
+USA,2022,USA,national,United States,333996304,persons,reported,NST-EST2025-ALLDATA.csv,2,POPESTIMATE2022,00,USA_06,annual_reference,2022-07-01
+USA,2023,USA,national,United States,336755052,persons,reported,NST-EST2025-ALLDATA.csv,2,POPESTIMATE2023,00,USA_06,annual_reference,2023-07-01
+USA,2024,USA,national,United States,340003797,persons,reported,NST-EST2025-ALLDATA.csv,2,POPESTIMATE2024,00,USA_06,annual_reference,2024-07-01
+USA,2025,USA,national,United States,341784857,persons,reported,NST-EST2025-ALLDATA.csv,2,POPESTIMATE2025,00,USA_06,annual_reference,2025-07-01
+USA,2021,AL,state,Alabama,5050058,persons,reported,NST-EST2025-ALLDATA.csv,16,POPESTIMATE2021,01,USA_06,annual_reference,2021-07-01
+USA,2022,AL,state,Alabama,5076868,persons,reported,NST-EST2025-ALLDATA.csv,16,POPESTIMATE2022,01,USA_06,annual_reference,2022-07-01
+USA,2023,AL,state,Alabama,5117850,persons,reported,NST-EST2025-ALLDATA.csv,16,POPESTIMATE2023,01,USA_06,annual_reference,2023-07-01
+USA,2024,AL,state,Alabama,5163055,persons,reported,NST-EST2025-ALLDATA.csv,16,POPESTIMATE2024,01,USA_06,annual_reference,2024-07-01
+USA,2025,AL,state,Alabama,5193088,persons,reported,NST-EST2025-ALLDATA.csv,16,POPESTIMATE2025,01,USA_06,annual_reference,2025-07-01
+USA,2021,AK,state,Alaska,734590,persons,reported,NST-EST2025-ALLDATA.csv,17,POPESTIMATE2021,02,USA_06,annual_reference,2021-07-01
+USA,2022,AK,state,Alaska,733659,persons,reported,NST-EST2025-ALLDATA.csv,17,POPESTIMATE2022,02,USA_06,annual_reference,2022-07-01
+USA,2023,AK,state,Alaska,734654,persons,reported,NST-EST2025-ALLDATA.csv,17,POPESTIMATE2023,02,USA_06,annual_reference,2023-07-01
+USA,2024,AK,state,Alaska,736537,persons,reported,NST-EST2025-ALLDATA.csv,17,POPESTIMATE2024,02,USA_06,annual_reference,2024-07-01
+USA,2025,AK,state,Alaska,737270,persons,reported,NST-EST2025-ALLDATA.csv,17,POPESTIMATE2025,02,USA_06,annual_reference,2025-07-01
+USA,2021,AZ,state,Arizona,7274022,persons,reported,NST-EST2025-ALLDATA.csv,18,POPESTIMATE2021,04,USA_06,annual_reference,2021-07-01
+USA,2022,AZ,state,Arizona,7370065,persons,reported,NST-EST2025-ALLDATA.csv,18,POPESTIMATE2022,04,USA_06,annual_reference,2022-07-01
+USA,2023,AZ,state,Arizona,7452073,persons,reported,NST-EST2025-ALLDATA.csv,18,POPESTIMATE2023,04,USA_06,annual_reference,2023-07-01
+USA,2024,AZ,state,Arizona,7556424,persons,reported,NST-EST2025-ALLDATA.csv,18,POPESTIMATE2024,04,USA_06,annual_reference,2024-07-01
+USA,2025,AZ,state,Arizona,7623818,persons,reported,NST-EST2025-ALLDATA.csv,18,POPESTIMATE2025,04,USA_06,annual_reference,2025-07-01
+USA,2021,AR,state,Arkansas,3027127,persons,reported,NST-EST2025-ALLDATA.csv,19,POPESTIMATE2021,05,USA_06,annual_reference,2021-07-01
+USA,2022,AR,state,Arkansas,3047429,persons,reported,NST-EST2025-ALLDATA.csv,19,POPESTIMATE2022,05,USA_06,annual_reference,2022-07-01
+USA,2023,AR,state,Arkansas,3069856,persons,reported,NST-EST2025-ALLDATA.csv,19,POPESTIMATE2023,05,USA_06,annual_reference,2023-07-01
+USA,2024,AR,state,Arkansas,3096080,persons,reported,NST-EST2025-ALLDATA.csv,19,POPESTIMATE2024,05,USA_06,annual_reference,2024-07-01
+USA,2025,AR,state,Arkansas,3114791,persons,reported,NST-EST2025-ALLDATA.csv,19,POPESTIMATE2025,05,USA_06,annual_reference,2025-07-01
+USA,2021,CA,state,California,39152927,persons,reported,NST-EST2025-ALLDATA.csv,20,POPESTIMATE2021,06,USA_06,annual_reference,2021-07-01
+USA,2022,CA,state,California,39125347,persons,reported,NST-EST2025-ALLDATA.csv,20,POPESTIMATE2022,06,USA_06,annual_reference,2022-07-01
+USA,2023,CA,state,California,39181667,persons,reported,NST-EST2025-ALLDATA.csv,20,POPESTIMATE2023,06,USA_06,annual_reference,2023-07-01
+USA,2024,CA,state,California,39364774,persons,reported,NST-EST2025-ALLDATA.csv,20,POPESTIMATE2024,06,USA_06,annual_reference,2024-07-01
+USA,2025,CA,state,California,39355309,persons,reported,NST-EST2025-ALLDATA.csv,20,POPESTIMATE2025,06,USA_06,annual_reference,2025-07-01
+USA,2021,CO,state,Colorado,5814368,persons,reported,NST-EST2025-ALLDATA.csv,21,POPESTIMATE2021,08,USA_06,annual_reference,2021-07-01
+USA,2022,CO,state,Colorado,5853355,persons,reported,NST-EST2025-ALLDATA.csv,21,POPESTIMATE2022,08,USA_06,annual_reference,2022-07-01
+USA,2023,CO,state,Colorado,5912240,persons,reported,NST-EST2025-ALLDATA.csv,21,POPESTIMATE2023,08,USA_06,annual_reference,2023-07-01
+USA,2024,CO,state,Colorado,5988502,persons,reported,NST-EST2025-ALLDATA.csv,21,POPESTIMATE2024,08,USA_06,annual_reference,2024-07-01
+USA,2025,CO,state,Colorado,6012561,persons,reported,NST-EST2025-ALLDATA.csv,21,POPESTIMATE2025,08,USA_06,annual_reference,2025-07-01
+USA,2021,CT,state,Connecticut,3607765,persons,reported,NST-EST2025-ALLDATA.csv,22,POPESTIMATE2021,09,USA_06,annual_reference,2021-07-01
+USA,2022,CT,state,Connecticut,3618707,persons,reported,NST-EST2025-ALLDATA.csv,22,POPESTIMATE2022,09,USA_06,annual_reference,2022-07-01
+USA,2023,CT,state,Connecticut,3641369,persons,reported,NST-EST2025-ALLDATA.csv,22,POPESTIMATE2023,09,USA_06,annual_reference,2023-07-01
+USA,2024,CT,state,Connecticut,3674449,persons,reported,NST-EST2025-ALLDATA.csv,22,POPESTIMATE2024,09,USA_06,annual_reference,2024-07-01
+USA,2025,CT,state,Connecticut,3688496,persons,reported,NST-EST2025-ALLDATA.csv,22,POPESTIMATE2025,09,USA_06,annual_reference,2025-07-01
+USA,2021,DE,state,Delaware,1005130,persons,reported,NST-EST2025-ALLDATA.csv,23,POPESTIMATE2021,10,USA_06,annual_reference,2021-07-01
+USA,2022,DE,state,Delaware,1020279,persons,reported,NST-EST2025-ALLDATA.csv,23,POPESTIMATE2022,10,USA_06,annual_reference,2022-07-01
+USA,2023,DE,state,Delaware,1035354,persons,reported,NST-EST2025-ALLDATA.csv,23,POPESTIMATE2023,10,USA_06,annual_reference,2023-07-01
+USA,2024,DE,state,Delaware,1050123,persons,reported,NST-EST2025-ALLDATA.csv,23,POPESTIMATE2024,10,USA_06,annual_reference,2024-07-01
+USA,2025,DE,state,Delaware,1059952,persons,reported,NST-EST2025-ALLDATA.csv,23,POPESTIMATE2025,10,USA_06,annual_reference,2025-07-01
+USA,2021,DC,district,District of Columbia,669637,persons,reported,NST-EST2025-ALLDATA.csv,24,POPESTIMATE2021,11,USA_06,annual_reference,2021-07-01
+USA,2022,DC,district,District of Columbia,674501,persons,reported,NST-EST2025-ALLDATA.csv,24,POPESTIMATE2022,11,USA_06,annual_reference,2022-07-01
+USA,2023,DC,district,District of Columbia,682559,persons,reported,NST-EST2025-ALLDATA.csv,24,POPESTIMATE2023,11,USA_06,annual_reference,2023-07-01
+USA,2024,DC,district,District of Columbia,691310,persons,reported,NST-EST2025-ALLDATA.csv,24,POPESTIMATE2024,11,USA_06,annual_reference,2024-07-01
+USA,2025,DC,district,District of Columbia,693645,persons,reported,NST-EST2025-ALLDATA.csv,24,POPESTIMATE2025,11,USA_06,annual_reference,2025-07-01
+USA,2021,FL,state,Florida,21836698,persons,reported,NST-EST2025-ALLDATA.csv,25,POPESTIMATE2021,12,USA_06,annual_reference,2021-07-01
+USA,2022,FL,state,Florida,22413989,persons,reported,NST-EST2025-ALLDATA.csv,25,POPESTIMATE2022,12,USA_06,annual_reference,2022-07-01
+USA,2023,FL,state,Florida,22929248,persons,reported,NST-EST2025-ALLDATA.csv,25,POPESTIMATE2023,12,USA_06,annual_reference,2023-07-01
+USA,2024,FL,state,Florida,23265838,persons,reported,NST-EST2025-ALLDATA.csv,25,POPESTIMATE2024,12,USA_06,annual_reference,2024-07-01
+USA,2025,FL,state,Florida,23462518,persons,reported,NST-EST2025-ALLDATA.csv,25,POPESTIMATE2025,12,USA_06,annual_reference,2025-07-01
+USA,2021,GA,state,Georgia,10793038,persons,reported,NST-EST2025-ALLDATA.csv,26,POPESTIMATE2021,13,USA_06,annual_reference,2021-07-01
+USA,2022,GA,state,Georgia,10929992,persons,reported,NST-EST2025-ALLDATA.csv,26,POPESTIMATE2022,13,USA_06,annual_reference,2022-07-01
+USA,2023,GA,state,Georgia,11063669,persons,reported,NST-EST2025-ALLDATA.csv,26,POPESTIMATE2023,13,USA_06,annual_reference,2023-07-01
+USA,2024,GA,state,Georgia,11204208,persons,reported,NST-EST2025-ALLDATA.csv,26,POPESTIMATE2024,13,USA_06,annual_reference,2024-07-01
+USA,2025,GA,state,Georgia,11302748,persons,reported,NST-EST2025-ALLDATA.csv,26,POPESTIMATE2025,13,USA_06,annual_reference,2025-07-01
+USA,2021,HI,state,Hawaii,1446909,persons,reported,NST-EST2025-ALLDATA.csv,27,POPESTIMATE2021,15,USA_06,annual_reference,2021-07-01
+USA,2022,HI,state,Hawaii,1437812,persons,reported,NST-EST2025-ALLDATA.csv,27,POPESTIMATE2022,15,USA_06,annual_reference,2022-07-01
+USA,2023,HI,state,Hawaii,1434950,persons,reported,NST-EST2025-ALLDATA.csv,27,POPESTIMATE2023,15,USA_06,annual_reference,2023-07-01
+USA,2024,HI,state,Hawaii,1434952,persons,reported,NST-EST2025-ALLDATA.csv,27,POPESTIMATE2024,15,USA_06,annual_reference,2024-07-01
+USA,2025,HI,state,Hawaii,1432820,persons,reported,NST-EST2025-ALLDATA.csv,27,POPESTIMATE2025,15,USA_06,annual_reference,2025-07-01
+USA,2021,ID,state,Idaho,1904855,persons,reported,NST-EST2025-ALLDATA.csv,28,POPESTIMATE2021,16,USA_06,annual_reference,2021-07-01
+USA,2022,ID,state,Idaho,1942951,persons,reported,NST-EST2025-ALLDATA.csv,28,POPESTIMATE2022,16,USA_06,annual_reference,2022-07-01
+USA,2023,ID,state,Idaho,1970497,persons,reported,NST-EST2025-ALLDATA.csv,28,POPESTIMATE2023,16,USA_06,annual_reference,2023-07-01
+USA,2024,ID,state,Idaho,2000872,persons,reported,NST-EST2025-ALLDATA.csv,28,POPESTIMATE2024,16,USA_06,annual_reference,2024-07-01
+USA,2025,ID,state,Idaho,2029733,persons,reported,NST-EST2025-ALLDATA.csv,28,POPESTIMATE2025,16,USA_06,annual_reference,2025-07-01
+USA,2021,IL,state,Illinois,12703354,persons,reported,NST-EST2025-ALLDATA.csv,29,POPESTIMATE2021,17,USA_06,annual_reference,2021-07-01
+USA,2022,IL,state,Illinois,12609577,persons,reported,NST-EST2025-ALLDATA.csv,29,POPESTIMATE2022,17,USA_06,annual_reference,2022-07-01
+USA,2023,IL,state,Illinois,12633389,persons,reported,NST-EST2025-ALLDATA.csv,29,POPESTIMATE2023,17,USA_06,annual_reference,2023-07-01
+USA,2024,IL,state,Illinois,12703033,persons,reported,NST-EST2025-ALLDATA.csv,29,POPESTIMATE2024,17,USA_06,annual_reference,2024-07-01
+USA,2025,IL,state,Illinois,12719141,persons,reported,NST-EST2025-ALLDATA.csv,29,POPESTIMATE2025,17,USA_06,annual_reference,2025-07-01
+USA,2021,IN,state,Indiana,6814223,persons,reported,NST-EST2025-ALLDATA.csv,30,POPESTIMATE2021,18,USA_06,annual_reference,2021-07-01
+USA,2022,IN,state,Indiana,6841491,persons,reported,NST-EST2025-ALLDATA.csv,30,POPESTIMATE2022,18,USA_06,annual_reference,2022-07-01
+USA,2023,IN,state,Indiana,6881373,persons,reported,NST-EST2025-ALLDATA.csv,30,POPESTIMATE2023,18,USA_06,annual_reference,2023-07-01
+USA,2024,IN,state,Indiana,6934754,persons,reported,NST-EST2025-ALLDATA.csv,30,POPESTIMATE2024,18,USA_06,annual_reference,2024-07-01
+USA,2025,IN,state,Indiana,6973333,persons,reported,NST-EST2025-ALLDATA.csv,30,POPESTIMATE2025,18,USA_06,annual_reference,2025-07-01
+USA,2021,IA,state,Iowa,3199037,persons,reported,NST-EST2025-ALLDATA.csv,31,POPESTIMATE2021,19,USA_06,annual_reference,2021-07-01
+USA,2022,IA,state,Iowa,3201890,persons,reported,NST-EST2025-ALLDATA.csv,31,POPESTIMATE2022,19,USA_06,annual_reference,2022-07-01
+USA,2023,IA,state,Iowa,3214739,persons,reported,NST-EST2025-ALLDATA.csv,31,POPESTIMATE2023,19,USA_06,annual_reference,2023-07-01
+USA,2024,IA,state,Iowa,3230454,persons,reported,NST-EST2025-ALLDATA.csv,31,POPESTIMATE2024,19,USA_06,annual_reference,2024-07-01
+USA,2025,IA,state,Iowa,3238387,persons,reported,NST-EST2025-ALLDATA.csv,31,POPESTIMATE2025,19,USA_06,annual_reference,2025-07-01
+USA,2021,KS,state,Kansas,2938966,persons,reported,NST-EST2025-ALLDATA.csv,32,POPESTIMATE2021,20,USA_06,annual_reference,2021-07-01
+USA,2022,KS,state,Kansas,2938034,persons,reported,NST-EST2025-ALLDATA.csv,32,POPESTIMATE2022,20,USA_06,annual_reference,2022-07-01
+USA,2023,KS,state,Kansas,2949749,persons,reported,NST-EST2025-ALLDATA.csv,32,POPESTIMATE2023,20,USA_06,annual_reference,2023-07-01
+USA,2024,KS,state,Kansas,2965252,persons,reported,NST-EST2025-ALLDATA.csv,32,POPESTIMATE2024,20,USA_06,annual_reference,2024-07-01
+USA,2025,KS,state,Kansas,2977220,persons,reported,NST-EST2025-ALLDATA.csv,32,POPESTIMATE2025,20,USA_06,annual_reference,2025-07-01
+USA,2021,KY,state,Kentucky,4508348,persons,reported,NST-EST2025-ALLDATA.csv,33,POPESTIMATE2021,21,USA_06,annual_reference,2021-07-01
+USA,2022,KY,state,Kentucky,4521238,persons,reported,NST-EST2025-ALLDATA.csv,33,POPESTIMATE2022,21,USA_06,annual_reference,2022-07-01
+USA,2023,KY,state,Kentucky,4549953,persons,reported,NST-EST2025-ALLDATA.csv,33,POPESTIMATE2023,21,USA_06,annual_reference,2023-07-01
+USA,2024,KY,state,Kentucky,4584046,persons,reported,NST-EST2025-ALLDATA.csv,33,POPESTIMATE2024,21,USA_06,annual_reference,2024-07-01
+USA,2025,KY,state,Kentucky,4606864,persons,reported,NST-EST2025-ALLDATA.csv,33,POPESTIMATE2025,21,USA_06,annual_reference,2025-07-01
+USA,2021,LA,state,Louisiana,4628595,persons,reported,NST-EST2025-ALLDATA.csv,34,POPESTIMATE2021,22,USA_06,annual_reference,2021-07-01
+USA,2022,LA,state,Louisiana,4600892,persons,reported,NST-EST2025-ALLDATA.csv,34,POPESTIMATE2022,22,USA_06,annual_reference,2022-07-01
+USA,2023,LA,state,Louisiana,4598777,persons,reported,NST-EST2025-ALLDATA.csv,34,POPESTIMATE2023,22,USA_06,annual_reference,2023-07-01
+USA,2024,LA,state,Louisiana,4614878,persons,reported,NST-EST2025-ALLDATA.csv,34,POPESTIMATE2024,22,USA_06,annual_reference,2024-07-01
+USA,2025,LA,state,Louisiana,4618189,persons,reported,NST-EST2025-ALLDATA.csv,34,POPESTIMATE2025,22,USA_06,annual_reference,2025-07-01
+USA,2021,ME,state,Maine,1379009,persons,reported,NST-EST2025-ALLDATA.csv,35,POPESTIMATE2021,23,USA_06,annual_reference,2021-07-01
+USA,2022,ME,state,Maine,1391585,persons,reported,NST-EST2025-ALLDATA.csv,35,POPESTIMATE2022,23,USA_06,annual_reference,2022-07-01
+USA,2023,ME,state,Maine,1401992,persons,reported,NST-EST2025-ALLDATA.csv,35,POPESTIMATE2023,23,USA_06,annual_reference,2023-07-01
+USA,2024,ME,state,Maine,1408438,persons,reported,NST-EST2025-ALLDATA.csv,35,POPESTIMATE2024,23,USA_06,annual_reference,2024-07-01
+USA,2025,ME,state,Maine,1414874,persons,reported,NST-EST2025-ALLDATA.csv,35,POPESTIMATE2025,23,USA_06,annual_reference,2025-07-01
+USA,2021,MD,state,Maryland,6176035,persons,reported,NST-EST2025-ALLDATA.csv,36,POPESTIMATE2021,24,USA_06,annual_reference,2021-07-01
+USA,2022,MD,state,Maryland,6183257,persons,reported,NST-EST2025-ALLDATA.csv,36,POPESTIMATE2022,24,USA_06,annual_reference,2022-07-01
+USA,2023,MD,state,Maryland,6204927,persons,reported,NST-EST2025-ALLDATA.csv,36,POPESTIMATE2023,24,USA_06,annual_reference,2023-07-01
+USA,2024,MD,state,Maryland,6245314,persons,reported,NST-EST2025-ALLDATA.csv,36,POPESTIMATE2024,24,USA_06,annual_reference,2024-07-01
+USA,2025,MD,state,Maryland,6265347,persons,reported,NST-EST2025-ALLDATA.csv,36,POPESTIMATE2025,24,USA_06,annual_reference,2025-07-01
+USA,2021,MA,state,Massachusetts,6996721,persons,reported,NST-EST2025-ALLDATA.csv,37,POPESTIMATE2021,25,USA_06,annual_reference,2021-07-01
+USA,2022,MA,state,Massachusetts,7025465,persons,reported,NST-EST2025-ALLDATA.csv,37,POPESTIMATE2022,25,USA_06,annual_reference,2022-07-01
+USA,2023,MA,state,Massachusetts,7073479,persons,reported,NST-EST2025-ALLDATA.csv,37,POPESTIMATE2023,25,USA_06,annual_reference,2023-07-01
+USA,2024,MA,state,Massachusetts,7138560,persons,reported,NST-EST2025-ALLDATA.csv,37,POPESTIMATE2024,25,USA_06,annual_reference,2024-07-01
+USA,2025,MA,state,Massachusetts,7154084,persons,reported,NST-EST2025-ALLDATA.csv,37,POPESTIMATE2025,25,USA_06,annual_reference,2025-07-01
+USA,2021,MI,state,Michigan,10042362,persons,reported,NST-EST2025-ALLDATA.csv,38,POPESTIMATE2021,26,USA_06,annual_reference,2021-07-01
+USA,2022,MI,state,Michigan,10043906,persons,reported,NST-EST2025-ALLDATA.csv,38,POPESTIMATE2022,26,USA_06,annual_reference,2022-07-01
+USA,2023,MI,state,Michigan,10062124,persons,reported,NST-EST2025-ALLDATA.csv,38,POPESTIMATE2023,26,USA_06,annual_reference,2023-07-01
+USA,2024,MI,state,Michigan,10099962,persons,reported,NST-EST2025-ALLDATA.csv,38,POPESTIMATE2024,26,USA_06,annual_reference,2024-07-01
+USA,2025,MI,state,Michigan,10127884,persons,reported,NST-EST2025-ALLDATA.csv,38,POPESTIMATE2025,26,USA_06,annual_reference,2025-07-01
+USA,2021,MN,state,Minnesota,5714055,persons,reported,NST-EST2025-ALLDATA.csv,39,POPESTIMATE2021,27,USA_06,annual_reference,2021-07-01
+USA,2022,MN,state,Minnesota,5727565,persons,reported,NST-EST2025-ALLDATA.csv,39,POPESTIMATE2022,27,USA_06,annual_reference,2022-07-01
+USA,2023,MN,state,Minnesota,5752998,persons,reported,NST-EST2025-ALLDATA.csv,39,POPESTIMATE2023,27,USA_06,annual_reference,2023-07-01
+USA,2024,MN,state,Minnesota,5797405,persons,reported,NST-EST2025-ALLDATA.csv,39,POPESTIMATE2024,27,USA_06,annual_reference,2024-07-01
+USA,2025,MN,state,Minnesota,5830405,persons,reported,NST-EST2025-ALLDATA.csv,39,POPESTIMATE2025,27,USA_06,annual_reference,2025-07-01
+USA,2021,MS,state,Mississippi,2947603,persons,reported,NST-EST2025-ALLDATA.csv,40,POPESTIMATE2021,28,USA_06,annual_reference,2021-07-01
+USA,2022,MS,state,Mississippi,2941237,persons,reported,NST-EST2025-ALLDATA.csv,40,POPESTIMATE2022,28,USA_06,annual_reference,2022-07-01
+USA,2023,MS,state,Mississippi,2942470,persons,reported,NST-EST2025-ALLDATA.csv,40,POPESTIMATE2023,28,USA_06,annual_reference,2023-07-01
+USA,2024,MS,state,Mississippi,2950172,persons,reported,NST-EST2025-ALLDATA.csv,40,POPESTIMATE2024,28,USA_06,annual_reference,2024-07-01
+USA,2025,MS,state,Mississippi,2954160,persons,reported,NST-EST2025-ALLDATA.csv,40,POPESTIMATE2025,28,USA_06,annual_reference,2025-07-01
+USA,2021,MO,state,Missouri,6172551,persons,reported,NST-EST2025-ALLDATA.csv,41,POPESTIMATE2021,29,USA_06,annual_reference,2021-07-01
+USA,2022,MO,state,Missouri,6179285,persons,reported,NST-EST2025-ALLDATA.csv,41,POPESTIMATE2022,29,USA_06,annual_reference,2022-07-01
+USA,2023,MO,state,Missouri,6205956,persons,reported,NST-EST2025-ALLDATA.csv,41,POPESTIMATE2023,29,USA_06,annual_reference,2023-07-01
+USA,2024,MO,state,Missouri,6243544,persons,reported,NST-EST2025-ALLDATA.csv,41,POPESTIMATE2024,29,USA_06,annual_reference,2024-07-01
+USA,2025,MO,state,Missouri,6270541,persons,reported,NST-EST2025-ALLDATA.csv,41,POPESTIMATE2025,29,USA_06,annual_reference,2025-07-01
+USA,2021,MT,state,Montana,1106416,persons,reported,NST-EST2025-ALLDATA.csv,42,POPESTIMATE2021,30,USA_06,annual_reference,2021-07-01
+USA,2022,MT,state,Montana,1121533,persons,reported,NST-EST2025-ALLDATA.csv,42,POPESTIMATE2022,30,USA_06,annual_reference,2022-07-01
+USA,2023,MT,state,Montana,1130612,persons,reported,NST-EST2025-ALLDATA.csv,42,POPESTIMATE2023,30,USA_06,annual_reference,2023-07-01
+USA,2024,MT,state,Montana,1137557,persons,reported,NST-EST2025-ALLDATA.csv,42,POPESTIMATE2024,30,USA_06,annual_reference,2024-07-01
+USA,2025,MT,state,Montana,1144694,persons,reported,NST-EST2025-ALLDATA.csv,42,POPESTIMATE2025,30,USA_06,annual_reference,2025-07-01
+USA,2021,NE,state,Nebraska,1964697,persons,reported,NST-EST2025-ALLDATA.csv,43,POPESTIMATE2021,31,USA_06,annual_reference,2021-07-01
+USA,2022,NE,state,Nebraska,1972595,persons,reported,NST-EST2025-ALLDATA.csv,43,POPESTIMATE2022,31,USA_06,annual_reference,2022-07-01
+USA,2023,NE,state,Nebraska,1988172,persons,reported,NST-EST2025-ALLDATA.csv,43,POPESTIMATE2023,31,USA_06,annual_reference,2023-07-01
+USA,2024,NE,state,Nebraska,2005591,persons,reported,NST-EST2025-ALLDATA.csv,43,POPESTIMATE2024,31,USA_06,annual_reference,2024-07-01
+USA,2025,NE,state,Nebraska,2018006,persons,reported,NST-EST2025-ALLDATA.csv,43,POPESTIMATE2025,31,USA_06,annual_reference,2025-07-01
+USA,2021,NV,state,Nevada,3148472,persons,reported,NST-EST2025-ALLDATA.csv,44,POPESTIMATE2021,32,USA_06,annual_reference,2021-07-01
+USA,2022,NV,state,Nevada,3177672,persons,reported,NST-EST2025-ALLDATA.csv,44,POPESTIMATE2022,32,USA_06,annual_reference,2022-07-01
+USA,2023,NV,state,Nevada,3211077,persons,reported,NST-EST2025-ALLDATA.csv,44,POPESTIMATE2023,32,USA_06,annual_reference,2023-07-01
+USA,2024,NV,state,Nevada,3253543,persons,reported,NST-EST2025-ALLDATA.csv,44,POPESTIMATE2024,32,USA_06,annual_reference,2024-07-01
+USA,2025,NV,state,Nevada,3282188,persons,reported,NST-EST2025-ALLDATA.csv,44,POPESTIMATE2025,32,USA_06,annual_reference,2025-07-01
+USA,2021,NH,state,New Hampshire,1387907,persons,reported,NST-EST2025-ALLDATA.csv,45,POPESTIMATE2021,33,USA_06,annual_reference,2021-07-01
+USA,2022,NH,state,New Hampshire,1396647,persons,reported,NST-EST2025-ALLDATA.csv,45,POPESTIMATE2022,33,USA_06,annual_reference,2022-07-01
+USA,2023,NH,state,New Hampshire,1401530,persons,reported,NST-EST2025-ALLDATA.csv,45,POPESTIMATE2023,33,USA_06,annual_reference,2023-07-01
+USA,2024,NH,state,New Hampshire,1408518,persons,reported,NST-EST2025-ALLDATA.csv,45,POPESTIMATE2024,33,USA_06,annual_reference,2024-07-01
+USA,2025,NH,state,New Hampshire,1415342,persons,reported,NST-EST2025-ALLDATA.csv,45,POPESTIMATE2025,33,USA_06,annual_reference,2025-07-01
+USA,2021,NJ,state,New Jersey,9266509,persons,reported,NST-EST2025-ALLDATA.csv,46,POPESTIMATE2021,34,USA_06,annual_reference,2021-07-01
+USA,2022,NJ,state,New Jersey,9298402,persons,reported,NST-EST2025-ALLDATA.csv,46,POPESTIMATE2022,34,USA_06,annual_reference,2022-07-01
+USA,2023,NJ,state,New Jersey,9395315,persons,reported,NST-EST2025-ALLDATA.csv,46,POPESTIMATE2023,34,USA_06,annual_reference,2023-07-01
+USA,2024,NJ,state,New Jersey,9506354,persons,reported,NST-EST2025-ALLDATA.csv,46,POPESTIMATE2024,34,USA_06,annual_reference,2024-07-01
+USA,2025,NJ,state,New Jersey,9548215,persons,reported,NST-EST2025-ALLDATA.csv,46,POPESTIMATE2025,34,USA_06,annual_reference,2025-07-01
+USA,2021,NM,state,New Mexico,2117300,persons,reported,NST-EST2025-ALLDATA.csv,47,POPESTIMATE2021,35,USA_06,annual_reference,2021-07-01
+USA,2022,NM,state,New Mexico,2112859,persons,reported,NST-EST2025-ALLDATA.csv,47,POPESTIMATE2022,35,USA_06,annual_reference,2022-07-01
+USA,2023,NM,state,New Mexico,2119349,persons,reported,NST-EST2025-ALLDATA.csv,47,POPESTIMATE2023,35,USA_06,annual_reference,2023-07-01
+USA,2024,NM,state,New Mexico,2126774,persons,reported,NST-EST2025-ALLDATA.csv,47,POPESTIMATE2024,35,USA_06,annual_reference,2024-07-01
+USA,2025,NM,state,New Mexico,2125498,persons,reported,NST-EST2025-ALLDATA.csv,47,POPESTIMATE2025,35,USA_06,annual_reference,2025-07-01
+USA,2021,NY,state,New York,19835345,persons,reported,NST-EST2025-ALLDATA.csv,48,POPESTIMATE2021,36,USA_06,annual_reference,2021-07-01
+USA,2022,NY,state,New York,19713025,persons,reported,NST-EST2025-ALLDATA.csv,48,POPESTIMATE2022,36,USA_06,annual_reference,2022-07-01
+USA,2023,NY,state,New York,19786543,persons,reported,NST-EST2025-ALLDATA.csv,48,POPESTIMATE2023,36,USA_06,annual_reference,2023-07-01
+USA,2024,NY,state,New York,20001419,persons,reported,NST-EST2025-ALLDATA.csv,48,POPESTIMATE2024,36,USA_06,annual_reference,2024-07-01
+USA,2025,NY,state,New York,20002427,persons,reported,NST-EST2025-ALLDATA.csv,48,POPESTIMATE2025,36,USA_06,annual_reference,2025-07-01
+USA,2021,NC,state,North Carolina,10565503,persons,reported,NST-EST2025-ALLDATA.csv,49,POPESTIMATE2021,37,USA_06,annual_reference,2021-07-01
+USA,2022,NC,state,North Carolina,10705768,persons,reported,NST-EST2025-ALLDATA.csv,49,POPESTIMATE2022,37,USA_06,annual_reference,2022-07-01
+USA,2023,NC,state,North Carolina,10871849,persons,reported,NST-EST2025-ALLDATA.csv,49,POPESTIMATE2023,37,USA_06,annual_reference,2023-07-01
+USA,2024,NC,state,North Carolina,11052061,persons,reported,NST-EST2025-ALLDATA.csv,49,POPESTIMATE2024,37,USA_06,annual_reference,2024-07-01
+USA,2025,NC,state,North Carolina,11197968,persons,reported,NST-EST2025-ALLDATA.csv,49,POPESTIMATE2025,37,USA_06,annual_reference,2025-07-01
+USA,2021,ND,state,North Dakota,777977,persons,reported,NST-EST2025-ALLDATA.csv,50,POPESTIMATE2021,38,USA_06,annual_reference,2021-07-01
+USA,2022,ND,state,North Dakota,780191,persons,reported,NST-EST2025-ALLDATA.csv,50,POPESTIMATE2022,38,USA_06,annual_reference,2022-07-01
+USA,2023,ND,state,North Dakota,787071,persons,reported,NST-EST2025-ALLDATA.csv,50,POPESTIMATE2023,38,USA_06,annual_reference,2023-07-01
+USA,2024,ND,state,North Dakota,793387,persons,reported,NST-EST2025-ALLDATA.csv,50,POPESTIMATE2024,38,USA_06,annual_reference,2024-07-01
+USA,2025,ND,state,North Dakota,799358,persons,reported,NST-EST2025-ALLDATA.csv,50,POPESTIMATE2025,38,USA_06,annual_reference,2025-07-01
+USA,2021,OH,state,Ohio,11761443,persons,reported,NST-EST2025-ALLDATA.csv,51,POPESTIMATE2021,39,USA_06,annual_reference,2021-07-01
+USA,2022,OH,state,Ohio,11764950,persons,reported,NST-EST2025-ALLDATA.csv,51,POPESTIMATE2022,39,USA_06,annual_reference,2022-07-01
+USA,2023,OH,state,Ohio,11808390,persons,reported,NST-EST2025-ALLDATA.csv,51,POPESTIMATE2023,39,USA_06,annual_reference,2023-07-01
+USA,2024,OH,state,Ohio,11860621,persons,reported,NST-EST2025-ALLDATA.csv,51,POPESTIMATE2024,39,USA_06,annual_reference,2024-07-01
+USA,2025,OH,state,Ohio,11900510,persons,reported,NST-EST2025-ALLDATA.csv,51,POPESTIMATE2025,39,USA_06,annual_reference,2025-07-01
+USA,2021,OK,state,Oklahoma,3992760,persons,reported,NST-EST2025-ALLDATA.csv,52,POPESTIMATE2021,40,USA_06,annual_reference,2021-07-01
+USA,2022,OK,state,Oklahoma,4025327,persons,reported,NST-EST2025-ALLDATA.csv,52,POPESTIMATE2022,40,USA_06,annual_reference,2022-07-01
+USA,2023,OK,state,Oklahoma,4062716,persons,reported,NST-EST2025-ALLDATA.csv,52,POPESTIMATE2023,40,USA_06,annual_reference,2023-07-01
+USA,2024,OK,state,Oklahoma,4097758,persons,reported,NST-EST2025-ALLDATA.csv,52,POPESTIMATE2024,40,USA_06,annual_reference,2024-07-01
+USA,2025,OK,state,Oklahoma,4123288,persons,reported,NST-EST2025-ALLDATA.csv,52,POPESTIMATE2025,40,USA_06,annual_reference,2025-07-01
+USA,2021,OR,state,Oregon,4254691,persons,reported,NST-EST2025-ALLDATA.csv,53,POPESTIMATE2021,41,USA_06,annual_reference,2021-07-01
+USA,2022,OR,state,Oregon,4245964,persons,reported,NST-EST2025-ALLDATA.csv,53,POPESTIMATE2022,41,USA_06,annual_reference,2022-07-01
+USA,2023,OR,state,Oregon,4250392,persons,reported,NST-EST2025-ALLDATA.csv,53,POPESTIMATE2023,41,USA_06,annual_reference,2023-07-01
+USA,2024,OR,state,Oregon,4265324,persons,reported,NST-EST2025-ALLDATA.csv,53,POPESTIMATE2024,41,USA_06,annual_reference,2024-07-01
+USA,2025,OR,state,Oregon,4273586,persons,reported,NST-EST2025-ALLDATA.csv,53,POPESTIMATE2025,41,USA_06,annual_reference,2025-07-01
+USA,2021,PA,state,Pennsylvania,13016628,persons,reported,NST-EST2025-ALLDATA.csv,54,POPESTIMATE2021,42,USA_06,annual_reference,2021-07-01
+USA,2022,PA,state,Pennsylvania,12984655,persons,reported,NST-EST2025-ALLDATA.csv,54,POPESTIMATE2022,42,USA_06,annual_reference,2022-07-01
+USA,2023,PA,state,Pennsylvania,13009406,persons,reported,NST-EST2025-ALLDATA.csv,54,POPESTIMATE2023,42,USA_06,annual_reference,2023-07-01
+USA,2024,PA,state,Pennsylvania,13045848,persons,reported,NST-EST2025-ALLDATA.csv,54,POPESTIMATE2024,42,USA_06,annual_reference,2024-07-01
+USA,2025,PA,state,Pennsylvania,13059432,persons,reported,NST-EST2025-ALLDATA.csv,54,POPESTIMATE2025,42,USA_06,annual_reference,2025-07-01
+USA,2021,RI,state,Rhode Island,1097381,persons,reported,NST-EST2025-ALLDATA.csv,55,POPESTIMATE2021,44,USA_06,annual_reference,2021-07-01
+USA,2022,RI,state,Rhode Island,1098275,persons,reported,NST-EST2025-ALLDATA.csv,55,POPESTIMATE2022,44,USA_06,annual_reference,2022-07-01
+USA,2023,RI,state,Rhode Island,1101183,persons,reported,NST-EST2025-ALLDATA.csv,55,POPESTIMATE2023,44,USA_06,annual_reference,2023-07-01
+USA,2024,RI,state,Rhode Island,1110415,persons,reported,NST-EST2025-ALLDATA.csv,55,POPESTIMATE2024,44,USA_06,annual_reference,2024-07-01
+USA,2025,RI,state,Rhode Island,1114521,persons,reported,NST-EST2025-ALLDATA.csv,55,POPESTIMATE2025,44,USA_06,annual_reference,2025-07-01
+USA,2021,SC,state,South Carolina,5194346,persons,reported,NST-EST2025-ALLDATA.csv,56,POPESTIMATE2021,45,USA_06,annual_reference,2021-07-01
+USA,2022,SC,state,South Carolina,5288957,persons,reported,NST-EST2025-ALLDATA.csv,56,POPESTIMATE2022,45,USA_06,annual_reference,2022-07-01
+USA,2023,SC,state,South Carolina,5390798,persons,reported,NST-EST2025-ALLDATA.csv,56,POPESTIMATE2023,45,USA_06,annual_reference,2023-07-01
+USA,2024,SC,state,South Carolina,5490316,persons,reported,NST-EST2025-ALLDATA.csv,56,POPESTIMATE2024,45,USA_06,annual_reference,2024-07-01
+USA,2025,SC,state,South Carolina,5570274,persons,reported,NST-EST2025-ALLDATA.csv,56,POPESTIMATE2025,45,USA_06,annual_reference,2025-07-01
+USA,2021,SD,state,South Dakota,896303,persons,reported,NST-EST2025-ALLDATA.csv,57,POPESTIMATE2021,46,USA_06,annual_reference,2021-07-01
+USA,2022,SD,state,South Dakota,909156,persons,reported,NST-EST2025-ALLDATA.csv,57,POPESTIMATE2022,46,USA_06,annual_reference,2022-07-01
+USA,2023,SD,state,South Dakota,917739,persons,reported,NST-EST2025-ALLDATA.csv,57,POPESTIMATE2023,46,USA_06,annual_reference,2023-07-01
+USA,2024,SD,state,South Dakota,927110,persons,reported,NST-EST2025-ALLDATA.csv,57,POPESTIMATE2024,46,USA_06,annual_reference,2024-07-01
+USA,2025,SD,state,South Dakota,935094,persons,reported,NST-EST2025-ALLDATA.csv,57,POPESTIMATE2025,46,USA_06,annual_reference,2025-07-01
+USA,2021,TN,state,Tennessee,6966687,persons,reported,NST-EST2025-ALLDATA.csv,58,POPESTIMATE2021,47,USA_06,annual_reference,2021-07-01
+USA,2022,TN,state,Tennessee,7063325,persons,reported,NST-EST2025-ALLDATA.csv,58,POPESTIMATE2022,47,USA_06,annual_reference,2022-07-01
+USA,2023,TN,state,Tennessee,7153029,persons,reported,NST-EST2025-ALLDATA.csv,58,POPESTIMATE2023,47,USA_06,annual_reference,2023-07-01
+USA,2024,TN,state,Tennessee,7251291,persons,reported,NST-EST2025-ALLDATA.csv,58,POPESTIMATE2024,47,USA_06,annual_reference,2024-07-01
+USA,2025,TN,state,Tennessee,7315076,persons,reported,NST-EST2025-ALLDATA.csv,58,POPESTIMATE2025,47,USA_06,annual_reference,2025-07-01
+USA,2021,TX,state,Texas,29572672,persons,reported,NST-EST2025-ALLDATA.csv,59,POPESTIMATE2021,48,USA_06,annual_reference,2021-07-01
+USA,2022,TX,state,Texas,30118002,persons,reported,NST-EST2025-ALLDATA.csv,59,POPESTIMATE2022,48,USA_06,annual_reference,2022-07-01
+USA,2023,TX,state,Texas,30719247,persons,reported,NST-EST2025-ALLDATA.csv,59,POPESTIMATE2023,48,USA_06,annual_reference,2023-07-01
+USA,2024,TX,state,Texas,31318578,persons,reported,NST-EST2025-ALLDATA.csv,59,POPESTIMATE2024,48,USA_06,annual_reference,2024-07-01
+USA,2025,TX,state,Texas,31709821,persons,reported,NST-EST2025-ALLDATA.csv,59,POPESTIMATE2025,48,USA_06,annual_reference,2025-07-01
+USA,2021,UT,state,Utah,3339874,persons,reported,NST-EST2025-ALLDATA.csv,60,POPESTIMATE2021,49,USA_06,annual_reference,2021-07-01
+USA,2022,UT,state,Utah,3393928,persons,reported,NST-EST2025-ALLDATA.csv,60,POPESTIMATE2022,49,USA_06,annual_reference,2022-07-01
+USA,2023,UT,state,Utah,3449259,persons,reported,NST-EST2025-ALLDATA.csv,60,POPESTIMATE2023,49,USA_06,annual_reference,2023-07-01
+USA,2024,UT,state,Utah,3502983,persons,reported,NST-EST2025-ALLDATA.csv,60,POPESTIMATE2024,49,USA_06,annual_reference,2024-07-01
+USA,2025,UT,state,Utah,3538904,persons,reported,NST-EST2025-ALLDATA.csv,60,POPESTIMATE2025,49,USA_06,annual_reference,2025-07-01
+USA,2021,VT,state,Vermont,647238,persons,reported,NST-EST2025-ALLDATA.csv,61,POPESTIMATE2021,50,USA_06,annual_reference,2021-07-01
+USA,2022,VT,state,Vermont,647614,persons,reported,NST-EST2025-ALLDATA.csv,61,POPESTIMATE2022,50,USA_06,annual_reference,2022-07-01
+USA,2023,VT,state,Vermont,647722,persons,reported,NST-EST2025-ALLDATA.csv,61,POPESTIMATE2023,50,USA_06,annual_reference,2023-07-01
+USA,2024,VT,state,Vermont,646521,persons,reported,NST-EST2025-ALLDATA.csv,61,POPESTIMATE2024,50,USA_06,annual_reference,2024-07-01
+USA,2025,VT,state,Vermont,644663,persons,reported,NST-EST2025-ALLDATA.csv,61,POPESTIMATE2025,50,USA_06,annual_reference,2025-07-01
+USA,2021,VA,state,Virginia,8660007,persons,reported,NST-EST2025-ALLDATA.csv,62,POPESTIMATE2021,51,USA_06,annual_reference,2021-07-01
+USA,2022,VA,state,Virginia,8681038,persons,reported,NST-EST2025-ALLDATA.csv,62,POPESTIMATE2022,51,USA_06,annual_reference,2022-07-01
+USA,2023,VA,state,Virginia,8732034,persons,reported,NST-EST2025-ALLDATA.csv,62,POPESTIMATE2023,51,USA_06,annual_reference,2023-07-01
+USA,2024,VA,state,Virginia,8819642,persons,reported,NST-EST2025-ALLDATA.csv,62,POPESTIMATE2024,51,USA_06,annual_reference,2024-07-01
+USA,2025,VA,state,Virginia,8880107,persons,reported,NST-EST2025-ALLDATA.csv,62,POPESTIMATE2025,51,USA_06,annual_reference,2025-07-01
+USA,2021,WA,state,Washington,7744316,persons,reported,NST-EST2025-ALLDATA.csv,63,POPESTIMATE2021,53,USA_06,annual_reference,2021-07-01
+USA,2022,WA,state,Washington,7786828,persons,reported,NST-EST2025-ALLDATA.csv,63,POPESTIMATE2022,53,USA_06,annual_reference,2022-07-01
+USA,2023,WA,state,Washington,7838655,persons,reported,NST-EST2025-ALLDATA.csv,63,POPESTIMATE2023,53,USA_06,annual_reference,2023-07-01
+USA,2024,WA,state,Washington,7927958,persons,reported,NST-EST2025-ALLDATA.csv,63,POPESTIMATE2024,53,USA_06,annual_reference,2024-07-01
+USA,2025,WA,state,Washington,8001020,persons,reported,NST-EST2025-ALLDATA.csv,63,POPESTIMATE2025,53,USA_06,annual_reference,2025-07-01
+USA,2021,WV,state,West Virginia,1785921,persons,reported,NST-EST2025-ALLDATA.csv,64,POPESTIMATE2021,54,USA_06,annual_reference,2021-07-01
+USA,2022,WV,state,West Virginia,1774003,persons,reported,NST-EST2025-ALLDATA.csv,64,POPESTIMATE2022,54,USA_06,annual_reference,2022-07-01
+USA,2023,WV,state,West Virginia,1770036,persons,reported,NST-EST2025-ALLDATA.csv,64,POPESTIMATE2023,54,USA_06,annual_reference,2023-07-01
+USA,2024,WV,state,West Virginia,1767402,persons,reported,NST-EST2025-ALLDATA.csv,64,POPESTIMATE2024,54,USA_06,annual_reference,2024-07-01
+USA,2025,WV,state,West Virginia,1766147,persons,reported,NST-EST2025-ALLDATA.csv,64,POPESTIMATE2025,54,USA_06,annual_reference,2025-07-01
+USA,2021,WI,state,Wisconsin,5882128,persons,reported,NST-EST2025-ALLDATA.csv,65,POPESTIMATE2021,55,USA_06,annual_reference,2021-07-01
+USA,2022,WI,state,Wisconsin,5903472,persons,reported,NST-EST2025-ALLDATA.csv,65,POPESTIMATE2022,55,USA_06,annual_reference,2022-07-01
+USA,2023,WI,state,Wisconsin,5930350,persons,reported,NST-EST2025-ALLDATA.csv,65,POPESTIMATE2023,55,USA_06,annual_reference,2023-07-01
+USA,2024,WI,state,Wisconsin,5957168,persons,reported,NST-EST2025-ALLDATA.csv,65,POPESTIMATE2024,55,USA_06,annual_reference,2024-07-01
+USA,2025,WI,state,Wisconsin,5972787,persons,reported,NST-EST2025-ALLDATA.csv,65,POPESTIMATE2025,55,USA_06,annual_reference,2025-07-01
+USA,2021,WY,state,Wyoming,579662,persons,reported,NST-EST2025-ALLDATA.csv,66,POPESTIMATE2021,56,USA_06,annual_reference,2021-07-01
+USA,2022,WY,state,Wyoming,581742,persons,reported,NST-EST2025-ALLDATA.csv,66,POPESTIMATE2022,56,USA_06,annual_reference,2022-07-01
+USA,2023,WY,state,Wyoming,584666,persons,reported,NST-EST2025-ALLDATA.csv,66,POPESTIMATE2023,56,USA_06,annual_reference,2023-07-01
+USA,2024,WY,state,Wyoming,586722,persons,reported,NST-EST2025-ALLDATA.csv,66,POPESTIMATE2024,56,USA_06,annual_reference,2024-07-01
+USA,2025,WY,state,Wyoming,588753,persons,reported,NST-EST2025-ALLDATA.csv,66,POPESTIMATE2025,56,USA_06,annual_reference,2025-07-01
+USA,2021,PR,territory,Puerto Rico,3262731,persons,reported,NST-EST2025-ALLDATA.csv,67,POPESTIMATE2021,72,USA_06,annual_reference,2021-07-01
+USA,2022,PR,territory,Puerto Rico,3220148,persons,reported,NST-EST2025-ALLDATA.csv,67,POPESTIMATE2022,72,USA_06,annual_reference,2022-07-01
+USA,2023,PR,territory,Puerto Rico,3203794,persons,reported,NST-EST2025-ALLDATA.csv,67,POPESTIMATE2023,72,USA_06,annual_reference,2023-07-01
+USA,2024,PR,territory,Puerto Rico,3202521,persons,reported,NST-EST2025-ALLDATA.csv,67,POPESTIMATE2024,72,USA_06,annual_reference,2024-07-01
+USA,2025,PR,territory,Puerto Rico,3184835,persons,reported,NST-EST2025-ALLDATA.csv,67,POPESTIMATE2025,72,USA_06,annual_reference,2025-07-01

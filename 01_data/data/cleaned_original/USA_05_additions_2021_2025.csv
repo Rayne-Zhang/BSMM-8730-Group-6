@@ -1,0 +1,489 @@
+country_code,reporting_year,geography_code,geography_name,geography_level,geography_basis,age_classification,organ_scope,measurement_unit,value_status,source_file,source_row,registration_count
+USA,2021,AL,Alabama,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",302,451
+USA,2021,AL,Alabama,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",302,12
+USA,2021,AR,Arkansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",304,195
+USA,2021,AR,Arkansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",304,14
+USA,2021,AZ,Arizona,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",303,908
+USA,2021,AZ,Arizona,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",303,22
+USA,2021,CA,California,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",305,4665
+USA,2021,CA,California,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",305,152
+USA,2021,CO,Colorado,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",306,578
+USA,2021,CO,Colorado,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",306,24
+USA,2021,CT,Connecticut,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",307,411
+USA,2021,CT,Connecticut,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",307,4
+USA,2021,DC,District of Columbia,district,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",309,548
+USA,2021,DC,District of Columbia,district,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",309,28
+USA,2021,DE,Delaware,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",308,19
+USA,2021,DE,Delaware,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",308,7
+USA,2021,FL,Florida,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",310,2263
+USA,2021,FL,Florida,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",310,49
+USA,2021,GA,Georgia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",311,1328
+USA,2021,GA,Georgia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",311,24
+USA,2021,HI,Hawaii,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",312,103
+USA,2021,HI,Hawaii,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",312,0
+USA,2021,IA,Iowa,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",315,342
+USA,2021,IA,Iowa,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",315,9
+USA,2021,IL,Illinois,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",313,1864
+USA,2021,IL,Illinois,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",313,44
+USA,2021,IN,Indiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",314,597
+USA,2021,IN,Indiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",314,13
+USA,2021,KS,Kansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",316,250
+USA,2021,KS,Kansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",316,0
+USA,2021,KY,Kentucky,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",317,416
+USA,2021,KY,Kentucky,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",317,5
+USA,2021,LA,Louisiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",318,643
+USA,2021,LA,Louisiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",318,16
+USA,2021,MA,Massachusetts,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",321,1289
+USA,2021,MA,Massachusetts,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",321,34
+USA,2021,MD,Maryland,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",320,629
+USA,2021,MD,Maryland,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",320,6
+USA,2021,ME,Maine,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",319,134
+USA,2021,ME,Maine,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",319,2
+USA,2021,MI,Michigan,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",322,937
+USA,2021,MI,Michigan,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",322,24
+USA,2021,MN,Minnesota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",323,932
+USA,2021,MN,Minnesota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",323,39
+USA,2021,MO,Missouri,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",325,850
+USA,2021,MO,Missouri,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",325,49
+USA,2021,MS,Mississippi,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",324,284
+USA,2021,MS,Mississippi,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",324,3
+USA,2021,NC,North Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",332,1376
+USA,2021,NC,North Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",332,36
+USA,2021,ND,North Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",333,60
+USA,2021,ND,North Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",333,0
+USA,2021,NE,Nebraska,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",326,206
+USA,2021,NE,Nebraska,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",326,10
+USA,2021,NH,New Hampshire,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",328,59
+USA,2021,NH,New Hampshire,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",328,0
+USA,2021,NJ,New Jersey,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",329,990
+USA,2021,NJ,New Jersey,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",329,31
+USA,2021,NM,New Mexico,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",330,152
+USA,2021,NM,New Mexico,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",330,3
+USA,2021,NV,Nevada,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",327,159
+USA,2021,NV,Nevada,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",327,0
+USA,2021,NY,New York,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",331,2809
+USA,2021,NY,New York,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",331,88
+USA,2021,OH,Ohio,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",334,1550
+USA,2021,OH,Ohio,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",334,48
+USA,2021,OK,Oklahoma,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",335,285
+USA,2021,OK,Oklahoma,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",335,13
+USA,2021,OR,Oregon,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",336,429
+USA,2021,OR,Oregon,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",336,6
+USA,2021,PA,Pennsylvania,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",337,2280
+USA,2021,PA,Pennsylvania,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",337,51
+USA,2021,PR,Puerto Rico,territory,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",339,103
+USA,2021,PR,Puerto Rico,territory,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",339,3
+USA,2021,RI,Rhode Island,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",340,101
+USA,2021,RI,Rhode Island,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",340,3
+USA,2021,SC,South Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",341,816
+USA,2021,SC,South Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",341,3
+USA,2021,SD,South Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",342,125
+USA,2021,SD,South Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",342,0
+USA,2021,TN,Tennessee,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",343,1236
+USA,2021,TN,Tennessee,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",343,14
+USA,2021,TX,Texas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",344,4631
+USA,2021,TX,Texas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",344,110
+USA,2021,USA,All Center States,national,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",301,41037
+USA,2021,USA,All Center States,national,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",301,1087
+USA,2021,UT,Utah,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",345,443
+USA,2021,UT,Utah,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",345,20
+USA,2021,VA,Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",347,1181
+USA,2021,VA,Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",347,25
+USA,2021,VT,Vermont,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",346,26
+USA,2021,VT,Vermont,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",346,0
+USA,2021,WA,Washington,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",348,620
+USA,2021,WA,Washington,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",348,28
+USA,2021,WI,Wisconsin,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",350,621
+USA,2021,WI,Wisconsin,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",350,15
+USA,2021,WV,West Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",349,143
+USA,2021,WV,West Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",349,0
+USA,2022,AL,Alabama,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",251,578
+USA,2022,AL,Alabama,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",251,16
+USA,2022,AR,Arkansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",253,216
+USA,2022,AR,Arkansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",253,10
+USA,2022,AZ,Arizona,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",252,993
+USA,2022,AZ,Arizona,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",252,17
+USA,2022,CA,California,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",255,5192
+USA,2022,CA,California,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",255,184
+USA,2022,CO,Colorado,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",256,590
+USA,2022,CO,Colorado,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",256,26
+USA,2022,CT,Connecticut,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",257,427
+USA,2022,CT,Connecticut,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",257,7
+USA,2022,DC,District of Columbia,district,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",259,554
+USA,2022,DC,District of Columbia,district,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",259,18
+USA,2022,DE,Delaware,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",258,55
+USA,2022,DE,Delaware,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",258,3
+USA,2022,FL,Florida,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",260,3034
+USA,2022,FL,Florida,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",260,54
+USA,2022,GA,Georgia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",261,1134
+USA,2022,GA,Georgia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",261,28
+USA,2022,HI,Hawaii,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",262,71
+USA,2022,HI,Hawaii,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",262,0
+USA,2022,IA,Iowa,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",265,356
+USA,2022,IA,Iowa,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",265,12
+USA,2022,IL,Illinois,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",263,1794
+USA,2022,IL,Illinois,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",263,38
+USA,2022,IN,Indiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",264,544
+USA,2022,IN,Indiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",264,7
+USA,2022,KS,Kansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",266,244
+USA,2022,KS,Kansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",266,0
+USA,2022,KY,Kentucky,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",267,412
+USA,2022,KY,Kentucky,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",267,4
+USA,2022,LA,Louisiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",268,713
+USA,2022,LA,Louisiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",268,19
+USA,2022,MA,Massachusetts,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",271,1152
+USA,2022,MA,Massachusetts,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",271,33
+USA,2022,MD,Maryland,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",270,664
+USA,2022,MD,Maryland,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",270,10
+USA,2022,ME,Maine,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",269,91
+USA,2022,ME,Maine,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",269,2
+USA,2022,MI,Michigan,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",272,1033
+USA,2022,MI,Michigan,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",272,38
+USA,2022,MN,Minnesota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",273,865
+USA,2022,MN,Minnesota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",273,31
+USA,2022,MO,Missouri,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",275,849
+USA,2022,MO,Missouri,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",275,33
+USA,2022,MS,Mississippi,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",274,102
+USA,2022,MS,Mississippi,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",274,1
+USA,2022,NC,North Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",282,1669
+USA,2022,NC,North Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",282,42
+USA,2022,ND,North Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",283,60
+USA,2022,ND,North Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",283,0
+USA,2022,NE,Nebraska,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",276,225
+USA,2022,NE,Nebraska,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",276,3
+USA,2022,NH,New Hampshire,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",278,62
+USA,2022,NH,New Hampshire,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",278,1
+USA,2022,NJ,New Jersey,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",279,1151
+USA,2022,NJ,New Jersey,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",279,27
+USA,2022,NM,New Mexico,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",280,131
+USA,2022,NM,New Mexico,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",280,4
+USA,2022,NV,Nevada,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",277,253
+USA,2022,NV,Nevada,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",277,0
+USA,2022,NY,New York,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",281,3125
+USA,2022,NY,New York,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",281,76
+USA,2022,OH,Ohio,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",284,1464
+USA,2022,OH,Ohio,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",284,43
+USA,2022,OK,Oklahoma,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",285,310
+USA,2022,OK,Oklahoma,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",285,14
+USA,2022,OR,Oregon,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",286,391
+USA,2022,OR,Oregon,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",286,11
+USA,2022,PA,Pennsylvania,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",287,2170
+USA,2022,PA,Pennsylvania,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",287,65
+USA,2022,PR,Puerto Rico,territory,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",288,129
+USA,2022,PR,Puerto Rico,territory,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",288,1
+USA,2022,RI,Rhode Island,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",289,68
+USA,2022,RI,Rhode Island,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",289,2
+USA,2022,SC,South Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",290,989
+USA,2022,SC,South Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",290,9
+USA,2022,SD,South Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",291,137
+USA,2022,SD,South Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",291,0
+USA,2022,TN,Tennessee,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",292,1430
+USA,2022,TN,Tennessee,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",292,25
+USA,2022,TX,Texas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",293,4768
+USA,2022,TX,Texas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",293,110
+USA,2022,USA,All Center States,national,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",250,43399
+USA,2022,USA,All Center States,national,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",250,1100
+USA,2022,UT,Utah,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",294,504
+USA,2022,UT,Utah,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",294,22
+USA,2022,VA,Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",297,1223
+USA,2022,VA,Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",297,23
+USA,2022,VT,Vermont,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",295,25
+USA,2022,VT,Vermont,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",295,0
+USA,2022,WA,Washington,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",298,598
+USA,2022,WA,Washington,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",298,22
+USA,2022,WI,Wisconsin,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",300,681
+USA,2022,WI,Wisconsin,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",300,9
+USA,2022,WV,West Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",299,173
+USA,2022,WV,West Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",299,0
+USA,2023,AL,Alabama,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",201,544
+USA,2023,AL,Alabama,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",201,22
+USA,2023,AR,Arkansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",203,200
+USA,2023,AR,Arkansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",203,5
+USA,2023,AZ,Arizona,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",202,1156
+USA,2023,AZ,Arizona,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",202,11
+USA,2023,CA,California,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",204,5422
+USA,2023,CA,California,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",204,183
+USA,2023,CO,Colorado,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",205,659
+USA,2023,CO,Colorado,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",205,25
+USA,2023,CT,Connecticut,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",206,412
+USA,2023,CT,Connecticut,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",206,11
+USA,2023,DC,District of Columbia,district,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",208,520
+USA,2023,DC,District of Columbia,district,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",208,22
+USA,2023,DE,Delaware,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",207,52
+USA,2023,DE,Delaware,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",207,12
+USA,2023,FL,Florida,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",209,3261
+USA,2023,FL,Florida,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",209,57
+USA,2023,GA,Georgia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",210,1238
+USA,2023,GA,Georgia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",210,35
+USA,2023,HI,Hawaii,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",211,89
+USA,2023,HI,Hawaii,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",211,0
+USA,2023,IA,Iowa,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",215,341
+USA,2023,IA,Iowa,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",215,8
+USA,2023,IL,Illinois,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",213,2128
+USA,2023,IL,Illinois,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",213,45
+USA,2023,IN,Indiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",214,588
+USA,2023,IN,Indiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",214,16
+USA,2023,KS,Kansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",216,238
+USA,2023,KS,Kansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",216,0
+USA,2023,KY,Kentucky,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",217,442
+USA,2023,KY,Kentucky,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",217,9
+USA,2023,LA,Louisiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",218,805
+USA,2023,LA,Louisiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",218,18
+USA,2023,MA,Massachusetts,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",221,1157
+USA,2023,MA,Massachusetts,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",221,27
+USA,2023,MD,Maryland,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",220,650
+USA,2023,MD,Maryland,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",220,12
+USA,2023,ME,Maine,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",219,86
+USA,2023,ME,Maine,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",219,2
+USA,2023,MI,Michigan,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",222,1126
+USA,2023,MI,Michigan,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",222,23
+USA,2023,MN,Minnesota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",223,855
+USA,2023,MN,Minnesota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",223,26
+USA,2023,MO,Missouri,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",225,967
+USA,2023,MO,Missouri,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",225,51
+USA,2023,MS,Mississippi,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",224,229
+USA,2023,MS,Mississippi,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",224,7
+USA,2023,NC,North Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",232,1653
+USA,2023,NC,North Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",232,56
+USA,2023,ND,North Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",233,70
+USA,2023,ND,North Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",233,0
+USA,2023,NE,Nebraska,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",226,273
+USA,2023,NE,Nebraska,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",226,10
+USA,2023,NH,New Hampshire,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",228,86
+USA,2023,NH,New Hampshire,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",228,7
+USA,2023,NJ,New Jersey,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",229,1236
+USA,2023,NJ,New Jersey,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",229,28
+USA,2023,NM,New Mexico,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",230,148
+USA,2023,NM,New Mexico,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",230,3
+USA,2023,NV,Nevada,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",227,281
+USA,2023,NV,Nevada,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",227,0
+USA,2023,NY,New York,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",231,3178
+USA,2023,NY,New York,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",231,77
+USA,2023,OH,Ohio,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",234,1539
+USA,2023,OH,Ohio,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",234,51
+USA,2023,OK,Oklahoma,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",235,313
+USA,2023,OK,Oklahoma,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",235,12
+USA,2023,OR,Oregon,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",236,411
+USA,2023,OR,Oregon,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",236,9
+USA,2023,PA,Pennsylvania,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",237,2363
+USA,2023,PA,Pennsylvania,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",237,45
+USA,2023,PR,Puerto Rico,territory,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",238,193
+USA,2023,PR,Puerto Rico,territory,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",238,3
+USA,2023,RI,Rhode Island,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",239,101
+USA,2023,RI,Rhode Island,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",239,3
+USA,2023,SC,South Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",240,965
+USA,2023,SC,South Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",240,8
+USA,2023,SD,South Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",241,170
+USA,2023,SD,South Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",241,0
+USA,2023,TN,Tennessee,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",242,1435
+USA,2023,TN,Tennessee,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",242,28
+USA,2023,TX,Texas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",243,4868
+USA,2023,TX,Texas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",243,132
+USA,2023,USA,All Center States,national,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",200,45827
+USA,2023,USA,All Center States,national,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",200,1176
+USA,2023,UT,Utah,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",244,470
+USA,2023,UT,Utah,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",244,8
+USA,2023,VA,Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",246,1439
+USA,2023,VA,Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",246,21
+USA,2023,VT,Vermont,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",245,26
+USA,2023,VT,Vermont,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",245,0
+USA,2023,WA,Washington,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",247,579
+USA,2023,WA,Washington,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",247,31
+USA,2023,WI,Wisconsin,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",249,709
+USA,2023,WI,Wisconsin,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",249,17
+USA,2023,WV,West Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",248,156
+USA,2023,WV,West Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",248,0
+USA,2024,AL,Alabama,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",151,505
+USA,2024,AL,Alabama,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",151,23
+USA,2024,AR,Arkansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",153,289
+USA,2024,AR,Arkansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",153,7
+USA,2024,AZ,Arizona,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",152,1305
+USA,2024,AZ,Arizona,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",152,25
+USA,2024,CA,California,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",154,5471
+USA,2024,CA,California,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",154,203
+USA,2024,CO,Colorado,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",155,697
+USA,2024,CO,Colorado,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",155,17
+USA,2024,CT,Connecticut,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",156,364
+USA,2024,CT,Connecticut,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",156,11
+USA,2024,DC,District of Columbia,district,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",158,571
+USA,2024,DC,District of Columbia,district,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",158,19
+USA,2024,DE,Delaware,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",157,56
+USA,2024,DE,Delaware,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",157,8
+USA,2024,FL,Florida,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",159,3254
+USA,2024,FL,Florida,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",159,63
+USA,2024,GA,Georgia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",160,1781
+USA,2024,GA,Georgia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",160,21
+USA,2024,HI,Hawaii,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",161,70
+USA,2024,HI,Hawaii,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",161,0
+USA,2024,IA,Iowa,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",164,316
+USA,2024,IA,Iowa,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",164,7
+USA,2024,IL,Illinois,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",162,2161
+USA,2024,IL,Illinois,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",162,60
+USA,2024,IN,Indiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",163,567
+USA,2024,IN,Indiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",163,11
+USA,2024,KS,Kansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",165,263
+USA,2024,KS,Kansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",165,0
+USA,2024,KY,Kentucky,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",166,428
+USA,2024,KY,Kentucky,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",166,5
+USA,2024,LA,Louisiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",167,667
+USA,2024,LA,Louisiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",167,10
+USA,2024,MA,Massachusetts,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",171,1151
+USA,2024,MA,Massachusetts,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",171,38
+USA,2024,MD,Maryland,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",169,727
+USA,2024,MD,Maryland,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",169,20
+USA,2024,ME,Maine,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",168,76
+USA,2024,ME,Maine,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",168,1
+USA,2024,MI,Michigan,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",172,1087
+USA,2024,MI,Michigan,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",172,21
+USA,2024,MN,Minnesota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",173,905
+USA,2024,MN,Minnesota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",173,29
+USA,2024,MO,Missouri,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",175,964
+USA,2024,MO,Missouri,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",175,45
+USA,2024,MS,Mississippi,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",174,197
+USA,2024,MS,Mississippi,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",174,5
+USA,2024,NC,North Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",182,1925
+USA,2024,NC,North Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",182,58
+USA,2024,ND,North Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",183,72
+USA,2024,ND,North Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",183,0
+USA,2024,NE,Nebraska,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",176,298
+USA,2024,NE,Nebraska,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",176,16
+USA,2024,NH,New Hampshire,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",178,80
+USA,2024,NH,New Hampshire,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",178,8
+USA,2024,NJ,New Jersey,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",179,1365
+USA,2024,NJ,New Jersey,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",179,21
+USA,2024,NM,New Mexico,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",180,128
+USA,2024,NM,New Mexico,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",180,5
+USA,2024,NV,Nevada,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",177,269
+USA,2024,NV,Nevada,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",177,0
+USA,2024,NY,New York,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",181,3211
+USA,2024,NY,New York,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",181,93
+USA,2024,OH,Ohio,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",184,1859
+USA,2024,OH,Ohio,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",184,64
+USA,2024,OK,Oklahoma,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",185,354
+USA,2024,OK,Oklahoma,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",185,10
+USA,2024,OR,Oregon,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",186,499
+USA,2024,OR,Oregon,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",186,17
+USA,2024,PA,Pennsylvania,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",187,2148
+USA,2024,PA,Pennsylvania,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",187,61
+USA,2024,PR,Puerto Rico,territory,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",188,179
+USA,2024,PR,Puerto Rico,territory,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",188,4
+USA,2024,RI,Rhode Island,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",189,120
+USA,2024,RI,Rhode Island,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",189,1
+USA,2024,SC,South Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",190,1117
+USA,2024,SC,South Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",190,11
+USA,2024,SD,South Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",191,162
+USA,2024,SD,South Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",191,0
+USA,2024,TN,Tennessee,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",192,1591
+USA,2024,TN,Tennessee,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",192,33
+USA,2024,TX,Texas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",193,5093
+USA,2024,TX,Texas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",193,101
+USA,2024,USA,All Center States,national,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",150,48412
+USA,2024,USA,All Center States,national,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",150,1230
+USA,2024,UT,Utah,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",194,632
+USA,2024,UT,Utah,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",194,16
+USA,2024,VA,Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",196,1729
+USA,2024,VA,Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",196,19
+USA,2024,VT,Vermont,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",195,32
+USA,2024,VT,Vermont,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",195,0
+USA,2024,WA,Washington,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",197,706
+USA,2024,WA,Washington,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",197,22
+USA,2024,WI,Wisconsin,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",199,788
+USA,2024,WI,Wisconsin,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",199,21
+USA,2024,WV,West Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",198,183
+USA,2024,WV,West Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",198,0
+USA,2025,AL,Alabama,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",102,562
+USA,2025,AL,Alabama,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",102,24
+USA,2025,AR,Arkansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",104,288
+USA,2025,AR,Arkansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",104,4
+USA,2025,AZ,Arizona,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",103,1433
+USA,2025,AZ,Arizona,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",103,32
+USA,2025,CA,California,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",105,5549
+USA,2025,CA,California,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",105,190
+USA,2025,CO,Colorado,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",106,816
+USA,2025,CO,Colorado,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",106,19
+USA,2025,CT,Connecticut,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",107,459
+USA,2025,CT,Connecticut,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",107,11
+USA,2025,DC,District of Columbia,district,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",109,796
+USA,2025,DC,District of Columbia,district,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",109,22
+USA,2025,DE,Delaware,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",108,76
+USA,2025,DE,Delaware,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",108,9
+USA,2025,FL,Florida,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",110,3673
+USA,2025,FL,Florida,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",110,60
+USA,2025,GA,Georgia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",111,2177
+USA,2025,GA,Georgia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",111,33
+USA,2025,HI,Hawaii,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",112,185
+USA,2025,HI,Hawaii,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",112,0
+USA,2025,IA,Iowa,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",115,299
+USA,2025,IA,Iowa,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",115,2
+USA,2025,IL,Illinois,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",113,2491
+USA,2025,IL,Illinois,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",113,48
+USA,2025,IN,Indiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",114,565
+USA,2025,IN,Indiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",114,14
+USA,2025,KS,Kansas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",116,312
+USA,2025,KS,Kansas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",116,0
+USA,2025,KY,Kentucky,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",117,423
+USA,2025,KY,Kentucky,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",117,10
+USA,2025,LA,Louisiana,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",118,803
+USA,2025,LA,Louisiana,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",118,19
+USA,2025,MA,Massachusetts,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",121,1334
+USA,2025,MA,Massachusetts,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",121,29
+USA,2025,MD,Maryland,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",120,703
+USA,2025,MD,Maryland,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",120,14
+USA,2025,ME,Maine,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",119,76
+USA,2025,ME,Maine,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",119,4
+USA,2025,MI,Michigan,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",122,1168
+USA,2025,MI,Michigan,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",122,34
+USA,2025,MN,Minnesota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",123,1036
+USA,2025,MN,Minnesota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",123,25
+USA,2025,MO,Missouri,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",125,1006
+USA,2025,MO,Missouri,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",125,49
+USA,2025,MS,Mississippi,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",124,323
+USA,2025,MS,Mississippi,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",124,5
+USA,2025,NC,North Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",133,1846
+USA,2025,NC,North Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",133,41
+USA,2025,ND,North Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",134,74
+USA,2025,ND,North Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",134,0
+USA,2025,NE,Nebraska,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",126,282
+USA,2025,NE,Nebraska,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",126,10
+USA,2025,NH,New Hampshire,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",129,82
+USA,2025,NH,New Hampshire,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",129,0
+USA,2025,NJ,New Jersey,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",130,1502
+USA,2025,NJ,New Jersey,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",130,28
+USA,2025,NM,New Mexico,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",131,156
+USA,2025,NM,New Mexico,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",131,2
+USA,2025,NV,Nevada,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",127,254
+USA,2025,NV,Nevada,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",127,0
+USA,2025,NY,New York,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",132,3243
+USA,2025,NY,New York,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",132,97
+USA,2025,OH,Ohio,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",135,1845
+USA,2025,OH,Ohio,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",135,45
+USA,2025,OK,Oklahoma,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",136,348
+USA,2025,OK,Oklahoma,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",136,12
+USA,2025,OR,Oregon,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",137,639
+USA,2025,OR,Oregon,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",137,14
+USA,2025,PA,Pennsylvania,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",138,2021
+USA,2025,PA,Pennsylvania,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",138,50
+USA,2025,PR,Puerto Rico,territory,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",139,203
+USA,2025,PR,Puerto Rico,territory,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",139,2
+USA,2025,RI,Rhode Island,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",140,129
+USA,2025,RI,Rhode Island,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",140,3
+USA,2025,SC,South Carolina,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",141,1340
+USA,2025,SC,South Carolina,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",141,3
+USA,2025,SD,South Dakota,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",142,124
+USA,2025,SD,South Dakota,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",142,0
+USA,2025,TN,Tennessee,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",143,1631
+USA,2025,TN,Tennessee,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",143,27
+USA,2025,TX,Texas,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",144,5564
+USA,2025,TX,Texas,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",144,116
+USA,2025,USA,All Center States,national,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",101,51972
+USA,2025,USA,All Center States,national,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",101,1206
+USA,2025,UT,Utah,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",145,599
+USA,2025,UT,Utah,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",145,6
+USA,2025,VA,Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",146,1608
+USA,2025,VA,Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",146,34
+USA,2025,WA,Washington,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",147,797
+USA,2025,WA,Washington,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",147,34
+USA,2025,WI,Wisconsin,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",149,951
+USA,2025,WI,Wisconsin,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",149,25
+USA,2025,WV,West Virginia,state,transplant_center_location,adult,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",148,181
+USA,2025,WV,West Virginia,state,transplant_center_location,pediatric,kidney,registrations,reported,"Waitlist_Additions___Age_at_Listing_by_List_Year,_State_of_Center.csv",148,0

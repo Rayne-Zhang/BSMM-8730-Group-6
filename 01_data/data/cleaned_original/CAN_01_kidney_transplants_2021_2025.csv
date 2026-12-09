@@ -1,0 +1,641 @@
+country_code,reporting_year,geography_code,geography_level,geography_basis,age_classification,transplant_type,donor_type,donor_subtype,source_donor_subtype,transplant_count,value_status,source_file,source_table,source_row
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,6,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,5
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,162,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,5
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,5
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,5
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,6
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,96,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,6
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,6
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,6
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,7
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,29,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,7
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,7
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,7
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,8
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,44,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,8
+CAN,2021,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,8
+CAN,2021,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,8
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,7,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,10
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,113,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,10
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,10
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,10
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,11
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,18,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,11
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,11
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,11
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,6,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,12
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,20,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,12
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,12
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,12
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,3,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,13
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,45,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,13
+CAN,2021,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,13
+CAN,2021,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,13
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,15
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,7,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,15
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,15
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,15
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,16
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,16,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,16
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,16
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,16
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,17
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,2,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,17
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,17
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,17
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,18
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,2,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,18
+CAN,2021,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,18
+CAN,2021,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,18
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,20
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,12,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,20
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,20
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,20
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,21
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,21
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,21
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,21
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,3,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,22
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,5,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,22
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,22
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,22
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,23
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,7,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,23
+CAN,2021,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,23
+CAN,2021,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,23
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,17,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,25
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,240,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,25
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,25
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,4,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,25
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,26
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,142,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,26
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,26
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,2,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,26
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,9,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,27
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,121,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,27
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,27
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,27
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,6,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,28
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,105,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,28
+CAN,2021,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,28
+CAN,2021,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,28
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,6,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,30
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,140,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,30
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,30
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,30
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,31
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,68,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,31
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,31
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,31
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,4,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,32
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,18,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,32
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,32
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,32
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,33
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,49,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,33
+CAN,2021,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,33
+CAN,2021,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,33
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,3,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,35
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,31,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,35
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,35
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,35
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,1,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,36
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,22,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,36
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,36
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,36
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,37
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,11,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,37
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,37
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,37
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,38
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,10,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,38
+CAN,2021,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,38
+CAN,2021,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,38
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,39,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,40
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,705,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,40
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,40
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,4,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,40
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,2,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,41
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,363,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,41
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,41
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,4,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,41
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,23,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,42
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_single,Living,LR,LR,206,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,42
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,42
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,42
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,11,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,43
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,262,reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,43
+CAN,2021,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,43
+CAN,2021,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 1A,43
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,5,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,5
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,142,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,5
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,5
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,5
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,6
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,60,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,6
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,6
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,6
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,1,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,7
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,27,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,7
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,7
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,7
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,8
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,46,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,8
+CAN,2022,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,8
+CAN,2022,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,8
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,8,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,10
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,148,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,10
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,10
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,10
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,11
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,29,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,11
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,11
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,11
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,4,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,12
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,29,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,12
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,12
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,12
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,13
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,34,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,13
+CAN,2022,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,13
+CAN,2022,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,13
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,15
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,17,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,15
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,15
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,15
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,16
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,14,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,16
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,16
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,16
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,17
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,6,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,17
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,17
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,17
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,18
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,18
+CAN,2022,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,18
+CAN,2022,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,18
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,20
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,17,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,20
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,20
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,20
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,21
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,19,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,21
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,21
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,21
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,22
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,11,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,22
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,22
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,22
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,23
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,16,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,23
+CAN,2022,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,23
+CAN,2022,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,23
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,16,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,25
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,271,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,25
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,25
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,25
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,26
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,180,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,26
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,26
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,26
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,8,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,27
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,122,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,27
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,27
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,27
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,3,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,28
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,91,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,28
+CAN,2022,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,28
+CAN,2022,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,28
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,8,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,30
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,162,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,30
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,30
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,3,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,30
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,31
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,88,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,31
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,31
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,31
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,32
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,29,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,32
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,32
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,32
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,3,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,33
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,34,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,33
+CAN,2022,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,33
+CAN,2022,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,33
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,35
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,42,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,35
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,35
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,35
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,36
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,16,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,36
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,36
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,36
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,37
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,37
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,37
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,37
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,38
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,13,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,38
+CAN,2022,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,38
+CAN,2022,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,38
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,40,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,40
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,799,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,40
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,40
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,6,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,40
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCD,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,41
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCD,406,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,41
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCD,0,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,41
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCD,2,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,41
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,17,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,42
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_single,Living,LR,LR,226,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,42
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,42
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,42
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,8,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,43
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,234,reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,43
+CAN,2022,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,43
+CAN,2022,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 1A,43
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,7,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,5
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,162,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,5
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,5
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,5
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,2,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,6
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,92,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,6
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,6
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,6
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,2,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,7
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,36,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,7
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,7
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,7
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,2,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,8
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,37,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,8
+CAN,2023,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,8
+CAN,2023,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,8
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,5,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,10
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,122,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,10
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,10
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,10
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,11
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,32,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,11
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,11
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,11
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,5,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,12
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,30,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,12
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,12
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,12
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,4,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,13
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,32,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,13
+CAN,2023,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,13
+CAN,2023,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,13
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,15
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,24,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,15
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,15
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,15
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,16
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,16,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,16
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,16
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,16
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,17
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,7,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,17
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,17
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,17
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,18
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,18
+CAN,2023,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,18
+CAN,2023,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,18
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,3,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,20
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,36,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,20
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,20
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,20
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,21
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,22,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,21
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,21
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,21
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,22
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,8,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,22
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,22
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,22
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,23
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,12,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,23
+CAN,2023,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,23
+CAN,2023,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,23
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,19,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,25
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,324,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,25
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,25
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,7,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,25
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,26
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,220,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,26
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,26
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,26
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,5,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,27
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,122,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,27
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,27
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,27
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,4,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,28
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,95,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,28
+CAN,2023,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,28
+CAN,2023,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,28
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,6,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,30
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,212,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,30
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,30
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,30
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,3,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,31
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,94,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,31
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,31
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,31
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,32
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,36,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,32
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,32
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,32
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,33
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,45,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,33
+CAN,2023,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,33
+CAN,2023,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,33
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,2,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,35
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,59,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,35
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,35
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,35
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,36
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,26,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,36
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,36
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,36
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,37
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,10,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,37
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,37
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,37
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,38
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,17,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,38
+CAN,2023,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,38
+CAN,2023,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,38
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,NDD,42,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,40
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DNC,NDD,939,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,40
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,NDD,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,40
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,NDD,9,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,40
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,8,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,41
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,502,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,41
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,41
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,41
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,14,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,42
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_single,Living,LR,LR,249,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,42
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,42
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,42
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,10,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,43
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,238,reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,43
+CAN,2023,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,43
+CAN,2023,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 1A,43
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,2,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,3
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,132,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,3
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,3
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,3
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,4
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,80,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,4
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,4
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,4
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,5
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,31,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,5
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,5
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,5
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,2,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,6
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,55,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,6
+CAN,2024,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,6
+CAN,2024,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,6
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,2,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,8
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,125,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,8
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,8
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,2,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,8
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,9
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,28,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,9
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,9
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,9
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,4,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,10
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,18,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,10
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,10
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,10
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,3,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,11
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,42,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,11
+CAN,2024,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,11
+CAN,2024,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,11
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,13
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,15,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,13
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,13
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,13
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,14
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,8,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,14
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,14
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,14
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,15
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,5,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,15
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,15
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,15
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,16
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,16
+CAN,2024,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,16
+CAN,2024,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,16
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,18
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,28,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,18
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,18
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,18
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,19
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,23,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,19
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,19
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,19
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,20
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,10,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,20
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,20
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,20
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,21
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,10,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,21
+CAN,2024,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,21
+CAN,2024,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,21
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,10,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,23
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,264,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,23
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,23
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,23
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,24
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,216,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,24
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,24
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,5,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,24
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,5,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,25
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,113,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,25
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,25
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,25
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,3,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,26
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,91,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,26
+CAN,2024,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,26
+CAN,2024,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,26
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,8,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,28
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,169,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,28
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,28
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,4,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,28
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,29
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,120,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,29
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,29
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,29
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,30
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,25,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,30
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,30
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,30
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,31
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,52,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,31
+CAN,2024,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,31
+CAN,2024,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,31
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,3,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,33
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,83,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,33
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,33
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,33
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,2,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,34
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,33,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,34
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,34
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,34
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,35
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,12,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,35
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,35
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,35
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,1,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,36
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,7,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,36
+CAN,2024,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,36
+CAN,2024,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,36
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,25,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,38
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,816,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,38
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,38
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,8,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,38
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,6,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,39
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,508,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,39
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,39
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,7,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,39
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,11,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,40
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_single,Living,LR,LR,214,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,40
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,40
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,40
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,9,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,41
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,257,reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,41
+CAN,2024,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,41
+CAN,2024,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 1A,41
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,7,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,3
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,183,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,3
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,3
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,3
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,4
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,72,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,4
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,4
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,4
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,2,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,5
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,35,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,5
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,5
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,5
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,6
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,47,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,6
+CAN,2025,BC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,6
+CAN,2025,BC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,6
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,7,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,8
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,100,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,8
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,8
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,8
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,9
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,38,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,9
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,9
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,9
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,2,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,10
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,24,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,10
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,10
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,10
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,11
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,39,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,11
+CAN,2025,AB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,11
+CAN,2025,AB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,11
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,13
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,17,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,13
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,13
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,13
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,14
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,5,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,14
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,14
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,14
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,15
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,7,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,15
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,15
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,15
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,16
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,16
+CAN,2025,SK,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,16
+CAN,2025,SK,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,16
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,18
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,21,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,18
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,18
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,18
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,19
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,24,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,19
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,19
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,19
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,20
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,5,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,20
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,20
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,20
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,21
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,15,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,21
+CAN,2025,MB,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,21
+CAN,2025,MB,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,21
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,20,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,23
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,246,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,23
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,23
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,3,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,23
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,24
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,261,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,24
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,24
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,24
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,3,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,25
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,135,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,25
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,25
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,25
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,3,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,26
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,101,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,26
+CAN,2025,ON,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,26
+CAN,2025,ON,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,26
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,3,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,28
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,156,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,28
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,28
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,2,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,28
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,29
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,107,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,29
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,29
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,29
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,30
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,19,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,30
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,30
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,30
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,31
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,42,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,31
+CAN,2025,QC,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,31
+CAN,2025,QC,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,31
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,33
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,61,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,33
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,33
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,33
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,34
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,28,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,34
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,34
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,34
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,35
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_single,Living,LR,LR,15,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,35
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,35
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,35
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,36
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,7,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,36
+CAN,2025,NS,province,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,36
+CAN,2025,NS,province,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,36
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DNC,DNC,37,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,38
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DNC,DNC,784,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,38
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DNC,DNC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,38
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DNC,DNC,7,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,38
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_single,Deceased,DCC,DCC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,39
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_single,Deceased,DCC,DCC,535,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,39
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Deceased,DCC,DCC,0,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,39
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Deceased,DCC,DCC,1,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,39
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LR,LR,7,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,40
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_single,Living,LR,LR,240,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,40
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,40
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LR,LR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,40
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_single,Living,LUR,LUR,5,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,41
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_single,Living,LUR,LUR,251,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,41
+CAN,2025,CAN,national,province_of_treatment,Pediatric,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,41
+CAN,2025,CAN,national,province_of_treatment,Adult,kidney_en_bloc,Living,LUR,LUR,,not_applicable,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 1A,41

@@ -1,0 +1,14 @@
+﻿check,expected,actual,status
+AB_source_rows,3,3,pass
+BC_source_rows,4,4,pass
+MB_source_rows,2,2,pass
+NS_source_rows,2,2,pass
+ON_source_rows,9,9,pass
+QC_source_rows,11,11,pass
+SK_source_rows,1,1,pass
+total_entries,32,32,pass
+coded_facilities,30,30,pass
+administrative_contacts,2,2,pass
+unique_facility_codes,30,30,pass
+unique_entry_ids,32,32,pass
+coded_facilities_with_name,30,30,pass

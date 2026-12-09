@@ -1,0 +1,341 @@
+reporting_year,scope,check,expected,actual,passed
+2026,All Center States,age_sum,43976,43976,True
+2026,Alabama,age_sum,469,469,True
+2026,Arizona,age_sum,1194,1194,True
+2026,Arkansas,age_sum,317,317,True
+2026,California,age_sum,4589,4589,True
+2026,Colorado,age_sum,582,582,True
+2026,Connecticut,age_sum,351,351,True
+2026,Delaware,age_sum,72,72,True
+2026,District of Columbia,age_sum,617,617,True
+2026,Florida,age_sum,3084,3084,True
+2026,Georgia,age_sum,1835,1835,True
+2026,Hawaii,age_sum,149,149,True
+2026,Illinois,age_sum,1966,1966,True
+2026,Indiana,age_sum,460,460,True
+2026,Iowa,age_sum,225,225,True
+2026,Kansas,age_sum,193,193,True
+2026,Kentucky,age_sum,347,347,True
+2026,Louisiana,age_sum,697,697,True
+2026,Maine,age_sum,25,25,True
+2026,Maryland,age_sum,630,630,True
+2026,Massachusetts,age_sum,1062,1062,True
+2026,Michigan,age_sum,817,817,True
+2026,Minnesota,age_sum,883,883,True
+2026,Mississippi,age_sum,215,215,True
+2026,Missouri,age_sum,893,893,True
+2026,Nebraska,age_sum,230,230,True
+2026,Nevada,age_sum,223,223,True
+2026,New Hampshire,age_sum,32,32,True
+2026,New Jersey,age_sum,1292,1292,True
+2026,New Mexico,age_sum,142,142,True
+2026,New York,age_sum,2734,2734,True
+2026,North Carolina,age_sum,1548,1548,True
+2026,North Dakota,age_sum,102,102,True
+2026,Ohio,age_sum,1448,1448,True
+2026,Oklahoma,age_sum,296,296,True
+2026,Oregon,age_sum,558,558,True
+2026,Pennsylvania,age_sum,1920,1920,True
+2026,Puerto Rico,age_sum,118,118,True
+2026,Rhode Island,age_sum,78,78,True
+2026,South Carolina,age_sum,1700,1700,True
+2026,South Dakota,age_sum,114,114,True
+2026,Tennessee,age_sum,1554,1554,True
+2026,Texas,age_sum,4732,4732,True
+2026,Utah,age_sum,483,483,True
+2026,Virginia,age_sum,1440,1440,True
+2026,Washington,age_sum,636,636,True
+2026,West Virginia,age_sum,157,157,True
+2026,Wisconsin,age_sum,767,767,True
+2025,All Center States,age_sum,53178,53178,True
+2025,Alabama,age_sum,586,586,True
+2025,Arizona,age_sum,1465,1465,True
+2025,Arkansas,age_sum,292,292,True
+2025,California,age_sum,5739,5739,True
+2025,Colorado,age_sum,835,835,True
+2025,Connecticut,age_sum,470,470,True
+2025,Delaware,age_sum,85,85,True
+2025,District of Columbia,age_sum,818,818,True
+2025,Florida,age_sum,3733,3733,True
+2025,Georgia,age_sum,2210,2210,True
+2025,Hawaii,age_sum,185,185,True
+2025,Illinois,age_sum,2539,2539,True
+2025,Indiana,age_sum,579,579,True
+2025,Iowa,age_sum,301,301,True
+2025,Kansas,age_sum,312,312,True
+2025,Kentucky,age_sum,433,433,True
+2025,Louisiana,age_sum,822,822,True
+2025,Maine,age_sum,80,80,True
+2025,Maryland,age_sum,717,717,True
+2025,Massachusetts,age_sum,1363,1363,True
+2025,Michigan,age_sum,1202,1202,True
+2025,Minnesota,age_sum,1061,1061,True
+2025,Mississippi,age_sum,328,328,True
+2025,Missouri,age_sum,1055,1055,True
+2025,Nebraska,age_sum,292,292,True
+2025,Nevada,age_sum,254,254,True
+2025,New Hampshire,age_sum,82,82,True
+2025,New Jersey,age_sum,1530,1530,True
+2025,New Mexico,age_sum,158,158,True
+2025,New York,age_sum,3340,3340,True
+2025,North Carolina,age_sum,1887,1887,True
+2025,North Dakota,age_sum,74,74,True
+2025,Ohio,age_sum,1890,1890,True
+2025,Oklahoma,age_sum,360,360,True
+2025,Oregon,age_sum,653,653,True
+2025,Pennsylvania,age_sum,2071,2071,True
+2025,Puerto Rico,age_sum,205,205,True
+2025,Rhode Island,age_sum,132,132,True
+2025,South Carolina,age_sum,1343,1343,True
+2025,South Dakota,age_sum,124,124,True
+2025,Tennessee,age_sum,1658,1658,True
+2025,Texas,age_sum,5680,5680,True
+2025,Utah,age_sum,605,605,True
+2025,Virginia,age_sum,1642,1642,True
+2025,Washington,age_sum,831,831,True
+2025,West Virginia,age_sum,181,181,True
+2025,Wisconsin,age_sum,976,976,True
+2024,All Center States,age_sum,49642,49642,True
+2024,Alabama,age_sum,528,528,True
+2024,Arizona,age_sum,1330,1330,True
+2024,Arkansas,age_sum,296,296,True
+2024,California,age_sum,5674,5674,True
+2024,Colorado,age_sum,714,714,True
+2024,Connecticut,age_sum,375,375,True
+2024,Delaware,age_sum,64,64,True
+2024,District of Columbia,age_sum,590,590,True
+2024,Florida,age_sum,3317,3317,True
+2024,Georgia,age_sum,1802,1802,True
+2024,Hawaii,age_sum,70,70,True
+2024,Illinois,age_sum,2221,2221,True
+2024,Indiana,age_sum,578,578,True
+2024,Iowa,age_sum,323,323,True
+2024,Kansas,age_sum,263,263,True
+2024,Kentucky,age_sum,433,433,True
+2024,Louisiana,age_sum,677,677,True
+2024,Maine,age_sum,77,77,True
+2024,Maryland,age_sum,747,747,True
+2024,Massachusetts,age_sum,1189,1189,True
+2024,Michigan,age_sum,1108,1108,True
+2024,Minnesota,age_sum,934,934,True
+2024,Mississippi,age_sum,202,202,True
+2024,Missouri,age_sum,1009,1009,True
+2024,Nebraska,age_sum,314,314,True
+2024,Nevada,age_sum,269,269,True
+2024,New Hampshire,age_sum,88,88,True
+2024,New Jersey,age_sum,1386,1386,True
+2024,New Mexico,age_sum,133,133,True
+2024,New York,age_sum,3304,3304,True
+2024,North Carolina,age_sum,1983,1983,True
+2024,North Dakota,age_sum,72,72,True
+2024,Ohio,age_sum,1923,1923,True
+2024,Oklahoma,age_sum,364,364,True
+2024,Oregon,age_sum,516,516,True
+2024,Pennsylvania,age_sum,2209,2209,True
+2024,Puerto Rico,age_sum,183,183,True
+2024,Rhode Island,age_sum,121,121,True
+2024,South Carolina,age_sum,1128,1128,True
+2024,South Dakota,age_sum,162,162,True
+2024,Tennessee,age_sum,1624,1624,True
+2024,Texas,age_sum,5194,5194,True
+2024,Utah,age_sum,648,648,True
+2024,Vermont,age_sum,32,32,True
+2024,Virginia,age_sum,1748,1748,True
+2024,Washington,age_sum,728,728,True
+2024,West Virginia,age_sum,183,183,True
+2024,Wisconsin,age_sum,809,809,True
+2023,All Center States,age_sum,47003,47003,True
+2023,Alabama,age_sum,566,566,True
+2023,Arizona,age_sum,1167,1167,True
+2023,Arkansas,age_sum,205,205,True
+2023,California,age_sum,5605,5605,True
+2023,Colorado,age_sum,684,684,True
+2023,Connecticut,age_sum,423,423,True
+2023,Delaware,age_sum,64,64,True
+2023,District of Columbia,age_sum,542,542,True
+2023,Florida,age_sum,3318,3318,True
+2023,Georgia,age_sum,1273,1273,True
+2023,Hawaii,age_sum,89,89,True
+2023,Illinois,age_sum,2173,2173,True
+2023,Indiana,age_sum,604,604,True
+2023,Iowa,age_sum,349,349,True
+2023,Kansas,age_sum,238,238,True
+2023,Kentucky,age_sum,451,451,True
+2023,Louisiana,age_sum,823,823,True
+2023,Maine,age_sum,88,88,True
+2023,Maryland,age_sum,662,662,True
+2023,Massachusetts,age_sum,1184,1184,True
+2023,Michigan,age_sum,1149,1149,True
+2023,Minnesota,age_sum,881,881,True
+2023,Mississippi,age_sum,236,236,True
+2023,Missouri,age_sum,1018,1018,True
+2023,Nebraska,age_sum,283,283,True
+2023,Nevada,age_sum,281,281,True
+2023,New Hampshire,age_sum,93,93,True
+2023,New Jersey,age_sum,1264,1264,True
+2023,New Mexico,age_sum,151,151,True
+2023,New York,age_sum,3255,3255,True
+2023,North Carolina,age_sum,1709,1709,True
+2023,North Dakota,age_sum,70,70,True
+2023,Ohio,age_sum,1590,1590,True
+2023,Oklahoma,age_sum,325,325,True
+2023,Oregon,age_sum,420,420,True
+2023,Pennsylvania,age_sum,2408,2408,True
+2023,Puerto Rico,age_sum,196,196,True
+2023,Rhode Island,age_sum,104,104,True
+2023,South Carolina,age_sum,973,973,True
+2023,South Dakota,age_sum,170,170,True
+2023,Tennessee,age_sum,1463,1463,True
+2023,Texas,age_sum,5000,5000,True
+2023,Utah,age_sum,478,478,True
+2023,Vermont,age_sum,26,26,True
+2023,Virginia,age_sum,1460,1460,True
+2023,Washington,age_sum,610,610,True
+2023,West Virginia,age_sum,156,156,True
+2023,Wisconsin,age_sum,726,726,True
+2022,All Center States,age_sum,44499,44499,True
+2022,Alabama,age_sum,594,594,True
+2022,Arizona,age_sum,1010,1010,True
+2022,Arkansas,age_sum,226,226,True
+2022,California,age_sum,5376,5376,True
+2022,Colorado,age_sum,616,616,True
+2022,Connecticut,age_sum,434,434,True
+2022,Delaware,age_sum,58,58,True
+2022,District of Columbia,age_sum,572,572,True
+2022,Florida,age_sum,3088,3088,True
+2022,Georgia,age_sum,1162,1162,True
+2022,Hawaii,age_sum,71,71,True
+2022,Illinois,age_sum,1832,1832,True
+2022,Indiana,age_sum,551,551,True
+2022,Iowa,age_sum,368,368,True
+2022,Kansas,age_sum,244,244,True
+2022,Kentucky,age_sum,416,416,True
+2022,Louisiana,age_sum,732,732,True
+2022,Maine,age_sum,93,93,True
+2022,Maryland,age_sum,674,674,True
+2022,Massachusetts,age_sum,1185,1185,True
+2022,Michigan,age_sum,1071,1071,True
+2022,Minnesota,age_sum,896,896,True
+2022,Mississippi,age_sum,103,103,True
+2022,Missouri,age_sum,882,882,True
+2022,Nebraska,age_sum,228,228,True
+2022,Nevada,age_sum,253,253,True
+2022,New Hampshire,age_sum,63,63,True
+2022,New Jersey,age_sum,1178,1178,True
+2022,New Mexico,age_sum,135,135,True
+2022,New York,age_sum,3201,3201,True
+2022,North Carolina,age_sum,1711,1711,True
+2022,North Dakota,age_sum,60,60,True
+2022,Ohio,age_sum,1507,1507,True
+2022,Oklahoma,age_sum,324,324,True
+2022,Oregon,age_sum,402,402,True
+2022,Pennsylvania,age_sum,2235,2235,True
+2022,Puerto Rico,age_sum,130,130,True
+2022,Rhode Island,age_sum,70,70,True
+2022,South Carolina,age_sum,998,998,True
+2022,South Dakota,age_sum,137,137,True
+2022,Tennessee,age_sum,1455,1455,True
+2022,Texas,age_sum,4878,4878,True
+2022,Utah,age_sum,526,526,True
+2022,Vermont,age_sum,25,25,True
+2022,Virginia,age_sum,1246,1246,True
+2022,Washington,age_sum,620,620,True
+2022,West Virginia,age_sum,173,173,True
+2022,Wisconsin,age_sum,690,690,True
+2021,All Center States,age_sum,42124,42124,True
+2021,Alabama,age_sum,463,463,True
+2021,Arizona,age_sum,930,930,True
+2021,Arkansas,age_sum,209,209,True
+2021,California,age_sum,4817,4817,True
+2021,Colorado,age_sum,602,602,True
+2021,Connecticut,age_sum,415,415,True
+2021,Delaware,age_sum,26,26,True
+2021,District of Columbia,age_sum,576,576,True
+2021,Florida,age_sum,2312,2312,True
+2021,Georgia,age_sum,1352,1352,True
+2021,Hawaii,age_sum,103,103,True
+2021,Illinois,age_sum,1908,1908,True
+2021,Indiana,age_sum,610,610,True
+2021,Iowa,age_sum,351,351,True
+2021,Kansas,age_sum,250,250,True
+2021,Kentucky,age_sum,421,421,True
+2021,Louisiana,age_sum,659,659,True
+2021,Maine,age_sum,136,136,True
+2021,Maryland,age_sum,635,635,True
+2021,Massachusetts,age_sum,1323,1323,True
+2021,Michigan,age_sum,961,961,True
+2021,Minnesota,age_sum,971,971,True
+2021,Mississippi,age_sum,287,287,True
+2021,Missouri,age_sum,899,899,True
+2021,Nebraska,age_sum,216,216,True
+2021,Nevada,age_sum,159,159,True
+2021,New Hampshire,age_sum,59,59,True
+2021,New Jersey,age_sum,1021,1021,True
+2021,New Mexico,age_sum,155,155,True
+2021,New York,age_sum,2897,2897,True
+2021,North Carolina,age_sum,1412,1412,True
+2021,North Dakota,age_sum,60,60,True
+2021,Ohio,age_sum,1598,1598,True
+2021,Oklahoma,age_sum,298,298,True
+2021,Oregon,age_sum,435,435,True
+2021,Pennsylvania,age_sum,2331,2331,True
+2021,Puerto Rico,age_sum,106,106,True
+2021,Rhode Island,age_sum,104,104,True
+2021,South Carolina,age_sum,819,819,True
+2021,South Dakota,age_sum,125,125,True
+2021,Tennessee,age_sum,1250,1250,True
+2021,Texas,age_sum,4741,4741,True
+2021,Utah,age_sum,463,463,True
+2021,Vermont,age_sum,26,26,True
+2021,Virginia,age_sum,1206,1206,True
+2021,Washington,age_sum,648,648,True
+2021,West Virginia,age_sum,143,143,True
+2021,Wisconsin,age_sum,636,636,True
+2021,1-5 Years,geography_sum,234,234,True
+2021,11-17 Years,geography_sum,688,688,True
+2021,18-34 Years,geography_sum,4478,4478,True
+2021,35-49 Years,geography_sum,10758,10758,True
+2021,50-64 Years,geography_sum,17070,17070,True
+2021,6-10 Years,geography_sum,159,159,True
+2021,65 +,geography_sum,8731,8731,True
+2021,< 1 Year,geography_sum,6,6,True
+2022,1-5 Years,geography_sum,215,215,True
+2022,11-17 Years,geography_sum,702,702,True
+2022,18-34 Years,geography_sum,4646,4646,True
+2022,35-49 Years,geography_sum,10900,10900,True
+2022,50-64 Years,geography_sum,18090,18090,True
+2022,6-10 Years,geography_sum,174,174,True
+2022,65 +,geography_sum,9763,9763,True
+2022,< 1 Year,geography_sum,9,9,True
+2023,1-5 Years,geography_sum,253,253,True
+2023,11-17 Years,geography_sum,715,715,True
+2023,18-34 Years,geography_sum,4815,4815,True
+2023,35-49 Years,geography_sum,11303,11303,True
+2023,50-64 Years,geography_sum,19259,19259,True
+2023,6-10 Years,geography_sum,195,195,True
+2023,65 +,geography_sum,10450,10450,True
+2023,< 1 Year,geography_sum,13,13,True
+2024,1-5 Years,geography_sum,245,245,True
+2024,11-17 Years,geography_sum,777,777,True
+2024,18-34 Years,geography_sum,4717,4717,True
+2024,35-49 Years,geography_sum,12202,12202,True
+2024,50-64 Years,geography_sum,20081,20081,True
+2024,6-10 Years,geography_sum,201,201,True
+2024,65 +,geography_sum,11412,11412,True
+2024,< 1 Year,geography_sum,7,7,True
+2025,1-5 Years,geography_sum,232,232,True
+2025,11-17 Years,geography_sum,772,772,True
+2025,18-34 Years,geography_sum,5270,5270,True
+2025,35-49 Years,geography_sum,13060,13060,True
+2025,50-64 Years,geography_sum,21426,21426,True
+2025,6-10 Years,geography_sum,186,186,True
+2025,65 +,geography_sum,12216,12216,True
+2025,< 1 Year,geography_sum,16,16,True
+2026,1-5 Years,geography_sum,207,207,True
+2026,11-17 Years,geography_sum,571,571,True
+2026,18-34 Years,geography_sum,4195,4195,True
+2026,35-49 Years,geography_sum,10999,10999,True
+2026,50-64 Years,geography_sum,17326,17326,True
+2026,6-10 Years,geography_sum,156,156,True
+2026,65 +,geography_sum,10514,10514,True
+2026,< 1 Year,geography_sum,8,8,True

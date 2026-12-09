@@ -1,0 +1,18 @@
+reporting_year,geography_code,donor_subtype,donor_count_older,donor_count_latest,source_file_older,source_cell_older,source_file_latest,source_cell_latest
+2021,NS,DNC,11,13,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,G17,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C15
+2021,NS,DCC,10,8,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,G18,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C16
+2021,CAN,DNC,502,504,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,G21,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C19
+2021,CAN,DCC,232,230,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,G22,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C20
+2021,NS,DNC,11,13,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,F17,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C15
+2021,NS,DCC,10,8,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,F18,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C16
+2021,CAN,DNC,502,504,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,F21,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C19
+2021,CAN,DCC,232,230,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,F22,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C20
+2023,BC,DNC,100,99,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,G5,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,E3
+2021,CAN,DNC,502,504,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,E19,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C19
+2023,CAN,DNC,638,637,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,G19,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,E19
+2021,CAN,DCC,232,230,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,E20,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C20
+2023,CAN,DCC,314,313,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,G20,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,E20
+2021,CAN,DNC,502,504,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,D17,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C19
+2024,CAN,DNC,573,575,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,G17,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,F19
+2021,CAN,DCC,232,230,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,D18,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,C20
+2023,CAN,DCC,314,313,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,F18,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,E20

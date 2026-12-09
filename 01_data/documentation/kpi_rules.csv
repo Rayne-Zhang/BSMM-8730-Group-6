@@ -1,0 +1,14 @@
+pillar,kpi,datasets,formula_specification,guardrail
+Demand,US net registration change,USA_05; USA_03,additions - removals,"Match year, geography, organ scope; not historical stock reconstruction"
+Demand,Inactive waitlist share,CAN_03; USA_02,inactive or on hold / all statuses * 100,Calculate separately; different dates and units
+Demand,Long waiting burden,USA_02,registrations in bands >= 1 year / all registrations * 100,Current snapshot only; use one age grain
+Supply,DCC share,CAN_01; USA_01,DCC transplants / deceased transplants * 100,Same organ scope and period; conditional cross-country
+Supply,Living donor share,CAN_01; USA_01,living donor transplants / all transplants * 100,Same organ scope and period
+Supply,Local retrieval utilization proxy,CAN_07,transplanted from locally retrieved / locally retrieved * 100,Not discard rate; same age and kidney type
+Outcomes,Dialysis duration gap,CAN_09,deceased median days - living median days,Use published medians at identical geography/year; no pooling
+Outcomes,Death share of reported Canadian exits,CAN_05,deaths / (deaths + withdrawals) * 100,Not mortality rate; excludes successful transplant exits
+Outcomes,US death or too sick share,USA_03,(death + too sick removals) / all removals * 100,"Registration exits, not mortality rate; verify reason mapping"
+Capacity,Transplants per million,CAN_01; CAN_12; USA_01; USA_06,annual transplants / population * 1000000,Treatment location not residence; exclude PR procedures for US national denominator; organ scope conditional; no age-specific rates.
+Capacity,Transplants per program,CAN_01; CAN_13,2024 transplants / 2024 program count,"Throughput proxy, not utilization or capacity"
+Capacity,Dialysis units per million,CAN_14; CAN_12,2024 units / 2024 population * 1000000,Align coverage and geography
+Capacity,Nephrologist density,CAN_11,physician_count / population_denominator * 100000,Use denominator once per geography/year; do not sum published rates

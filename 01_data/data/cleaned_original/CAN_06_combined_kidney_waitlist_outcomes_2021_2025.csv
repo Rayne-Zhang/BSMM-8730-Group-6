@@ -1,0 +1,321 @@
+country_code,reporting_year,geography_code,geography_level,geography_basis,age_classification,transplant_type,organ_combination,outcome_type,patient_count,value_status,source_file,source_table,source_row,source_cell
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,27,E27
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,26,E26
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,27,G27
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,2,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,26,G26
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,27,H27
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,26,H26
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,27,F27
+CAN,2021,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,16,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,26,F26
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,9,E9
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,8,E8
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,9,G9
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,8,G8
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,9,H9
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,8,H8
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,9,F9
+CAN,2021,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,8,F8
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,6,E6
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,5,E5
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,6,G6
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,5,G5
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,6,H6
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,5,H5
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,6,F6
+CAN,2021,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,5,F5
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,15,E15
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,14,E14
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,15,G15
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,14,G14
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,15,H15
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,14,H14
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,15,F15
+CAN,2021,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,14,F14
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,24,E24
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,23,E23
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,24,G24
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,23,G23
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,24,H24
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,23,H23
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,24,F24
+CAN,2021,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,23,F23
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,18,E18
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,17,E17
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,18,G18
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,2,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,17,G17
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,18,H18
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,17,H17
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,18,F18
+CAN,2021,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,13,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,17,F17
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,21,E21
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,20,E20
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,21,G21
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,20,G20
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,21,H21
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,20,H20
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,21,F21
+CAN,2021,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,20,F20
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,12,E12
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,11,E11
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,12,G12
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,11,G11
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,12,H12
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,11,H11
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,12,F12
+CAN,2021,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2D,11,F11
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,27,E27
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,26,E26
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,3,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,27,G27
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,26,G26
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,27,H27
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,26,H26
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,27,F27
+CAN,2022,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,11,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,26,F26
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,9,E9
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,8,E8
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,9,G9
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,8,G8
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,9,H9
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,8,H8
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,9,F9
+CAN,2022,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,8,F8
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,6,E6
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,5,E5
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,6,G6
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,5,G5
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,6,H6
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,5,H5
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,6,F6
+CAN,2022,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,5,F5
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,15,E15
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,14,E14
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,15,G15
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,14,G14
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,15,H15
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,14,H14
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,15,F15
+CAN,2022,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,14,F14
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,24,E24
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,23,E23
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,24,G24
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,23,G23
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,24,H24
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,23,H23
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,24,F24
+CAN,2022,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,23,F23
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,18,E18
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,17,E17
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,2,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,18,G18
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,17,G17
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,18,H18
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,17,H17
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,18,F18
+CAN,2022,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,9,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,17,F17
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,21,E21
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,20,E20
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,21,G21
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,20,G20
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,21,H21
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,20,H20
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,21,F21
+CAN,2022,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,20,F20
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,12,E12
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,11,E11
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,12,G12
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,11,G11
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,12,H12
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,11,H11
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,12,F12
+CAN,2022,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2D,11,F11
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,27,E27
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,26,E26
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,4,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,27,G27
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,3,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,26,G26
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,27,H27
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,26,H26
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,27,F27
+CAN,2023,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,5,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,26,F26
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,9,E9
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,8,E8
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,9,G9
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,8,G8
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,9,H9
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,8,H8
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,9,F9
+CAN,2023,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,8,F8
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,6,E6
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,5,E5
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,6,G6
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,5,G5
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,6,H6
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,5,H5
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,6,F6
+CAN,2023,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,5,F5
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,15,E15
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,14,E14
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,15,G15
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,14,G14
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,15,H15
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,14,H14
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,15,F15
+CAN,2023,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,14,F14
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,24,E24
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,23,E23
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,24,G24
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,23,G23
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,24,H24
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,23,H23
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,24,F24
+CAN,2023,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,2,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,23,F23
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,18,E18
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,17,E17
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,3,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,18,G18
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,3,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,17,G17
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,18,H18
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,17,H17
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,18,F18
+CAN,2023,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,2,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,17,F17
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,21,E21
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,20,E20
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,1,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,21,G21
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,20,G20
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,21,H21
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,20,H20
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,21,F21
+CAN,2023,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,20,F20
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,12,E12
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,11,E11
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,12,G12
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,11,G11
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,12,H12
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,11,H11
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,12,F12
+CAN,2023,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2D,11,F11
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,25,E25
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,24,E24
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,25,G25
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,4,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,24,G24
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,25,H25
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,24,H24
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,25,F25
+CAN,2024,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,5,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,24,F24
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,7,E7
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,6,E6
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,7,G7
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,6,G6
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,7,H7
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,6,H6
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,7,F7
+CAN,2024,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,6,F6
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,4,E4
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,3,E3
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,4,G4
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,3,G3
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,4,H4
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,3,H3
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,4,F4
+CAN,2024,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,2,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,3,F3
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,13,E13
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,12,E12
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,13,G13
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,12,G12
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,13,H13
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,12,H12
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,13,F13
+CAN,2024,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,12,F12
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,22,E22
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,21,E21
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,22,G22
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,21,G21
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,22,H22
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,21,H21
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,22,F22
+CAN,2024,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,21,F21
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,16,E16
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,15,E15
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,16,G16
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,3,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,15,G15
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,16,H16
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,15,H15
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,16,F16
+CAN,2024,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,2,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,15,F15
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,19,E19
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,18,E18
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,19,G19
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,18,G18
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,19,H19
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,18,H18
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,19,F19
+CAN,2024,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,18,F18
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,10,E10
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,9,E9
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,10,G10
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,9,G9
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,10,H10
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,9,H9
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,10,F10
+CAN,2024,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2D,9,F9
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,25,E25
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,24,E24
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,25,G25
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,1,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,24,G24
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,25,H25
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,24,H24
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,3,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,25,F25
+CAN,2025,CAN,National,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,3,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,24,F24
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,7,E7
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,6,E6
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,7,G7
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,6,G6
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,7,H7
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,6,H6
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,7,F7
+CAN,2025,AB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,6,F6
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,4,E4
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,3,E3
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,4,G4
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,3,G3
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,4,H4
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,3,H3
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,4,F4
+CAN,2025,BC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,3,F3
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,13,E13
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,12,E12
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,13,G13
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,12,G12
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,13,H13
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,12,H12
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,13,F13
+CAN,2025,MB,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,12,F12
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,22,E22
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,21,E21
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,22,G22
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,21,G21
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,22,H22
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,21,H21
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,22,F22
+CAN,2025,NS,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,21,F21
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,16,E16
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,15,E15
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,16,G16
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,1,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,15,G15
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,16,H16
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,15,H15
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,3,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,16,F16
+CAN,2025,ON,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,3,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,15,F15
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,19,E19
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,18,E18
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,19,G19
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,18,G18
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,19,H19
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,18,H18
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,19,F19
+CAN,2025,QC,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,18,F18
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,10,E10
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_heart,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,9,E9
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,10,G10
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_liver,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,9,G9
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,10,H10
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_lung,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,9,H9
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,10,F10
+CAN,2025,SK,Province,Province of treatment,not_reported,kidney_combined_organ,kidney_pancreas,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2D,9,F9
