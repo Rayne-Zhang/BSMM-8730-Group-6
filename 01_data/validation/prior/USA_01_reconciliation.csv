@@ -1,0 +1,252 @@
+year,geography,check,passed
+2021,Alabama,age subtotal,True
+2021,All Center States,age subtotal,True
+2021,Arizona,age subtotal,True
+2021,Arkansas,age subtotal,True
+2021,California,age subtotal,True
+2021,Colorado,age subtotal,True
+2021,Connecticut,age subtotal,True
+2021,Delaware,age subtotal,True
+2021,District of Columbia,age subtotal,True
+2021,Florida,age subtotal,True
+2021,Georgia,age subtotal,True
+2021,Hawaii,age subtotal,True
+2021,Illinois,age subtotal,True
+2021,Indiana,age subtotal,True
+2021,Iowa,age subtotal,True
+2021,Kansas,age subtotal,True
+2021,Kentucky,age subtotal,True
+2021,Louisiana,age subtotal,True
+2021,Maine,age subtotal,True
+2021,Maryland,age subtotal,True
+2021,Massachusetts,age subtotal,True
+2021,Michigan,age subtotal,True
+2021,Minnesota,age subtotal,True
+2021,Mississippi,age subtotal,True
+2021,Missouri,age subtotal,True
+2021,Nebraska,age subtotal,True
+2021,Nevada,age subtotal,True
+2021,New Hampshire,age subtotal,True
+2021,New Jersey,age subtotal,True
+2021,New Mexico,age subtotal,True
+2021,New York,age subtotal,True
+2021,North Carolina,age subtotal,True
+2021,North Dakota,age subtotal,True
+2021,Ohio,age subtotal,True
+2021,Oklahoma,age subtotal,True
+2021,Oregon,age subtotal,True
+2021,Pennsylvania,age subtotal,True
+2021,Puerto Rico,age subtotal,True
+2021,Rhode Island,age subtotal,True
+2021,South Carolina,age subtotal,True
+2021,South Dakota,age subtotal,True
+2021,Tennessee,age subtotal,True
+2021,Texas,age subtotal,True
+2021,Utah,age subtotal,True
+2021,Vermont,age subtotal,True
+2021,Virginia,age subtotal,True
+2021,Washington,age subtotal,True
+2021,West Virginia,age subtotal,True
+2021,Wisconsin,age subtotal,True
+2022,Alabama,age subtotal,True
+2022,All Center States,age subtotal,True
+2022,Arizona,age subtotal,True
+2022,Arkansas,age subtotal,True
+2022,California,age subtotal,True
+2022,Colorado,age subtotal,True
+2022,Connecticut,age subtotal,True
+2022,Delaware,age subtotal,True
+2022,District of Columbia,age subtotal,True
+2022,Florida,age subtotal,True
+2022,Georgia,age subtotal,True
+2022,Hawaii,age subtotal,True
+2022,Illinois,age subtotal,True
+2022,Indiana,age subtotal,True
+2022,Iowa,age subtotal,True
+2022,Kansas,age subtotal,True
+2022,Kentucky,age subtotal,True
+2022,Louisiana,age subtotal,True
+2022,Maine,age subtotal,True
+2022,Maryland,age subtotal,True
+2022,Massachusetts,age subtotal,True
+2022,Michigan,age subtotal,True
+2022,Minnesota,age subtotal,True
+2022,Mississippi,age subtotal,True
+2022,Missouri,age subtotal,True
+2022,Nebraska,age subtotal,True
+2022,Nevada,age subtotal,True
+2022,New Hampshire,age subtotal,True
+2022,New Jersey,age subtotal,True
+2022,New Mexico,age subtotal,True
+2022,New York,age subtotal,True
+2022,North Carolina,age subtotal,True
+2022,North Dakota,age subtotal,True
+2022,Ohio,age subtotal,True
+2022,Oklahoma,age subtotal,True
+2022,Oregon,age subtotal,True
+2022,Pennsylvania,age subtotal,True
+2022,Puerto Rico,age subtotal,True
+2022,Rhode Island,age subtotal,True
+2022,South Carolina,age subtotal,True
+2022,South Dakota,age subtotal,True
+2022,Tennessee,age subtotal,True
+2022,Texas,age subtotal,True
+2022,Utah,age subtotal,True
+2022,Vermont,age subtotal,True
+2022,Virginia,age subtotal,True
+2022,Washington,age subtotal,True
+2022,West Virginia,age subtotal,True
+2022,Wisconsin,age subtotal,True
+2023,Alabama,age subtotal,True
+2023,All Center States,age subtotal,True
+2023,Arizona,age subtotal,True
+2023,Arkansas,age subtotal,True
+2023,California,age subtotal,True
+2023,Colorado,age subtotal,True
+2023,Connecticut,age subtotal,True
+2023,Delaware,age subtotal,True
+2023,District of Columbia,age subtotal,True
+2023,Florida,age subtotal,True
+2023,Georgia,age subtotal,True
+2023,Hawaii,age subtotal,True
+2023,Illinois,age subtotal,True
+2023,Indiana,age subtotal,True
+2023,Iowa,age subtotal,True
+2023,Kansas,age subtotal,True
+2023,Kentucky,age subtotal,True
+2023,Louisiana,age subtotal,True
+2023,Maine,age subtotal,True
+2023,Maryland,age subtotal,True
+2023,Massachusetts,age subtotal,True
+2023,Michigan,age subtotal,True
+2023,Minnesota,age subtotal,True
+2023,Mississippi,age subtotal,True
+2023,Missouri,age subtotal,True
+2023,Nebraska,age subtotal,True
+2023,Nevada,age subtotal,True
+2023,New Hampshire,age subtotal,True
+2023,New Jersey,age subtotal,True
+2023,New Mexico,age subtotal,True
+2023,New York,age subtotal,True
+2023,North Carolina,age subtotal,True
+2023,North Dakota,age subtotal,True
+2023,Ohio,age subtotal,True
+2023,Oklahoma,age subtotal,True
+2023,Oregon,age subtotal,True
+2023,Pennsylvania,age subtotal,True
+2023,Puerto Rico,age subtotal,True
+2023,Rhode Island,age subtotal,True
+2023,South Carolina,age subtotal,True
+2023,South Dakota,age subtotal,True
+2023,Tennessee,age subtotal,True
+2023,Texas,age subtotal,True
+2023,Utah,age subtotal,True
+2023,Vermont,age subtotal,True
+2023,Virginia,age subtotal,True
+2023,Washington,age subtotal,True
+2023,West Virginia,age subtotal,True
+2023,Wisconsin,age subtotal,True
+2024,Alabama,age subtotal,True
+2024,All Center States,age subtotal,True
+2024,Arizona,age subtotal,True
+2024,Arkansas,age subtotal,True
+2024,California,age subtotal,True
+2024,Colorado,age subtotal,True
+2024,Connecticut,age subtotal,True
+2024,Delaware,age subtotal,True
+2024,District of Columbia,age subtotal,True
+2024,Florida,age subtotal,True
+2024,Georgia,age subtotal,True
+2024,Hawaii,age subtotal,True
+2024,Illinois,age subtotal,True
+2024,Indiana,age subtotal,True
+2024,Iowa,age subtotal,True
+2024,Kansas,age subtotal,True
+2024,Kentucky,age subtotal,True
+2024,Louisiana,age subtotal,True
+2024,Maine,age subtotal,True
+2024,Maryland,age subtotal,True
+2024,Massachusetts,age subtotal,True
+2024,Michigan,age subtotal,True
+2024,Minnesota,age subtotal,True
+2024,Mississippi,age subtotal,True
+2024,Missouri,age subtotal,True
+2024,Nebraska,age subtotal,True
+2024,Nevada,age subtotal,True
+2024,New Hampshire,age subtotal,True
+2024,New Jersey,age subtotal,True
+2024,New Mexico,age subtotal,True
+2024,New York,age subtotal,True
+2024,North Carolina,age subtotal,True
+2024,North Dakota,age subtotal,True
+2024,Ohio,age subtotal,True
+2024,Oklahoma,age subtotal,True
+2024,Oregon,age subtotal,True
+2024,Pennsylvania,age subtotal,True
+2024,Puerto Rico,age subtotal,True
+2024,Rhode Island,age subtotal,True
+2024,South Carolina,age subtotal,True
+2024,South Dakota,age subtotal,True
+2024,Tennessee,age subtotal,True
+2024,Texas,age subtotal,True
+2024,Utah,age subtotal,True
+2024,Vermont,age subtotal,True
+2024,Virginia,age subtotal,True
+2024,Washington,age subtotal,True
+2024,West Virginia,age subtotal,True
+2024,Wisconsin,age subtotal,True
+2025,Alabama,age subtotal,True
+2025,All Center States,age subtotal,True
+2025,Arizona,age subtotal,True
+2025,Arkansas,age subtotal,True
+2025,California,age subtotal,True
+2025,Colorado,age subtotal,True
+2025,Connecticut,age subtotal,True
+2025,Delaware,age subtotal,True
+2025,District of Columbia,age subtotal,True
+2025,Florida,age subtotal,True
+2025,Georgia,age subtotal,True
+2025,Hawaii,age subtotal,True
+2025,Illinois,age subtotal,True
+2025,Indiana,age subtotal,True
+2025,Iowa,age subtotal,True
+2025,Kansas,age subtotal,True
+2025,Kentucky,age subtotal,True
+2025,Louisiana,age subtotal,True
+2025,Maine,age subtotal,True
+2025,Maryland,age subtotal,True
+2025,Massachusetts,age subtotal,True
+2025,Michigan,age subtotal,True
+2025,Minnesota,age subtotal,True
+2025,Mississippi,age subtotal,True
+2025,Missouri,age subtotal,True
+2025,Nebraska,age subtotal,True
+2025,Nevada,age subtotal,True
+2025,New Hampshire,age subtotal,True
+2025,New Jersey,age subtotal,True
+2025,New Mexico,age subtotal,True
+2025,New York,age subtotal,True
+2025,North Carolina,age subtotal,True
+2025,North Dakota,age subtotal,True
+2025,Ohio,age subtotal,True
+2025,Oklahoma,age subtotal,True
+2025,Oregon,age subtotal,True
+2025,Pennsylvania,age subtotal,True
+2025,Puerto Rico,age subtotal,True
+2025,Rhode Island,age subtotal,True
+2025,South Carolina,age subtotal,True
+2025,South Dakota,age subtotal,True
+2025,Tennessee,age subtotal,True
+2025,Texas,age subtotal,True
+2025,Utah,age subtotal,True
+2025,Vermont,age subtotal,True
+2025,Virginia,age subtotal,True
+2025,Washington,age subtotal,True
+2025,West Virginia,age subtotal,True
+2025,Wisconsin,age subtotal,True
+2021,USA,state subtotal,True
+2022,USA,state subtotal,True
+2023,USA,state subtotal,True
+2024,USA,state subtotal,True
+2025,USA,state subtotal,True
+all,all,cross export match,True

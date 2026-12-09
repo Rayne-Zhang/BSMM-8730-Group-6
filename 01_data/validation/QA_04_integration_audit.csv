@@ -1,0 +1,162 @@
+check,result,detail
+USA06 source values,pass,265 checked; 0 mismatches
+CAN_01_kidney_transplants_2021_2025.csv exact duplicates,pass,640
+CAN_01_kidney_transplants_2021_2025.csv country,pass,CAN
+CAN_01_kidney_transplants_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_01_kidney_transplants_2021_2025.csv row preservation,pass,640 -> 640
+CAN_01_kidney_transplants_2021_2025.csv numeric preservation,pass,transplant_count
+CAN_02_combined_kidney_transplants_2021_2025.csv exact duplicates,pass,320
+CAN_02_combined_kidney_transplants_2021_2025.csv country,pass,CAN
+CAN_02_combined_kidney_transplants_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_02_combined_kidney_transplants_2021_2025.csv row preservation,pass,320 -> 320
+CAN_02_combined_kidney_transplants_2021_2025.csv numeric preservation,pass,transplant_count
+CAN_03_kidney_waitlists_2021_2025.csv exact duplicates,pass,320
+CAN_03_kidney_waitlists_2021_2025.csv country,pass,CAN
+CAN_03_kidney_waitlists_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_03_kidney_waitlists_2021_2025.csv row preservation,pass,320 -> 320
+CAN_03_kidney_waitlists_2021_2025.csv numeric preservation,pass,patient_count
+CAN_04_combined_kidney_waitlists_2021_2025.csv exact duplicates,pass,320
+CAN_04_combined_kidney_waitlists_2021_2025.csv country,pass,CAN
+CAN_04_combined_kidney_waitlists_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_04_combined_kidney_waitlists_2021_2025.csv row preservation,pass,320 -> 320
+CAN_04_combined_kidney_waitlists_2021_2025.csv numeric preservation,pass,patient_count
+CAN_05_kidney_waitlist_outcomes_2021_2025.csv exact duplicates,pass,320
+CAN_05_kidney_waitlist_outcomes_2021_2025.csv country,pass,CAN
+CAN_05_kidney_waitlist_outcomes_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_05_kidney_waitlist_outcomes_2021_2025.csv row preservation,pass,320 -> 320
+CAN_05_kidney_waitlist_outcomes_2021_2025.csv numeric preservation,pass,patient_count
+CAN_06_combined_kidney_waitlist_outcomes_2021_2025.csv exact duplicates,pass,320
+CAN_06_combined_kidney_waitlist_outcomes_2021_2025.csv country,pass,CAN
+CAN_06_combined_kidney_waitlist_outcomes_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_06_combined_kidney_waitlist_outcomes_2021_2025.csv row preservation,pass,320 -> 320
+CAN_06_combined_kidney_waitlist_outcomes_2021_2025.csv numeric preservation,pass,patient_count
+CAN_07_kidney_retrieval_disposition_2021_2025.csv exact duplicates,pass,240
+CAN_07_kidney_retrieval_disposition_2021_2025.csv country,pass,CAN
+CAN_07_kidney_retrieval_disposition_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_07_kidney_retrieval_disposition_2021_2025.csv row preservation,pass,240 -> 240
+CAN_07_kidney_retrieval_disposition_2021_2025.csv numeric preservation,pass,organ_count
+CAN_08_deceased_donors_2021_2025.csv exact duplicates,pass,90
+CAN_08_deceased_donors_2021_2025.csv country,pass,CAN
+CAN_08_deceased_donors_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_08_deceased_donors_2021_2025.csv row preservation,pass,90 -> 90
+CAN_08_deceased_donors_2021_2025.csv numeric preservation,pass,donor_count
+CAN_09_dialysis_to_transplant_2021_2024.csv exact duplicates,pass,56
+CAN_09_dialysis_to_transplant_2021_2024.csv country,pass,CAN
+CAN_09_dialysis_to_transplant_2021_2024.csv period,pass,"2021,2022,2023,2024"
+CAN_09_dialysis_to_transplant_2021_2024.csv row preservation,pass,56 -> 56
+CAN_09_dialysis_to_transplant_2021_2024.csv numeric preservation,pass,median_duration_days
+CAN_10_maid_2021_2025.csv exact duplicates,pass,60
+CAN_10_maid_2021_2025.csv country,pass,CAN
+CAN_10_maid_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_10_maid_2021_2025.csv row preservation,pass,60 -> 60
+CAN_10_maid_2021_2025.csv numeric preservation,pass,reported_count
+CAN_11_nephrology_workforce_2021_2025.csv exact duplicates,pass,94
+CAN_11_nephrology_workforce_2021_2025.csv country,pass,CAN
+CAN_11_nephrology_workforce_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_11_nephrology_workforce_2021_2025.csv row preservation,pass,94 -> 94
+CAN_11_nephrology_workforce_2021_2025.csv numeric preservation,pass,"physician_count,physicians_per_100k,population_denominator"
+CAN_12_population_2021_2025.csv exact duplicates,pass,70
+CAN_12_population_2021_2025.csv country,pass,CAN
+CAN_12_population_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+CAN_12_population_2021_2025.csv row preservation,pass,70 -> 70
+CAN_12_population_2021_2025.csv numeric preservation,pass,population_count
+CAN_13_kidney_transplant_programs_2024.csv exact duplicates,pass,8
+CAN_13_kidney_transplant_programs_2024.csv country,pass,CAN
+CAN_13_kidney_transplant_programs_2024.csv period,pass,2024
+CAN_13_kidney_transplant_programs_2024.csv row preservation,pass,8 -> 8
+CAN_13_kidney_transplant_programs_2024.csv numeric preservation,pass,program_count
+CAN_14_dialysis_infrastructure_2024.csv exact duplicates,pass,36
+CAN_14_dialysis_infrastructure_2024.csv country,pass,CAN
+CAN_14_dialysis_infrastructure_2024.csv period,pass,2024
+CAN_14_dialysis_infrastructure_2024.csv row preservation,pass,36 -> 36
+CAN_14_dialysis_infrastructure_2024.csv numeric preservation,pass,facility_count
+CAN_15_transplant_directory_2024.csv exact duplicates,pass,32
+CAN_15_transplant_directory_2024.csv country,pass,CAN
+CAN_15_transplant_directory_2024.csv period,pass,2024
+CAN_15_transplant_directory_2024.csv row preservation,pass,32 -> 32
+CAN_15_transplant_directory_2024.csv numeric preservation,pass,
+USA_01_transplants_2021_2025.csv exact duplicates,pass,1344
+USA_01_transplants_2021_2025.csv country,pass,USA
+USA_01_transplants_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_01_transplants_2021_2025.csv row preservation,pass,1344 -> 1344
+USA_01_transplants_2021_2025.csv numeric preservation,pass,transplant_count
+USA_01_transplants_age_band_2021_2025.csv exact duplicates,pass,4548
+USA_01_transplants_age_band_2021_2025.csv country,pass,USA
+USA_01_transplants_age_band_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_01_transplants_age_band_2021_2025.csv row preservation,pass,4548 -> 4548
+USA_01_transplants_age_band_2021_2025.csv numeric preservation,pass,transplant_count
+USA_02_waitlist_age_band_snapshot.csv exact duplicates,pass,6136
+USA_02_waitlist_age_band_snapshot.csv country,pass,USA
+USA_02_waitlist_age_band_snapshot.csv row preservation,pass,6136 -> 6136
+USA_02_waitlist_age_band_snapshot.csv numeric preservation,pass,registration_count
+USA_02_waitlist_snapshot.csv exact duplicates,pass,1534
+USA_02_waitlist_snapshot.csv country,pass,USA
+USA_02_waitlist_snapshot.csv row preservation,pass,1534 -> 1534
+USA_02_waitlist_snapshot.csv numeric preservation,pass,registration_count
+USA_03_removals_2021_2025.csv exact duplicates,pass,5178
+USA_03_removals_2021_2025.csv country,pass,USA
+USA_03_removals_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_03_removals_2021_2025.csv row preservation,pass,5178 -> 5178
+USA_03_removals_2021_2025.csv numeric preservation,pass,registration_count
+USA_03_removals_2026_partial.csv exact duplicates,pass,1036
+USA_03_removals_2026_partial.csv country,pass,USA
+USA_03_removals_2026_partial.csv period,pass,2026
+USA_03_removals_2026_partial.csv row preservation,pass,1036 -> 1036
+USA_03_removals_2026_partial.csv numeric preservation,pass,registration_count
+USA_03_removals_age_band_2021_2025.csv exact duplicates,pass,20712
+USA_03_removals_age_band_2021_2025.csv country,pass,USA
+USA_03_removals_age_band_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_03_removals_age_band_2021_2025.csv row preservation,pass,20712 -> 20712
+USA_03_removals_age_band_2021_2025.csv numeric preservation,pass,registration_count
+USA_03_removals_age_band_2026_partial.csv exact duplicates,pass,4144
+USA_03_removals_age_band_2026_partial.csv country,pass,USA
+USA_03_removals_age_band_2026_partial.csv period,pass,2026
+USA_03_removals_age_band_2026_partial.csv row preservation,pass,4144 -> 4144
+USA_03_removals_age_band_2026_partial.csv numeric preservation,pass,registration_count
+USA_04_status_at_transplant_2021_2025.csv exact duplicates,pass,45
+USA_04_status_at_transplant_2021_2025.csv country,pass,USA
+USA_04_status_at_transplant_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_04_status_at_transplant_2021_2025.csv row preservation,pass,45 -> 45
+USA_04_status_at_transplant_2021_2025.csv numeric preservation,pass,transplant_count
+USA_04_status_at_transplant_age_band_2021_2025.csv exact duplicates,pass,135
+USA_04_status_at_transplant_age_band_2021_2025.csv country,pass,USA
+USA_04_status_at_transplant_age_band_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_04_status_at_transplant_age_band_2021_2025.csv row preservation,pass,135 -> 135
+USA_04_status_at_transplant_age_band_2021_2025.csv numeric preservation,pass,transplant_count
+USA_05_additions_2021_2025.csv exact duplicates,pass,488
+USA_05_additions_2021_2025.csv country,pass,USA
+USA_05_additions_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_05_additions_2021_2025.csv row preservation,pass,488 -> 488
+USA_05_additions_2021_2025.csv numeric preservation,pass,registration_count
+USA_05_additions_2026_partial.csv exact duplicates,pass,96
+USA_05_additions_2026_partial.csv country,pass,USA
+USA_05_additions_2026_partial.csv period,pass,2026
+USA_05_additions_2026_partial.csv row preservation,pass,96 -> 96
+USA_05_additions_2026_partial.csv numeric preservation,pass,registration_count
+USA_05_additions_age_band_2021_2025.csv exact duplicates,pass,1952
+USA_05_additions_age_band_2021_2025.csv country,pass,USA
+USA_05_additions_age_band_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_05_additions_age_band_2021_2025.csv row preservation,pass,1952 -> 1952
+USA_05_additions_age_band_2021_2025.csv numeric preservation,pass,registration_count
+USA_05_additions_age_band_2026_partial.csv exact duplicates,pass,384
+USA_05_additions_age_band_2026_partial.csv country,pass,USA
+USA_05_additions_age_band_2026_partial.csv period,pass,2026
+USA_05_additions_age_band_2026_partial.csv row preservation,pass,384 -> 384
+USA_05_additions_age_band_2026_partial.csv numeric preservation,pass,registration_count
+USA_06_population_2021_2025.csv exact duplicates,pass,265
+USA_06_population_2021_2025.csv country,pass,USA
+USA_06_population_2021_2025.csv period,pass,"2021,2022,2023,2024,2025"
+USA_01_transplants_age_band_2021_2025.csv age grain totals,pass,1344 groups; 0 differences
+USA_02_waitlist_age_band_snapshot.csv age grain totals,pass,1534 groups; 0 differences
+USA_03_removals_age_band_2021_2025.csv age grain totals,pass,5178 groups; 0 differences
+USA_03_removals_age_band_2026_partial.csv age grain totals,pass,1036 groups; 0 differences
+USA_04_status_at_transplant_age_band_2021_2025.csv age grain totals,pass,45 groups; 0 differences
+USA_05_additions_age_band_2021_2025.csv age grain totals,pass,488 groups; 0 differences
+USA_05_additions_age_band_2026_partial.csv age grain totals,pass,96 groups; 0 differences
+CAN population national sum,pass,"{'2021': 0, '2022': 0, '2023': 0, '2024': 0, '2025': 0}"
+CAN transplant geography population join,pass,[]
+USA population national sum,pass,"{'2021': 0, '2022': 0, '2023': 0, '2024': 0, '2025': 0}"
+USA transplant geography population join,pass,[]
+USA population-only jurisdictions,review,"No transplant records for AK, ID, MT, WY; absence is not confirmed zero. National transplant totals include PR; exclude PR procedures for US Census national denominator."
+QA01 exhaustive source coverage,review,Not independently completed in this integration pass; prior audit files included as historical evidence.
+Infrastructure source PDF,review,External report not bundled locally; source URL retained in data.

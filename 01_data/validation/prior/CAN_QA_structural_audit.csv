@@ -1,0 +1,16 @@
+dataset,rows,duplicate_keys,invalid_years,key
+CAN-01,640,0,0,reporting_year geography_code age_classification transplant_type donor_type donor_subtype
+CAN-02,320,0,0,reporting_year geography_code organ_combination donor_subtype
+CAN-03,320,0,0,reporting_year geography_code age_classification transplant_type waitlist_status
+CAN-04,320,0,0,reporting_year geography_code organ_combination waitlist_status
+CAN-05,320,0,0,reporting_year geography_code age_classification transplant_type outcome_type
+CAN-06,320,0,0,reporting_year geography_code organ_combination outcome_type
+CAN-07,240,0,0,reporting_year geography_code age_classification kidney_type donor_subtype disposition_type
+CAN-08,90,0,0,reporting_year geography_code donor_subtype
+CAN-09,56,0,0,reporting_year geography_code donor_type
+CAN-10,60,0,0,reporting_year geography_code metric_code
+CAN-11,94,0,0,reporting_year geography_code specialty_code
+CAN-12,70,0,0,reporting_year geography_code
+CAN-13,8,0,0,reporting_year geography_code infrastructure_type
+CAN-14,36,0,0,reporting_year geography_code infrastructure_type
+CAN-15,32,0,0,directory_entry_id

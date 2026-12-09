@@ -1,0 +1,22 @@
+pillar,indicator,datasets,comparison_status,condition_or_limitation,unit
+Supply,Annual kidney transplants,CAN_01; USA_01,conditional,Confirm organ filter and en bloc conventions; compare same years and age grain,Transplants
+Supply,Living/deceased transplant mix,CAN_01; USA_01,conditional,"Use procedure counts, not donor counts; same organ scope",Percent of transplants
+Supply,DNC/DCC transplant mix,CAN_01; USA_01,conditional,Use deceased transplant denominator; confirm pathway mapping,Percent of deceased transplants
+Demand,Waitlist stock,CAN_03; USA_02,not directly comparable,Different dates and patients versus registrations; US snapshot outside study period,Separate panels
+Demand,Annual additions,USA_05,US only,Registrations; no equivalent Canadian extract,Registrations
+Demand,Accumulated waiting time,USA_02,US only,Current registrations; not completed waiting duration,Registrations by band
+Outcomes,Waitlist deaths,CAN_05; USA_03,conditional,Patients versus registrations; match death definitions; not mortality rate,Reported deaths
+Outcomes,Withdrawals/removals,CAN_05; USA_03,not directly comparable,Canadian withdrawals exclude transplant exits; US reasons more granular,Separate categories
+Outcomes,Dialysis to transplant duration,CAN_09,Canada only,Median among recipients; Canada aggregate excludes Quebec; no averaging,Days
+Outcomes,Status at transplant,USA_04,US only,Not waitlist stock or duration; overlaps USA_01,Percent of procedures
+Supply,Organ retrieval and disposition,CAN_07,Canada only,Disposition categories overlap; age basis unspecified,Reported organs
+Supply,Deceased donor procurement,CAN_08,Canada only,All organs; procurement geography; not kidney-specific,Donors
+Supply,MAID activity,CAN_10,Canada only,All organs; MAID donors subset of DCC; do not add,Donors or transplants separately
+Capacity,Nephrology workforce,CAN_11,Canada only,Headcount not FTE; specialty not patient age; 2025 gaps,Physicians
+Capacity,Population,CAN_12; USA_06,conditional,July 1 population estimates; US national excludes PR; align geographic coverage. No age-specific denominators.,Persons
+Capacity,Transplant programs,CAN_13,Canada only,2024 snapshot; not operational capacity,Programs
+Capacity,Dialysis units,CAN_14,Canada only,2024 snapshot; not treatment slots,Reported units
+Capacity,Directory,CAN_15,Canada only,Not kidney-specific; exclude administrative entries from facility counts,Directory entries
+Supply,Combined organ transplantation,CAN_02,Canada only,No matched US extract; age unavailable,Transplants
+Demand,Combined organ waitlist,CAN_04,Canada only,No matched US extract; age unavailable,Patients
+Outcomes,Combined organ outcomes,CAN_06,Canada only,No matched US extract; age unavailable,Patients

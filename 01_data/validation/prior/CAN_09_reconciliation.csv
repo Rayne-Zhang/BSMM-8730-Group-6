@@ -1,0 +1,60 @@
+check,expected,actual,status
+Deceased duplicate export identical,True,True,pass
+Deceased Canada 2021 source value,1217,1217,pass
+Deceased Canada 2022 source value,1254,1254,pass
+Deceased Canada 2023 source value,1245,1245,pass
+Deceased Canada 2024 source value,1351,1351,pass
+Deceased Nova Scotia 2021 source value,959,959,pass
+Deceased Nova Scotia 2022 source value,953,953,pass
+Deceased Nova Scotia 2023 source value,1185,1185,pass
+Deceased Nova Scotia 2024 source value,1110,1110,pass
+Deceased Ontario 2021 source value,1442,1442,pass
+Deceased Ontario 2022 source value,1443,1443,pass
+Deceased Ontario 2023 source value,1338,1338,pass
+Deceased Ontario 2024 source value,1461,1461,pass
+Deceased Manitoba 2021 source value,2253,2253,pass
+Deceased Manitoba 2022 source value,1634,1634,pass
+Deceased Manitoba 2023 source value,1794,1794,pass
+Deceased Manitoba 2024 source value,1494,1494,pass
+Deceased Saskatchewan 2021 source value,1257,1257,pass
+Deceased Saskatchewan 2022 source value,1290,1290,pass
+Deceased Saskatchewan 2023 source value,1552,1552,pass
+Deceased Saskatchewan 2024 source value,1294,1294,pass
+Deceased Alberta 2021 source value,1364,1364,pass
+Deceased Alberta 2022 source value,1186,1186,pass
+Deceased Alberta 2023 source value,1265,1265,pass
+Deceased Alberta 2024 source value,1500,1500,pass
+Deceased British Columbia 2021 source value,864,864,pass
+Deceased British Columbia 2022 source value,911,911,pass
+Deceased British Columbia 2023 source value,978,978,pass
+Deceased British Columbia 2024 source value,1155,1155,pass
+Living duplicate export identical,True,True,pass
+Living Canada 2021 source value,636,636,pass
+Living Canada 2022 source value,566,566,pass
+Living Canada 2023 source value,520,520,pass
+Living Canada 2024 source value,549,549,pass
+Living Nova Scotia 2021 source value,589,589,pass
+Living Nova Scotia 2022 source value,Suppressed,Suppressed,pass
+Living Nova Scotia 2023 source value,415,415,pass
+Living Nova Scotia 2024 source value,Suppressed,Suppressed,pass
+Living Ontario 2021 source value,627,627,pass
+Living Ontario 2022 source value,549,549,pass
+Living Ontario 2023 source value,566,566,pass
+Living Ontario 2024 source value,537,537,pass
+Living Manitoba 2021 source value,Suppressed,Suppressed,pass
+Living Manitoba 2022 source value,626,626,pass
+Living Manitoba 2023 source value,Suppressed,Suppressed,pass
+Living Manitoba 2024 source value,530,530,pass
+Living Saskatchewan 2021 source value,Suppressed,Suppressed,pass
+Living Saskatchewan 2022 source value,Suppressed,Suppressed,pass
+Living Saskatchewan 2023 source value,Suppressed,Suppressed,pass
+Living Saskatchewan 2024 source value,Suppressed,Suppressed,pass
+Living Alberta 2021 source value,744,744,pass
+Living Alberta 2022 source value,654,654,pass
+Living Alberta 2023 source value,468,468,pass
+Living Alberta 2024 source value,735,735,pass
+Living British Columbia 2021 source value,507,507,pass
+Living British Columbia 2022 source value,347,347,pass
+Living British Columbia 2023 source value,503,503,pass
+Living British Columbia 2024 source value,364,364,pass
+unique complete source grid,56,56,pass

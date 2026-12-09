@@ -1,0 +1,4 @@
+check,actual,expected,status
+provincial_sum,26,26,pass
+unique_keys,8,8,pass
+nonnegative_integer_counts,8,8,pass

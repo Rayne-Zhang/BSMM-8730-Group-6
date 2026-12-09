@@ -1,0 +1,61 @@
+country_code,reporting_year,geography_code,geography_name,geography_level,geography_basis,organ_scope,age_classification,metric_code,reported_count,measurement_unit,value_status,source_file,source_table,source_cell
+CAN,2021,BC,British Columbia,province,procurement,all_organs,not_reported,maid_donors,10,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,C3
+CAN,2022,BC,British Columbia,province,procurement,all_organs,not_reported,maid_donors,9,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,D3
+CAN,2023,BC,British Columbia,province,procurement,all_organs,not_reported,maid_donors,7,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,E3
+CAN,2024,BC,British Columbia,province,procurement,all_organs,not_reported,maid_donors,10,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,F3
+CAN,2025,BC,British Columbia,province,procurement,all_organs,not_reported,maid_donors,6,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,G3
+CAN,2021,PRAIRIES,Prairies,region,procurement,all_organs,not_reported,maid_donors,7,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,C4
+CAN,2022,PRAIRIES,Prairies,region,procurement,all_organs,not_reported,maid_donors,3,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,D4
+CAN,2023,PRAIRIES,Prairies,region,procurement,all_organs,not_reported,maid_donors,1,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,E4
+CAN,2024,PRAIRIES,Prairies,region,procurement,all_organs,not_reported,maid_donors,4,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,F4
+CAN,2025,PRAIRIES,Prairies,region,procurement,all_organs,not_reported,maid_donors,4,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,G4
+CAN,2021,ON,Ontario,province,procurement,all_organs,not_reported,maid_donors,28,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,C5
+CAN,2022,ON,Ontario,province,procurement,all_organs,not_reported,maid_donors,20,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,D5
+CAN,2023,ON,Ontario,province,procurement,all_organs,not_reported,maid_donors,28,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,E5
+CAN,2024,ON,Ontario,province,procurement,all_organs,not_reported,maid_donors,21,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,F5
+CAN,2025,ON,Ontario,province,procurement,all_organs,not_reported,maid_donors,31,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,G5
+CAN,2021,QC,Quebec,province,procurement,all_organs,not_reported,maid_donors,11,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,C6
+CAN,2022,QC,Quebec,province,procurement,all_organs,not_reported,maid_donors,24,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,D6
+CAN,2023,QC,Quebec,province,procurement,all_organs,not_reported,maid_donors,21,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,E6
+CAN,2024,QC,Quebec,province,procurement,all_organs,not_reported,maid_donors,27,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,F6
+CAN,2025,QC,Quebec,province,procurement,all_organs,not_reported,maid_donors,27,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,G6
+CAN,2021,ATL,Atlantic,region,procurement,all_organs,not_reported,maid_donors,2,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,C7
+CAN,2022,ATL,Atlantic,region,procurement,all_organs,not_reported,maid_donors,1,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,D7
+CAN,2023,ATL,Atlantic,region,procurement,all_organs,not_reported,maid_donors,1,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,E7
+CAN,2024,ATL,Atlantic,region,procurement,all_organs,not_reported,maid_donors,1,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,F7
+CAN,2025,ATL,Atlantic,region,procurement,all_organs,not_reported,maid_donors,1,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,G7
+CAN,2021,CAN,Canada,national,procurement,all_organs,not_reported,maid_donors,58,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,C8
+CAN,2022,CAN,Canada,national,procurement,all_organs,not_reported,maid_donors,57,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,D8
+CAN,2023,CAN,Canada,national,procurement,all_organs,not_reported,maid_donors,58,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,E8
+CAN,2024,CAN,Canada,national,procurement,all_organs,not_reported,maid_donors,63,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,F8
+CAN,2025,CAN,Canada,national,procurement,all_organs,not_reported,maid_donors,69,donors,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5A,G8
+CAN,2021,BC,British Columbia,province,transplantation,all_organs,not_reported,maid_transplants,27,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,C3
+CAN,2022,BC,British Columbia,province,transplantation,all_organs,not_reported,maid_transplants,19,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,D3
+CAN,2023,BC,British Columbia,province,transplantation,all_organs,not_reported,maid_transplants,20,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,E3
+CAN,2024,BC,British Columbia,province,transplantation,all_organs,not_reported,maid_transplants,30,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,F3
+CAN,2025,BC,British Columbia,province,transplantation,all_organs,not_reported,maid_transplants,17,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,G3
+CAN,2021,PRAIRIES,Prairies,region,transplantation,all_organs,not_reported,maid_transplants,17,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,C4
+CAN,2022,PRAIRIES,Prairies,region,transplantation,all_organs,not_reported,maid_transplants,5,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,D4
+CAN,2023,PRAIRIES,Prairies,region,transplantation,all_organs,not_reported,maid_transplants,2,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,E4
+CAN,2024,PRAIRIES,Prairies,region,transplantation,all_organs,not_reported,maid_transplants,11,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,F4
+CAN,2025,PRAIRIES,Prairies,region,transplantation,all_organs,not_reported,maid_transplants,5,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,G4
+CAN,2021,ON,Ontario,province,transplantation,all_organs,not_reported,maid_transplants,66,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,C5
+CAN,2022,ON,Ontario,province,transplantation,all_organs,not_reported,maid_transplants,50,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,D5
+CAN,2023,ON,Ontario,province,transplantation,all_organs,not_reported,maid_transplants,77,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,E5
+CAN,2024,ON,Ontario,province,transplantation,all_organs,not_reported,maid_transplants,61,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,F5
+CAN,2025,ON,Ontario,province,transplantation,all_organs,not_reported,maid_transplants,77,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,G5
+CAN,2021,QC,Quebec,province,transplantation,all_organs,not_reported,maid_transplants,28,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,C6
+CAN,2022,QC,Quebec,province,transplantation,all_organs,not_reported,maid_transplants,48,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,D6
+CAN,2023,QC,Quebec,province,transplantation,all_organs,not_reported,maid_transplants,39,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,E6
+CAN,2024,QC,Quebec,province,transplantation,all_organs,not_reported,maid_transplants,54,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,F6
+CAN,2025,QC,Quebec,province,transplantation,all_organs,not_reported,maid_transplants,53,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,G6
+CAN,2021,NS,Nova Scotia,province,transplantation,all_organs,not_reported,maid_transplants,4,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,C7
+CAN,2022,NS,Nova Scotia,province,transplantation,all_organs,not_reported,maid_transplants,3,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,D7
+CAN,2023,NS,Nova Scotia,province,transplantation,all_organs,not_reported,maid_transplants,3,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,E7
+CAN,2024,NS,Nova Scotia,province,transplantation,all_organs,not_reported,maid_transplants,2,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,F7
+CAN,2025,NS,Nova Scotia,province,transplantation,all_organs,not_reported,maid_transplants,2,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,G7
+CAN,2021,CAN,Canada,national,transplantation,all_organs,not_reported,maid_transplants,142,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,C8
+CAN,2022,CAN,Canada,national,transplantation,all_organs,not_reported,maid_transplants,125,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,D8
+CAN,2023,CAN,Canada,national,transplantation,all_organs,not_reported,maid_transplants,141,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,E8
+CAN,2024,CAN,Canada,national,transplantation,all_organs,not_reported,maid_transplants,158,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,F8
+CAN,2025,CAN,Canada,national,transplantation,all_organs,not_reported,maid_transplants,154,transplants,reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 5B,G8

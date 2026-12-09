@@ -1,0 +1,321 @@
+country_code,reporting_year,geography_code,geography_level,geography_basis,age_classification,transplant_type,outcome_type,patient_count,value_status,source_file,source_table,source_row,source_cell
+CAN,2021,BC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,5,C5
+CAN,2021,BC,Province,Province of treatment,Adult,kidney_single,withdrawal,67,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,5,D5
+CAN,2021,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,5,E5
+CAN,2021,BC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,5,F5
+CAN,2021,BC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,6,C6
+CAN,2021,BC,Province,Province of treatment,Adult,kidney_single,death,3,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,6,D6
+CAN,2021,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,6,E6
+CAN,2021,BC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,6,F6
+CAN,2021,AB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,8,C8
+CAN,2021,AB,Province,Province of treatment,Adult,kidney_single,withdrawal,5,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,8,D8
+CAN,2021,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,8,E8
+CAN,2021,AB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,8,F8
+CAN,2021,AB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,9,C9
+CAN,2021,AB,Province,Province of treatment,Adult,kidney_single,death,16,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,9,D9
+CAN,2021,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,9,E9
+CAN,2021,AB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,9,F9
+CAN,2021,SK,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,11,C11
+CAN,2021,SK,Province,Province of treatment,Adult,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,11,D11
+CAN,2021,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,11,E11
+CAN,2021,SK,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,11,F11
+CAN,2021,SK,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,12,C12
+CAN,2021,SK,Province,Province of treatment,Adult,kidney_single,death,2,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,12,D12
+CAN,2021,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,12,E12
+CAN,2021,SK,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,12,F12
+CAN,2021,MB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,14,C14
+CAN,2021,MB,Province,Province of treatment,Adult,kidney_single,withdrawal,6,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,14,D14
+CAN,2021,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,14,E14
+CAN,2021,MB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,14,F14
+CAN,2021,MB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,15,C15
+CAN,2021,MB,Province,Province of treatment,Adult,kidney_single,death,26,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,15,D15
+CAN,2021,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,15,E15
+CAN,2021,MB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,15,F15
+CAN,2021,ON,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,17,C17
+CAN,2021,ON,Province,Province of treatment,Adult,kidney_single,withdrawal,51,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,17,D17
+CAN,2021,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,17,E17
+CAN,2021,ON,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,17,F17
+CAN,2021,ON,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,18,C18
+CAN,2021,ON,Province,Province of treatment,Adult,kidney_single,death,43,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,18,D18
+CAN,2021,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,18,E18
+CAN,2021,ON,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,18,F18
+CAN,2021,QC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,20,C20
+CAN,2021,QC,Province,Province of treatment,Adult,kidney_single,withdrawal,33,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,20,D20
+CAN,2021,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,20,E20
+CAN,2021,QC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,20,F20
+CAN,2021,QC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,21,C21
+CAN,2021,QC,Province,Province of treatment,Adult,kidney_single,death,12,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,21,D21
+CAN,2021,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,21,E21
+CAN,2021,QC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,21,F21
+CAN,2021,NS,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,23,C23
+CAN,2021,NS,Province,Province of treatment,Adult,kidney_single,withdrawal,13,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,23,D23
+CAN,2021,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,23,E23
+CAN,2021,NS,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,23,F23
+CAN,2021,NS,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,24,C24
+CAN,2021,NS,Province,Province of treatment,Adult,kidney_single,death,1,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,24,D24
+CAN,2021,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,24,E24
+CAN,2021,NS,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,24,F24
+CAN,2021,CAN,National,Province of treatment,Pediatric,kidney_single,withdrawal,2,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,26,C26
+CAN,2021,CAN,National,Province of treatment,Adult,kidney_single,withdrawal,175,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,26,D26
+CAN,2021,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,26,E26
+CAN,2021,CAN,National,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,26,F26
+CAN,2021,CAN,National,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,27,C27
+CAN,2021,CAN,National,Province of treatment,Adult,kidney_single,death,103,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,27,D27
+CAN,2021,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,27,E27
+CAN,2021,CAN,National,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2021-data-tables-en (2).xlsx,Table 2C,27,F27
+CAN,2022,BC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,5,C5
+CAN,2022,BC,Province,Province of treatment,Adult,kidney_single,withdrawal,93,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,5,D5
+CAN,2022,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,5,E5
+CAN,2022,BC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,5,F5
+CAN,2022,BC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,6,C6
+CAN,2022,BC,Province,Province of treatment,Adult,kidney_single,death,4,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,6,D6
+CAN,2022,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,6,E6
+CAN,2022,BC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,6,F6
+CAN,2022,AB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,8,C8
+CAN,2022,AB,Province,Province of treatment,Adult,kidney_single,withdrawal,11,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,8,D8
+CAN,2022,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,8,E8
+CAN,2022,AB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,8,F8
+CAN,2022,AB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,9,C9
+CAN,2022,AB,Province,Province of treatment,Adult,kidney_single,death,15,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,9,D9
+CAN,2022,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,9,E9
+CAN,2022,AB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,9,F9
+CAN,2022,SK,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,11,C11
+CAN,2022,SK,Province,Province of treatment,Adult,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,11,D11
+CAN,2022,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,11,E11
+CAN,2022,SK,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,11,F11
+CAN,2022,SK,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,12,C12
+CAN,2022,SK,Province,Province of treatment,Adult,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,12,D12
+CAN,2022,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,12,E12
+CAN,2022,SK,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,12,F12
+CAN,2022,MB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,14,C14
+CAN,2022,MB,Province,Province of treatment,Adult,kidney_single,withdrawal,18,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,14,D14
+CAN,2022,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,14,E14
+CAN,2022,MB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,14,F14
+CAN,2022,MB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,15,C15
+CAN,2022,MB,Province,Province of treatment,Adult,kidney_single,death,20,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,15,D15
+CAN,2022,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,15,E15
+CAN,2022,MB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,15,F15
+CAN,2022,ON,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,17,C17
+CAN,2022,ON,Province,Province of treatment,Adult,kidney_single,withdrawal,44,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,17,D17
+CAN,2022,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,17,E17
+CAN,2022,ON,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,17,F17
+CAN,2022,ON,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,18,C18
+CAN,2022,ON,Province,Province of treatment,Adult,kidney_single,death,56,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,18,D18
+CAN,2022,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,18,E18
+CAN,2022,ON,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,18,F18
+CAN,2022,QC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,20,C20
+CAN,2022,QC,Province,Province of treatment,Adult,kidney_single,withdrawal,36,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,20,D20
+CAN,2022,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,20,E20
+CAN,2022,QC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,20,F20
+CAN,2022,QC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,21,C21
+CAN,2022,QC,Province,Province of treatment,Adult,kidney_single,death,18,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,21,D21
+CAN,2022,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,21,E21
+CAN,2022,QC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,21,F21
+CAN,2022,NS,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,23,C23
+CAN,2022,NS,Province,Province of treatment,Adult,kidney_single,withdrawal,12,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,23,D23
+CAN,2022,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,23,E23
+CAN,2022,NS,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,23,F23
+CAN,2022,NS,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,24,C24
+CAN,2022,NS,Province,Province of treatment,Adult,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,24,D24
+CAN,2022,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,24,E24
+CAN,2022,NS,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,24,F24
+CAN,2022,CAN,National,Province of treatment,Pediatric,kidney_single,withdrawal,3,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,26,C26
+CAN,2022,CAN,National,Province of treatment,Adult,kidney_single,withdrawal,214,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,26,D26
+CAN,2022,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,26,E26
+CAN,2022,CAN,National,Province of treatment,Adult,kidney_en_bloc,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,26,F26
+CAN,2022,CAN,National,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,27,C27
+CAN,2022,CAN,National,Province of treatment,Adult,kidney_single,death,113,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,27,D27
+CAN,2022,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,27,E27
+CAN,2022,CAN,National,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2022-data-tables-en (1).xlsx,Table 2C,27,F27
+CAN,2023,BC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,5,C5
+CAN,2023,BC,Province,Province of treatment,Adult,kidney_single,withdrawal,78,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,5,D5
+CAN,2023,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,5,E5
+CAN,2023,BC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,5,F5
+CAN,2023,BC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,6,C6
+CAN,2023,BC,Province,Province of treatment,Adult,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,6,D6
+CAN,2023,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,6,E6
+CAN,2023,BC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,6,F6
+CAN,2023,AB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,8,C8
+CAN,2023,AB,Province,Province of treatment,Adult,kidney_single,withdrawal,25,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,8,D8
+CAN,2023,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,8,E8
+CAN,2023,AB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,8,F8
+CAN,2023,AB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,9,C9
+CAN,2023,AB,Province,Province of treatment,Adult,kidney_single,death,6,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,9,D9
+CAN,2023,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,9,E9
+CAN,2023,AB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,9,F9
+CAN,2023,SK,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,11,C11
+CAN,2023,SK,Province,Province of treatment,Adult,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,11,D11
+CAN,2023,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,11,E11
+CAN,2023,SK,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,11,F11
+CAN,2023,SK,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,12,C12
+CAN,2023,SK,Province,Province of treatment,Adult,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,12,D12
+CAN,2023,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,12,E12
+CAN,2023,SK,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,12,F12
+CAN,2023,MB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,14,C14
+CAN,2023,MB,Province,Province of treatment,Adult,kidney_single,withdrawal,15,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,14,D14
+CAN,2023,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,14,E14
+CAN,2023,MB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,14,F14
+CAN,2023,MB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,15,C15
+CAN,2023,MB,Province,Province of treatment,Adult,kidney_single,death,12,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,15,D15
+CAN,2023,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,15,E15
+CAN,2023,MB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,15,F15
+CAN,2023,ON,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,17,C17
+CAN,2023,ON,Province,Province of treatment,Adult,kidney_single,withdrawal,77,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,17,D17
+CAN,2023,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,17,E17
+CAN,2023,ON,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,17,F17
+CAN,2023,ON,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,18,C18
+CAN,2023,ON,Province,Province of treatment,Adult,kidney_single,death,51,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,18,D18
+CAN,2023,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,18,E18
+CAN,2023,ON,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,18,F18
+CAN,2023,QC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,20,C20
+CAN,2023,QC,Province,Province of treatment,Adult,kidney_single,withdrawal,30,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,20,D20
+CAN,2023,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,20,E20
+CAN,2023,QC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,20,F20
+CAN,2023,QC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,21,C21
+CAN,2023,QC,Province,Province of treatment,Adult,kidney_single,death,18,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,21,D21
+CAN,2023,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,21,E21
+CAN,2023,QC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,21,F21
+CAN,2023,NS,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,23,C23
+CAN,2023,NS,Province,Province of treatment,Adult,kidney_single,withdrawal,7,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,23,D23
+CAN,2023,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,23,E23
+CAN,2023,NS,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,23,F23
+CAN,2023,NS,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,24,C24
+CAN,2023,NS,Province,Province of treatment,Adult,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,24,D24
+CAN,2023,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,24,E24
+CAN,2023,NS,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,24,F24
+CAN,2023,CAN,National,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,26,C26
+CAN,2023,CAN,National,Province of treatment,Adult,kidney_single,withdrawal,232,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,26,D26
+CAN,2023,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,26,E26
+CAN,2023,CAN,National,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,26,F26
+CAN,2023,CAN,National,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,27,C27
+CAN,2023,CAN,National,Province of treatment,Adult,kidney_single,death,87,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,27,D27
+CAN,2023,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,27,E27
+CAN,2023,CAN,National,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2023-data-tables-en.xlsx,Table 2C,27,F27
+CAN,2024,BC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,3,C3
+CAN,2024,BC,Province,Province of treatment,Adult,kidney_single,withdrawal,81,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,3,D3
+CAN,2024,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,3,E3
+CAN,2024,BC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,3,F3
+CAN,2024,BC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,4,C4
+CAN,2024,BC,Province,Province of treatment,Adult,kidney_single,death,7,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,4,D4
+CAN,2024,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,4,E4
+CAN,2024,BC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,4,F4
+CAN,2024,AB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,6,C6
+CAN,2024,AB,Province,Province of treatment,Adult,kidney_single,withdrawal,38,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,6,D6
+CAN,2024,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,6,E6
+CAN,2024,AB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,6,F6
+CAN,2024,AB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,7,C7
+CAN,2024,AB,Province,Province of treatment,Adult,kidney_single,death,9,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,7,D7
+CAN,2024,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,7,E7
+CAN,2024,AB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,7,F7
+CAN,2024,SK,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,9,C9
+CAN,2024,SK,Province,Province of treatment,Adult,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,9,D9
+CAN,2024,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,9,E9
+CAN,2024,SK,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,9,F9
+CAN,2024,SK,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,10,C10
+CAN,2024,SK,Province,Province of treatment,Adult,kidney_single,death,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,10,D10
+CAN,2024,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,10,E10
+CAN,2024,SK,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,10,F10
+CAN,2024,MB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,12,C12
+CAN,2024,MB,Province,Province of treatment,Adult,kidney_single,withdrawal,18,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,12,D12
+CAN,2024,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,12,E12
+CAN,2024,MB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,12,F12
+CAN,2024,MB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,13,C13
+CAN,2024,MB,Province,Province of treatment,Adult,kidney_single,death,17,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,13,D13
+CAN,2024,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,13,E13
+CAN,2024,MB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,13,F13
+CAN,2024,ON,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,15,C15
+CAN,2024,ON,Province,Province of treatment,Adult,kidney_single,withdrawal,81,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,15,D15
+CAN,2024,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,15,E15
+CAN,2024,ON,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,15,F15
+CAN,2024,ON,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,16,C16
+CAN,2024,ON,Province,Province of treatment,Adult,kidney_single,death,43,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,16,D16
+CAN,2024,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,16,E16
+CAN,2024,ON,Province,Province of treatment,Adult,kidney_en_bloc,death,2,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,16,F16
+CAN,2024,QC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,18,C18
+CAN,2024,QC,Province,Province of treatment,Adult,kidney_single,withdrawal,31,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,18,D18
+CAN,2024,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,18,E18
+CAN,2024,QC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,18,F18
+CAN,2024,QC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,19,C19
+CAN,2024,QC,Province,Province of treatment,Adult,kidney_single,death,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,19,D19
+CAN,2024,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,19,E19
+CAN,2024,QC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,19,F19
+CAN,2024,NS,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,21,C21
+CAN,2024,NS,Province,Province of treatment,Adult,kidney_single,withdrawal,5,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,21,D21
+CAN,2024,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,21,E21
+CAN,2024,NS,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,21,F21
+CAN,2024,NS,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,22,C22
+CAN,2024,NS,Province,Province of treatment,Adult,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,22,D22
+CAN,2024,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,22,E22
+CAN,2024,NS,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,22,F22
+CAN,2024,CAN,National,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,24,C24
+CAN,2024,CAN,National,Province of treatment,Adult,kidney_single,withdrawal,254,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,24,D24
+CAN,2024,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,24,E24
+CAN,2024,CAN,National,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,24,F24
+CAN,2024,CAN,National,Province of treatment,Pediatric,kidney_single,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,25,C25
+CAN,2024,CAN,National,Province of treatment,Adult,kidney_single,death,78,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,25,D25
+CAN,2024,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,25,E25
+CAN,2024,CAN,National,Province of treatment,Adult,kidney_en_bloc,death,2,Reported,corr-transplant-wait-list-donor-stats-2024-data-tables-en.xlsx,Table 2C,25,F25
+CAN,2025,BC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,3,C3
+CAN,2025,BC,Province,Province of treatment,Adult,kidney_single,withdrawal,66,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,3,D3
+CAN,2025,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,3,E3
+CAN,2025,BC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,3,F3
+CAN,2025,BC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,4,C4
+CAN,2025,BC,Province,Province of treatment,Adult,kidney_single,death,7,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,4,D4
+CAN,2025,BC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,4,E4
+CAN,2025,BC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,4,F4
+CAN,2025,AB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,6,C6
+CAN,2025,AB,Province,Province of treatment,Adult,kidney_single,withdrawal,43,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,6,D6
+CAN,2025,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,6,E6
+CAN,2025,AB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,6,F6
+CAN,2025,AB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,7,C7
+CAN,2025,AB,Province,Province of treatment,Adult,kidney_single,death,9,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,7,D7
+CAN,2025,AB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,7,E7
+CAN,2025,AB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,7,F7
+CAN,2025,SK,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,9,C9
+CAN,2025,SK,Province,Province of treatment,Adult,kidney_single,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,9,D9
+CAN,2025,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,9,E9
+CAN,2025,SK,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,9,F9
+CAN,2025,SK,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,10,C10
+CAN,2025,SK,Province,Province of treatment,Adult,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,10,D10
+CAN,2025,SK,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,10,E10
+CAN,2025,SK,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,10,F10
+CAN,2025,MB,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,12,C12
+CAN,2025,MB,Province,Province of treatment,Adult,kidney_single,withdrawal,17,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,12,D12
+CAN,2025,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,12,E12
+CAN,2025,MB,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,12,F12
+CAN,2025,MB,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,13,C13
+CAN,2025,MB,Province,Province of treatment,Adult,kidney_single,death,6,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,13,D13
+CAN,2025,MB,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,13,E13
+CAN,2025,MB,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,13,F13
+CAN,2025,ON,Province,Province of treatment,Pediatric,kidney_single,withdrawal,1,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,15,C15
+CAN,2025,ON,Province,Province of treatment,Adult,kidney_single,withdrawal,55,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,15,D15
+CAN,2025,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,15,E15
+CAN,2025,ON,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,1,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,15,F15
+CAN,2025,ON,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,16,C16
+CAN,2025,ON,Province,Province of treatment,Adult,kidney_single,death,35,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,16,D16
+CAN,2025,ON,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,16,E16
+CAN,2025,ON,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,16,F16
+CAN,2025,QC,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,18,C18
+CAN,2025,QC,Province,Province of treatment,Adult,kidney_single,withdrawal,28,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,18,D18
+CAN,2025,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,18,E18
+CAN,2025,QC,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,18,F18
+CAN,2025,QC,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,19,C19
+CAN,2025,QC,Province,Province of treatment,Adult,kidney_single,death,17,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,19,D19
+CAN,2025,QC,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,19,E19
+CAN,2025,QC,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,19,F19
+CAN,2025,NS,Province,Province of treatment,Pediatric,kidney_single,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,21,C21
+CAN,2025,NS,Province,Province of treatment,Adult,kidney_single,withdrawal,4,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,21,D21
+CAN,2025,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,21,E21
+CAN,2025,NS,Province,Province of treatment,Adult,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,21,F21
+CAN,2025,NS,Province,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,22,C22
+CAN,2025,NS,Province,Province of treatment,Adult,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,22,D22
+CAN,2025,NS,Province,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,22,E22
+CAN,2025,NS,Province,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,22,F22
+CAN,2025,CAN,National,Province of treatment,Pediatric,kidney_single,withdrawal,2,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,24,C24
+CAN,2025,CAN,National,Province of treatment,Adult,kidney_single,withdrawal,213,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,24,D24
+CAN,2025,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,withdrawal,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,24,E24
+CAN,2025,CAN,National,Province of treatment,Adult,kidney_en_bloc,withdrawal,1,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,24,F24
+CAN,2025,CAN,National,Province of treatment,Pediatric,kidney_single,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,25,C25
+CAN,2025,CAN,National,Province of treatment,Adult,kidney_single,death,74,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,25,D25
+CAN,2025,CAN,National,Province of treatment,Pediatric,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,25,E25
+CAN,2025,CAN,National,Province of treatment,Adult,kidney_en_bloc,death,0,Reported,summary-stats-organ-transplants-wait-lists-donors-data-tables-2025-en (3).xlsx,Table 2C,25,F25

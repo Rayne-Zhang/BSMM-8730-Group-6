@@ -1,0 +1,71 @@
+reporting_year,check,actual,expected,passed
+2025,row 13 age sum,27574,27574,True
+2025,row 14 age sum,25697,25697,True
+2025,row 15 age sum,10,10,True
+2025,row 16 age sum,1867,1867,True
+2024,row 17 age sum,27760,27760,True
+2024,row 18 age sum,26153,26153,True
+2024,row 19 age sum,14,14,True
+2024,row 20 age sum,1593,1593,True
+2023,row 21 age sum,27332,27332,True
+2023,row 22 age sum,25993,25993,True
+2023,row 23 age sum,11,11,True
+2023,row 24 age sum,1328,1328,True
+2022,row 25 age sum,25500,25500,True
+2022,row 26 age sum,24429,24429,True
+2022,row 27 age sum,10,10,True
+2022,row 28 age sum,1061,1061,True
+2021,row 29 age sum,24670,24670,True
+2021,row 30 age sum,23752,23752,True
+2021,row 31 age sum,8,8,True
+2021,row 32 age sum,910,910,True
+2025,status sum < 1 Year,0,0,True
+2025,status sum 1-5 Years,160,160,True
+2025,status sum 6-10 Years,132,132,True
+2025,status sum 11-17 Years,467,467,True
+2025,status sum 18-34 Years,2748,2748,True
+2025,status sum 35-49 Years,6171,6171,True
+2025,status sum 50-64 Years,10583,10583,True
+2025,status sum 65 +,7313,7313,True
+2025,status sum Unknown,0,0,True
+2025,USA-01 national total,27574,27574,True
+2024,status sum < 1 Year,1,1,True
+2024,status sum 1-5 Years,175,175,True
+2024,status sum 6-10 Years,147,147,True
+2024,status sum 11-17 Years,504,504,True
+2024,status sum 18-34 Years,2745,2745,True
+2024,status sum 35-49 Years,6225,6225,True
+2024,status sum 50-64 Years,10732,10732,True
+2024,status sum 65 +,7231,7231,True
+2024,status sum Unknown,0,0,True
+2024,USA-01 national total,27760,27760,True
+2023,status sum < 1 Year,0,0,True
+2023,status sum 1-5 Years,188,188,True
+2023,status sum 6-10 Years,170,170,True
+2023,status sum 11-17 Years,431,431,True
+2023,status sum 18-34 Years,2828,2828,True
+2023,status sum 35-49 Years,6249,6249,True
+2023,status sum 50-64 Years,10656,10656,True
+2023,status sum 65 +,6810,6810,True
+2023,status sum Unknown,0,0,True
+2023,USA-01 national total,27332,27332,True
+2022,status sum < 1 Year,1,1,True
+2022,status sum 1-5 Years,148,148,True
+2022,status sum 6-10 Years,122,122,True
+2022,status sum 11-17 Years,432,432,True
+2022,status sum 18-34 Years,2841,2841,True
+2022,status sum 35-49 Years,6195,6195,True
+2022,status sum 50-64 Years,9809,9809,True
+2022,status sum 65 +,5952,5952,True
+2022,status sum Unknown,0,0,True
+2022,USA-01 national total,25500,25500,True
+2021,status sum < 1 Year,0,0,True
+2021,status sum 1-5 Years,184,184,True
+2021,status sum 6-10 Years,138,138,True
+2021,status sum 11-17 Years,497,497,True
+2021,status sum 18-34 Years,2975,2975,True
+2021,status sum 35-49 Years,6115,6115,True
+2021,status sum 50-64 Years,9492,9492,True
+2021,status sum 65 +,5269,5269,True
+2021,status sum Unknown,0,0,True
+2021,USA-01 national total,24670,24670,True

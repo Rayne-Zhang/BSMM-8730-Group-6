@@ -1,0 +1,17 @@
+check,calculated,published,difference,status
+BC,42,42,0,pass
+AB,38,38,0,pass
+SK,14,14,0,pass
+MB,22,22,0,pass
+ON,107,107,0,pass
+QC,67,67,0,pass
+NB,11,11,0,pass
+NS,18,18,0,pass
+PE,4,4,0,pass
+NL,15,15,0,pass
+NT,2,2,0,pass
+CAN,340,340,0,pass
+full_care_dialysis_program,105,105,0,pass
+affiliated_community_centre,225,225,0,pass
+independent_hemodialysis_facility,10,10,0,pass
+national_total,340,340,0,pass
