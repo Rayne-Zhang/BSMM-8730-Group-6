@@ -12,6 +12,9 @@ Group 6 | Fall 2026
 ![Power BI](https://img.shields.io/badge/Power_BI-Analytics-yellow)
 ![Status](https://img.shields.io/badge/Status-Final_Implementation-green)
 
+> **Live web dashboard (no installation required):** https://rayne-zhang.github.io/BSMM-8730-Group-6/  
+> An interactive, browser-based edition of the final Power BI solution, built from the 42 analytical SQL views. See [07_web_app](07_web_app/README.md).
+
 ---
 
 ## 1. Project Overview
@@ -54,6 +57,7 @@ What factors may contribute to the disparity in kidney transplantation performan
 | Analytical SQL views | 42 |
 | Core Power BI dashboards | 5 |
 | Supplemental dashboards | 1 |
+| Hosted web dashboard pages | 6 |
 
 ---
 
