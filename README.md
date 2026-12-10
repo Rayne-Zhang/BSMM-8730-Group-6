@@ -443,18 +443,19 @@ BSMM 8730 - Data Acquisition and Management
 
 ## 15. Academic Deliverables
 
-- [Final Presentation](06_deliverables/Beyond_the_Wait_Final_Presentation.pptx)
-- Final project report to be added upon completion.
+## 15. Academic Deliverables
 
----
+The completed academic deliverables are available in the [Final Deliverables Directory](06_deliverables/).
 
-## 16. Data Usage and Acknowledgements
+| Deliverable | Description |
+|---|---|
+| Final Project Report | Comprehensive report covering the research methodology, system architecture, database implementation, analytical findings, limitations and strategic recommendations. |
+| Final Presentation (without appendices) | Main presentation deck summarizing the research problem, technical implementation, analytical findings and conclusions. |
+| Extended Presentation (with appendices) | Comprehensive presentation deck containing supplementary technical evidence and supporting analytical outputs. |
+| User Guide (D.4.5) | Instructions for accessing, navigating and using the implemented analytical solution. |
+| Deployment Document (D.4.4) | Documentation of the deployment process, implementation environment and post-deployment verification. |
 
-This repository was developed for academic and educational purposes.
-
-The original data remain subject to the applicable terms and conditions of their respective providers. Repository access does not supersede third-party licensing or redistribution restrictions.
-
-The project acknowledges CIHI, OPTN, the US Census Bureau and Statistics Canada for making the underlying statistical resources available.
+The extended presentation provides supplementary technical documentation for readers seeking additional implementation and analytical details.
 
 ---
 
