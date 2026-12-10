@@ -274,7 +274,7 @@ These opportunities are informed by descriptive evidence and require further cli
 ## 10. Repository Structure
 
 ```text
-BSMM-8730-Group-6/ (Beyond the Wait)
+BSMM-8730-Group-6/
 |
 |-- 01_data/
 |   |-- data/
@@ -305,6 +305,11 @@ BSMM-8730-Group-6/ (Beyond the Wait)
 |-- 06_deliverables/
 |
 |-- 07_web_app/
+|   |-- assets/
+|   |-- data/
+|   |-- scripts/
+|   |-- index.html
+|   `-- README.md
 |
 |-- archive/
 |   `-- kidney-wait-dashboard-starter/
@@ -312,6 +317,7 @@ BSMM-8730-Group-6/ (Beyond the Wait)
 |-- .env.example
 |-- .gitignore
 `-- README.md
+```
 
 ### Repository Navigation
 
@@ -323,12 +329,12 @@ BSMM-8730-Group-6/ (Beyond the Wait)
 | [04_power_bi](04_power_bi/) | Power BI report and visualization assets |
 | [05_documentation](05_documentation/) | Technical methodology and reproduction instructions |
 | [06_deliverables](06_deliverables/) | Academic project deliverables |
+| [07_web_app](07_web_app/) | Browser-based dashboard, exported SQL view results, visualization assets and data export scripts |
 | [archive](archive/) | Historical development prototype using synthetic demonstration data |
 
 The archived prototype is not the authoritative implementation and should not be used to reproduce the final analytical findings.
 
 ---
-
 ## 11. Getting Started
 
 ### Prerequisites
