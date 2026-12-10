@@ -274,7 +274,7 @@ These opportunities are informed by descriptive evidence and require further cli
 ## 10. Repository Structure
 
 ```text
-Beyond-the-Wait/
+BSMM-8730-Group-6/ (Beyond the Wait)
 |
 |-- 01_data/
 |   |-- data/
@@ -304,11 +304,14 @@ Beyond-the-Wait/
 |
 |-- 06_deliverables/
 |
+|-- 07_web_app/
+|
 |-- archive/
+|   `-- kidney-wait-dashboard-starter/
+|
 |-- .env.example
 |-- .gitignore
 `-- README.md
-```
 
 ### Repository Navigation
 
