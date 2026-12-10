@@ -443,8 +443,6 @@ BSMM 8730 - Data Acquisition and Management
 
 ## 15. Academic Deliverables
 
-## 15. Academic Deliverables
-
 The completed academic deliverables are available in the [Final Deliverables Directory](06_deliverables/).
 
 | Deliverable | Description |
