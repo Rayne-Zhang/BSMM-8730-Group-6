@@ -88,11 +88,18 @@ flowchart TD
     D --> E[MySQL Relational Database]
     E --> F[42 Analytical SQL Views]
     F --> G[Power BI Semantic Model]
-    G --> H[Interactive Dashboards]
+    F --> J[Python Data Export]
+    G --> H[Power BI Dashboards]
+    J --> K[Static JSON and JavaScript Data]
+    K --> L[GitHub Pages Web Dashboard]
     H --> I[Evidence-Informed Decision Support]
+    L --> I
 ```
 
-The implementation separates source acquisition, data preparation, relational storage, analytical logic and visualization.
+
+The implementation separates source acquisition, data preparation, relational storage, analytical logic and visualization. Both reporting interfaces draw from the same analytical SQL layer, supporting consistency and traceability across the Power BI solution and the browser-based web application.
+
+Power BI Desktop provides the interactive business intelligence environment, while the GitHub Pages deployment provides browser-based access to exported analytical results without requiring MySQL or Power BI installation. The web application uses a static data snapshot rather than a live database connection.
 
 ### Database Architecture
 
@@ -337,29 +344,54 @@ The archived prototype is not the authoritative implementation and should not be
 ---
 ## 11. Getting Started
 
-### Prerequisites
+### Option 1 - Explore the Live Web Dashboard
+
+The fastest way to explore the analytical findings is through the hosted web application. No software installation or database configuration is required.
+
+[Launch the Live Web Dashboard](https://rayne-zhang.github.io/BSMM-8730-Group-6/)
+
+The application provides five analytical pages and a SQL View Explorer supporting inspection and CSV export of all 42 analytical SQL views.
+
+The hosted application uses a static snapshot of the analytical results rather than a live database connection.
+
+### Option 2 - Explore the Power BI Report
+
+Download and open the interactive report using Power BI Desktop.
+
+[Download the Power BI Report](04_power_bi/report/Beyond_the_Wait.pbix)
+
+The report contains five core analytical dashboards and one supplemental US waitlist dashboard. A MySQL connection is required when refreshing the imported data from the database.
+
+### Option 3 - Reproduce the Technical Implementation
+
+#### Prerequisites
 
 - MySQL Server 8.0.
 - MySQL Workbench or another compatible MySQL client.
 - Power BI Desktop.
-- Python 3 for data preparation scripts.
+- Python 3 for data preparation and web application data export.
+- PyMySQL for exporting analytical SQL view results.
 
-### Recommended Reproduction Path
+#### Recommended Reproduction Path
 
 1. Review the reproduction guide.
 2. Restore the final database backup into an isolated MySQL environment.
-3. Confirm the expected 35 tables and 42 views.
+3. Confirm the expected 35 tables and 42 analytical views.
 4. Execute the database validation and analytical queries.
 5. Open the Power BI report.
 6. Configure the database connection and refresh the report as required.
+7. Export the analytical SQL view results using the web application export script.
+8. Open the web application locally or publish the updated static assets through GitHub Pages.
 
 The final database backup provides a fixed implementation snapshot.
 
-[Final Database Backup](02_database/backup/Beyond_the_Wait_Final_DB_20261206.sql)
+#### Technical Resources
 
-[Complete Reproduction Guide](05_documentation/04_reproduction_guide.md)
+- [Final Database Backup](02_database/backup/Beyond_the_Wait_Final_DB_20261206.sql)
+- [Complete Reproduction Guide](05_documentation/04_reproduction_guide.md)
+- [Web Application Setup and Deployment](07_web_app/README.md)
 
-An automated end-to-end rebuild in an independent environment has not been verified. Local configuration and file-path adjustments may be required.
+An automated end-to-end rebuild in an independent environment has not been verified. Local configuration, database credentials and file-path adjustments may be required.
 
 ---
 
@@ -391,16 +423,21 @@ An automated end-to-end rebuild in an independent environment has not been verif
 
 ## 14. Project Team
 
-| Team Member | Presentation and Project Focus |
+| Team Member | Key Project Contributions |
 |---|---|
-| Puhua Yang | Data Acquisition and Methodology |
-| Haowei Zhang | Database Engineering |
-| Claudine Reid | Data Integration and Business Analytics |
+| Puhua Yang | Initial data acquisition, source identification and data preparation. |
+| Haowei (Rayne) Zhang | Initial database prototype, final web application development and GitHub Pages deployment. |
+| Claudine Reid | Expanded data acquisition and preparation, data harmonization, final database architecture and implementation, analytical SQL views, data integrity validation, Power BI development, database deployment and post-deployment verification. |
+
+The final implementation builds upon the team's initial exploratory work, with expanded data coverage, relational database development and analytical capabilities introduced during subsequent development phases.
+
+The completed solution integrates the MySQL database, Power BI reporting environment and browser-based web application into a unified analytical framework.
 
 University of Windsor  
 Odette School of Business  
 Master of Management - Business Data Analytics  
 BSMM 8730 - Data Acquisition and Management
+
 
 ---
 
